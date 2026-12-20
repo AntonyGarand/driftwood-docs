@@ -1,0 +1,384 @@
+<p class="lead">Settings is the third tab of the Apps space. It lists a <strong>Help</strong> entry and then
+31 groups, in the order below. Tap a group to open it; tap again to close it.</p>
+<ul>
+<li>Groups that only make sense on the car are hidden on other devices.</li>
+<li>With Driftwood hardware, three more groups appear at the top: <strong>Screen</strong>, <strong>Driftwood link</strong> and
+<strong>This Driftwood</strong> (show Driftwood when the car starts, serial port, product).</li>
+<li>With <em>Developer options</em> on (in About), two more groups appear after About:
+<a href="developer.html">Dashcam (test) and Developer tools</a>.</li>
+</ul>
+
+<nav aria-label="Settings groups"><ol class="steps" style="columns: 16rem">
+<li><a href="#car-data">Car data</a></li><li><a href="#fault-code-descriptions">Fault code descriptions</a></li>
+<li><a href="#driver-display">Driver display</a></li><li><a href="#driftwood-while-driving">Driftwood while driving</a></li>
+<li><a href="#start-with-the-car">Start with the car</a></li><li><a href="#close-apps-in-the-background">Close apps in the background</a></li>
+<li><a href="#automatic-heated-seats">Automatic heated seats</a></li><li><a href="#car-buttons">Car buttons</a></li>
+<li><a href="#fisker-s-launcher">Fisker's launcher</a></li><li><a href="#charging">Charging</a></li>
+<li><a href="#tires">Tires</a></li><li><a href="#abrp-live-data">ABRP live data</a></li>
+<li><a href="#profiles">Profiles</a></li><li><a href="#theme">Theme</a></li>
+<li><a href="#motion-effects">Motion effects</a></li><li><a href="#road-view">Road view</a></li>
+<li><a href="#quick-settings">Quick settings</a></li><li><a href="#wi-fi">Wi-Fi</a></li>
+<li><a href="#driving-side">Driving side</a></li><li><a href="#dock-position">Dock position</a></li>
+<li><a href="#dock-tabs">Dock tabs</a></li><li><a href="#dock-shortcuts">Dock shortcuts</a></li>
+<li><a href="#12-v-battery">12 V battery</a></li><li><a href="#trips">Trips</a></li>
+<li><a href="#chargers">Chargers</a></li><li><a href="#voice">Voice</a></li>
+<li><a href="#copilot">Copilot</a></li><li><a href="#map">Map</a></li>
+<li><a href="#route-planner">Route planner</a></li><li><a href="#updates">Updates</a></li>
+<li><a href="#about">About</a></li>
+</ol></nav>
+
+<h2 id="help">Help</h2>
+{{shot settings-all-closed}}
+<p>The first entry is not a group: <strong>Help</strong> opens the <a href="apps.html#help">built-in guide</a>
+(“every tab, voice command and setting. Or say ‘help’.”). Every row below it is a group with a chevron.</p>
+{{/shot}}
+
+<h2 id="car-data">1. Car data</h2>
+{{shot set-01-car-data}}
+<p>Where Driftwood's car data comes from.</p>
+<dl class="rows">
+<dt>Source</dt><dd>This car's head unit, an OBD adapter, or Demo car. <em>Demo car</em> shows sample car data on the screens
+for trying Driftwood; nothing is read from or sent to a car.</dd>
+<dt>Battery variant and adapter</dt><dd>Set here as well, according to the feature list.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="fault-code-descriptions">2. Fault code descriptions</h2>
+{{shot set-02-fault-code-descriptions}}
+<p>Type a fault code you saw (in Ocean Live, on the car's screen or on a service report) to see what it means: the module,
+likely causes and what to do. Driftwood does not read codes from the car.</p>
+<dl class="rows">
+<dt>Get descriptions</dt><dd>The descriptions are an optional download, kept on the car (needs internet).</dd>
+</dl>
+{{/shot}}
+
+<h2 id="driver-display">3. Driver display</h2>
+{{shot set-03-driver-display}}
+<p>What Driftwood shows on the car's driver display. See also <a href="dock.html#driver-display">the driver display</a>.</p>
+<dl class="rows">
+<dt>Show Driftwood on driver display</dt><dd>Switch. Off by default unless Driftwood hardware is present. If Driftwood ever stops
+drawing the driver display, the box switches back to the car's own cluster by itself. The driver display never shows video
+or other apps; only the reverse camera, in R.</dd>
+<dt>Which screen</dt><dd>Picked automatically, or one button per connected display.</dd>
+<dt>Units</dt><dd>Miles or Kilometres.</dd>
+<dt>Directions on the car's driver display</dt><dd>Switch. Shows the next turn from Google Maps or Waze; Driftwood needs
+notification access (<em>Allow</em>) to read their directions. Turn-by-turn rows also show while a Driftwood trip is guiding.</dd>
+<dt>Warning lights</dt><dd>One switch per light. Lights you switch off here stay off on the driver display. Safety lights
+(“Required for safety”) can't be switched off.</dd>
+</dl>
+{{/shot}}
+{{shot set-03-driver-display-2}}
+<p>The last warning-light switches (such as Frost / icy road and Charge port open) end the group.</p>
+{{/shot}}
+
+<h2 id="driftwood-while-driving">4. Driftwood while driving</h2>
+{{shot set-04-driftwood-while-driving}}
+<dl class="rows">
+<dt>Keep Driftwood on screen in Drive</dt><dd>The car blocks apps that aren't Fisker's once it leaves Park; with this on,
+Driftwood comes back over that lock. Needs the Driftwood back button on in Android's Accessibility settings.
+Other apps still open only in Park.</dd>
+<dt>Allow Fisker's updater while driving</dt><dd>Switch; the screen's advice: don't install updates while driving.</dd>
+<dt>Keep Driftwood on top in every gear</dt><dd>Switch.</dd>
+<dt>Open Driftwood instead of Fisker's home</dt><dd>Switch.</dd>
+<dt>Free memory when Driftwood starts</dt><dd>Once per car start, in Park: closes the background processes of apps you
+installed (never Fisker's or the car's own).</dd>
+<dt>Open FiPilot's speed warning on start</dt><dd>Switch.</dd>
+<dt>Set climate to Auto at start</dt><dd>Teach it first: turn AUTO on and tap <em>Run now</em>, then turn AUTO off and tap
+<em>Run now</em> again. “Driftwood can read AUTO” shows whether it has learned.</dd>
+<dt>Driftwood climate strip</dt><dd>Driftwood's own climate strip on the climate display; swipe it for its pages (Climate, Heat, Air).</dd>
+</dl>
+{{/shot}}
+{{fig set-04-driftwood-while-driving-2}}
+
+<h2 id="start-with-the-car">5. Start with the car</h2>
+{{shot set-05-start-with-the-car}}
+<dl class="rows">
+<dt>Help</dt><dd>Opens the guide on this topic.</dd>
+<dt>One row per app</dt><dd>A switch, and up and down arrows for the order. Apps start top first, about 1.5 s apart.
+Video apps start in Park only.</dd>
+<dt>Shown first</dt><dd>Driftwood comes back to the front at the end, unless you pick another app here.</dd>
+<dt>Run now (in Park)</dt><dd>Runs the start list now.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="close-apps-in-the-background">6. Close apps in the background</h2>
+{{shot set-06-close-apps-in-the-background}}
+<dl class="rows">
+<dt>Close apps left in the background</dt><dd>Switch, off by default. An app you leave is closed once it has stayed in the
+background for a set time (10 s, 30 s or 2 min); switch back in time and it stays open. The time choices appear once
+the switch is on. There is a never-close list, and an option to keep apps that are playing or navigating.</dd>
+<dt>Never closed</dt><dd>Driftwood, Fisker's OTA updater (it hosts the bridge), the home screen, the keyboard, accessibility apps,
+the car's own and system apps, apps set to start with the car, and your exceptions. Each close is noted in the Drive check log.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="automatic-heated-seats">7. Automatic heated seats</h2>
+{{shot set-07-automatic-heated-seats}}
+<p>Once per car start, when it's cold outside, Driftwood turns the seat heating on. If you change a seat's heating
+yourself, Driftwood leaves that seat alone for the rest of the drive. Nothing happens without the car's climate bridge.
+A driver profile can switch it on for its driver.</p>
+<dl class="rows">
+<dt>Automatic heated seats</dt><dd>Switch.</dd>
+<dt>Turn on below</dt><dd>The outside temperature, with − and +.</dd>
+<dt>Driver seat</dt><dd>Level 1, 2 or 3.</dd>
+<dt>Passenger seat</dt><dd>Off, Same as driver, or Only when someone is in the seat (read from the seat belt reminder;
+not yet checked on the car, so choose Off or Same as driver if it is wrong).</dd>
+<dt>Also heat the steering wheel</dt><dd>Only when the car reads it as off.</dd>
+<dt>Step down</dt><dd>Off (stay on), or 3 → 2 → 1 → off every 10 minutes: your level for 10 minutes, then 2, then 1 after
+20 minutes, off after 30 (the wheel too).</dd>
+</dl>
+{{/shot}}
+
+<h2 id="car-buttons">8. Car buttons</h2>
+{{shot set-08-car-buttons}}
+<p>Lets Driftwood use the car's own controls: the volume roller, the steering-wheel scroll wheels and pads, the rockers,
+and the temperature, fan and Home buttons under the climate display. The right wheel's cruise and drive mode buttons
+are the car's own.</p>
+<dl class="rows">
+<dt>Use the car's buttons</dt><dd>Switch. Until you change it, the buttons are left to Fisker and act only when Fisker's
+launcher is not installed. Hold Home in Park to turn the screen.</dd>
+<dt>Keys over other apps</dt><dd>Without it the keys work only while Driftwood is in front. Turn on “Driftwood car keys” in
+Android's Accessibility settings, or here through the car's ADB. It only sees key presses and passes on every key it isn't given.</dd>
+<dt>Press a button</dt><dd>Learn mode: press any button in the car and give it an action here. A key with no action is never taken.</dd>
+<dt>One row per key</dt><dd>Its action: volume, next or previous track, play or pause, Home, driver or passenger warmer or
+cooler, fan, rotate the screen, or nothing. Rockers have <em>Flip</em> for one that turns the wrong way round; held,
+temperature, fan and volume repeat.</dd>
+</dl>
+{{/shot}}
+{{shot set-08-car-buttons-2}}
+<dl class="rows">
+<dt>Wheel pads</dt><dd>Left and right pads, four directions each, with short and long presses.</dd>
+<dt>Back to the defaults</dt><dd>Resets the key assignments.</dd>
+<dt>Button lights</dt><dd>The backlight of the car's “floating buttons” beside the wheel: Low, Medium, High or Max.
+Fisker's launcher used to switch these on; Driftwood does now.</dd>
+<dt>Ambient lighting</dt><dd>Switch and slider, which Driftwood now also takes over from Fisker's launcher.</dd>
+<dt>Screen at start</dt><dd>Leave as is, Landscape, Portrait, or Same as last time. Driftwood turns the screen once the
+car is in Park and the screen has stopped moving (at most two turns per start).</dd>
+</dl>
+{{/shot}}
+
+<h2 id="fisker-s-launcher">9. Fisker's launcher</h2>
+{{shot set-09-fisker-s-launcher}}
+<p>Hides Fisker's own home app for this profile, so only Driftwood is left, or brings it back. Reversible: nothing on the
+screen's system changes. It needs the vehicle-data bridge, Park, and Driftwood as the home screen. A status line shows
+the current state.</p>
+{{/shot}}
+
+<h2 id="charging">10. Charging</h2>
+{{shot set-10-charging}}
+<p>Marked “Not yet tested in this car. Park only.” Needs the car and the vehicle-data bridge.</p>
+<dl class="rows">
+<dt>Charge rate</dt><dd>8 A, 16 A or 32 A.</dd>
+<dt>Charge limit</dt><dd>50 to 100 %, with − and +.</dd>
+<dt>Charging now</dt><dd>Whether the car is plugged in; start or stop charging.</dd>
+<dt>Charging power limit</dt><dd>For information.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="tires">11. Tires</h2>
+{{shot set-11-tires}}
+<dl class="rows">
+<dt>Tire pressures</dt><dd>Front left, front right, rear left, rear right, and the calibration state.</dd>
+<dt>Reset tire pressures</dt><dd>Starts the car's calibration. Park only, with the bridge.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="abrp-live-data">12. ABRP live data</h2>
+{{shot set-12-abrp-live-data}}
+<p>Sends the car's battery %, speed, position and power to A Better Routeplanner, so it plans with real data.</p>
+<dl class="rows">
+<dt>Your ABRP token</dt><dd>From ABRP: car settings, Live data, Generic.</dd>
+<dt>Iternio API key</dt><dd>From Ocean Live.</dd>
+<dt>Send live data</dt><dd>Switch.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="profiles">13. Profiles</h2>
+{{shot set-13-profiles}}
+<p>Adds, renames and manages drivers, and links them to an Ocean Live account. See <a href="profiles.html">Who's driving</a>.</p>
+<dl class="rows">
+<dt>Drivers</dt><dd>One row per driver; the current one is marked “driving”.</dd>
+<dt>Add a driver</dt><dd>Adds a profile.</dd>
+<dt>Don't ask at start</dt><dd>Carry on with the last driver instead of asking.</dd>
+<dt>Climate profiles and key fob</dt><dd>Also held by profiles, according to the feature list.</dd>
+</dl>
+{{/shot}}
+{{fig set-13-profiles-2}}
+
+<h2 id="theme">14. Theme</h2>
+{{shot set-14-theme}}
+<p>The whole look: background, cards, corners, dock, fonts and colours, applied at once. Driftwood is light by day and turns
+to the deep sea at night, with the map; the others are dark at every hour. Midnight is the calmest for night driving.</p>
+<dl class="rows">
+<dt>Classic</dt><dd>Driftwood, Ocean, Midnight, Aurora, Ember, Forest, …</dd>
+<dt>Fun</dt><dd>Synthwave, Terminal, Arcade, Night Sky, Blossom, Carbon, …</dd>
+</dl>
+{{/shot}}
+
+<h2 id="motion-effects">15. Motion effects</h2>
+{{shot set-15-motion-effects}}
+<dl class="rows">
+<dt>Moving background and animations</dt><dd>Off keeps Driftwood fastest on the car: the background, wheels, equalizer and
+art stay still. Screen changes still animate. Off by default.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="road-view">16. Road view</h2>
+{{shot set-16-road-view}}
+<dl class="rows">
+<dt>Road view card on Home (Beta)</dt><dd>What driver assist sees around the car, as a card on Home. Read only. Needs the
+vehicle-data bridge. The full view is in <a href="car.html#road">Car, Road</a>.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="quick-settings">17. Quick settings</h2>
+{{shot set-17-quick-settings}}
+<dl class="rows">
+<dt>Swipe down for quick settings</dt><dd>Pull down from the very top of the screen for the <a href="quick-settings.html">quick settings</a> sheet.</dd>
+<dt>Over other apps</dt><dd>The same swipe over maps, music and other apps, through Driftwood's buttons service. Not over CoastPlay.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="wi-fi">18. Wi-Fi</h2>
+{{shot set-18-wi-fi}}
+<dl class="rows">
+<dt>Wi-Fi</dt><dd>Switch, and the network you are connected to. Use your phone's hotspot or home Wi-Fi.</dd>
+<dt>Android's Wi-Fi settings</dt><dd>Opens Android's own page.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="driving-side">19. Driving side</h2>
+{{shot set-19-driving-side}}
+<dl class="rows">
+<dt>Left-hand drive / Right-hand drive</dt><dd>The dock, floating buttons and climate controls move to the driver's side.</dd>
+<dt>Reset floating buttons position</dt><dd>Puts the floating buttons back.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="dock-position">20. Dock position</h2>
+{{shot set-20-dock-position}}
+<dl class="rows">
+<dt>Slider</dt><dd>Moves the dock up or down until it sits just above the climate buttons. On the car only.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="dock-tabs">21. Dock tabs</h2>
+{{shot set-21-dock-tabs}}
+<dl class="rows">
+<dt>One switch per page</dt><dd>Drive · Charge, Route, Navigate; Media · Listen, Watch; Car · Controls, Battery, Climate, Road;
+Apps · Apps, Store. Home and Settings can't be hidden.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="dock-shortcuts">22. Dock shortcuts</h2>
+{{shot set-22-dock-shortcuts}}
+<dl class="rows">
+<dt>Climate strip on the dock too</dt><dd>Climate, AUTO, defrost and the shortcuts at the foot of the dock.</dd>
+<dt>On the dock, in order</dt><dd>Up to four shortcuts, with up, down and remove buttons.</dd>
+<dt>Add</dt><dd>More shortcuts, including a favourite app. See <a href="dock.html#shortcut-choices">the choices</a>.</dd>
+<dt>Back to the usual shortcuts</dt><dd>Resets the list.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="12-v-battery">23. 12 V battery</h2>
+{{shot set-23-12-v-battery}}
+<dl class="rows">
+<dt>12 V battery alerts</dt><dd>A message and a highlighted card on Home when the 12 V battery's grade gets worse. The guard keeps
+watching either way (<a href="car.html#details">Battery, Details</a>).</dd>
+</dl>
+{{/shot}}
+
+<h2 id="trips">24. Trips</h2>
+{{shot set-24-trips}}
+<dl class="rows">
+<dt>Price per kWh</dt><dd>Used for the cost of trips and charging sessions in <a href="car.html#history">Battery, History</a>.</dd>
+<dt>Clear history</dt><dd>Clears the trip history, according to the feature list.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="chargers">25. Chargers</h2>
+{{shot set-25-chargers}}
+<dl class="rows">
+<dt>Open Charge Map key</dt><dd>Optional. With a free Open Charge Map API key, the <a href="drive.html#charge">Charge tab</a>
+also shows which chargers are working. <em>Save</em> stores it.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="voice">26. Voice</h2>
+{{shot set-26-voice}}
+<dl class="rows">
+<dt>Voice commands</dt><dd>Tap the mic and say what you want; nothing listens until you tap. Recognised on the car; nothing is sent anywhere.</dd>
+<dt>Voice model</dt><dd>English (US), about 40 MB, downloaded once over Wi-Fi or the hotspot.</dd>
+<dt>Microphone tests</dt><dd>Checks the way Driftwood opens the microphone; “Test all” tries every way (up to half a minute).
+<em>Grant it</em> gives the permission.</dd>
+<dt>Speak replies</dt><dd>Say the answer aloud too. The answer is always on screen.</dd>
+<dt>Pause music while listening</dt><dd>The car's microphone hears the speakers, so music makes commands harder to catch.
+Only what was paused is resumed.</dd>
+<dt>Natural voice (online)</dt><dd>Needs the Ocean Live sign-in (Settings, Copilot); until then Driftwood uses its offline voice.
+With it, the text of each reply goes to Ocean Live's server to be spoken.</dd>
+<dt>Voice choices</dt><dd>Luna, Asteria, Athena, Hera, Orion, Apollo, Arcas, Zeus.</dd>
+<dt>Listen for “Hey Nova”</dt><dd>Say “Hey Nova” instead of tapping the mic. Listens only while the screen is on. Off by default.</dd>
+<dt>What can I say</dt><dd>Example commands for Screens, Apps, Music, Charging, Questions, Navigation and Other. Car controls
+(climate, locks, windows) aren't available by voice. Apps off the driving list open in Park only.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="copilot">27. Copilot</h2>
+{{shot set-27-copilot}}
+<p>Ask Driftwood questions in your own words, for example “find a fast charger on my way that has coffee” or “why is my range
+lower today?”. Tap the mic and ask. It needs the voice model, the internet and an Ocean Live sign-in (a code sent by email,
+in Park). The same sign-in enables Navigate.</p>
+<dl class="rows">
+<dt>Use the copilot</dt><dd>Questions that aren't voice commands go to the copilot.</dd>
+<dt>Privacy text</dt><dd>The group explains in full what is sent where, including to Ocean Live's server, Cloudflare Workers AI,
+Claude (Anthropic) and OpenStreetMap routing. Read it on the screen before turning the copilot on.</dd>
+</dl>
+<p>The copilot can look things up and start navigation. It never controls the car.</p>
+{{/shot}}
+
+<h2 id="map">28. Map</h2>
+{{shot set-28-map}}
+<dl class="rows">
+<dt>Map colours</dt><dd>Auto, Day or Night. Auto shows the light map by day and the dark map at night, from sunrise and sunset
+where the car is (or 7 am to 7 pm before there's a position). The open map switches by itself.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="route-planner">29. Route planner</h2>
+{{shot set-29-route-planner}}
+<p>Driftwood learns this car's consumption from your drives (speed, temperature, wind, hills) and predicts the charge you'll
+arrive with. The plan is made on the car.</p>
+<dl class="rows">
+<dt>Arrive with at least</dt><dd>5 to 30 %.</dd>
+<dt>Reach each charging stop with</dt><dd>5 to 20 %.</dd>
+<dt>Chargers to plan with</dt><dd>50, 100 or 150 kW and up.</dd>
+<dt>Plan for consumption</dt><dd>Average, Careful or Very careful.</dd>
+<dt>Units</dt><dd>Miles or Kilometres.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="updates">30. Updates</h2>
+{{shot set-30-updates}}
+<dl class="rows">
+<dt>Install updates by themselves</dt><dd>Firmware and the Driftwood app install in Park (for the Driftwood app, tap Install on
+Android's screen).</dd>
+<dt>Install and update CoastPlay</dt><dd>CarPlay and Android Auto, as a separate app next to Driftwood. Installs and updates in Park.
+<em>Install CoastPlay now</em> installs it at once.</dd>
+<dt>CoastPlay beta</dt><dd>Takes CoastPlay's beta builds as soon as they're out, instead of only verified ones.</dd>
+<dt>Beta updates</dt><dd>Earlier, less tested Driftwood updates.</dd>
+<dt>Update card</dt><dd>A waiting update appears as a card with its version and a release note.</dd>
+<dt>Check for updates now</dt><dd>Checks at once. Driftwood also checks by itself about every six hours.</dd>
+</dl>
+{{/shot}}
+
+<h2 id="about">31. About</h2>
+{{shot set-31-about}}
+<dl class="rows">
+<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 30) and the note that Driftwood is the new name of Nova.</dd>
+<dt>Credits</dt><dd>The car drawing, the fonts and the BatteryBuddy dashboard.</dd>
+<dt>Show the tour again</dt><dd>Replays the <a href="first-start.html#tour">first-start tour</a>.</dd>
+<dt>Drive check</dt><dd>Opens the <a href="first-start.html#drive-check">Drive check</a> (Driftwood and CoastPlay while driving).</dd>
+<dt>Developer options</dt><dd>Switch: “ADB tools, car checks, tests and uploads”. Adds the
+<a href="developer.html">developer groups</a> to the list. For advanced users.</dd>
+</dl>
+{{/shot}}

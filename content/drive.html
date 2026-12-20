@@ -1,0 +1,53 @@
+<p class="lead">The Drive space has three tabs: <strong>Navigate</strong> for Driftwood's own turn-by-turn
+navigation, <strong>Route</strong> for trip planning with charging stops, and <strong>Charge</strong> for chargers
+near the car. Typing a destination works in Park only.</p>
+
+<h2 id="navigate">Navigate</h2>
+{{shot tab-navigate}}
+<p>Routes and search come from Ocean Live's map service, so navigation needs the same <strong>Ocean Live sign-in</strong>
+as the copilot (<a href="settings.html#copilot">Settings → Copilot</a>) and an internet connection. Without it,
+the tab shows “Sign in to Ocean Live (Settings, Copilot) to use navigation” and an <strong>Open Settings</strong> button.</p>
+<p>Signed in, Navigate offers:</p>
+<ul>
+<li><strong>Search</strong>: results with their distance; far-away ones are marked, and one address that matches two
+places shows both side by side.</li>
+<li><strong>Fastest or Eco</strong>: a route preview with both choices. Eco keeps to a lower top speed.</li>
+<li><strong>Arrival battery</strong>: a warning when you would arrive below your reserve, and charging stops added to the route.</li>
+<li><strong>Turn-by-turn</strong>: a map with a next-turn banner, lanes, speed limit and arrival strip. It keeps guiding
+when you leave the tab, and lists the upcoming turns if the map can't start. Directions can also show on the driver display.</li>
+<li><strong>Map colours</strong> in your theme's colours: Auto, Day or Night (<a href="settings.html#map">Settings → Map</a>).</li>
+</ul>
+{{/shot}}
+
+<h2 id="route">Route</h2>
+{{shot tab-route}}
+<p>Type a destination as a place, an address or “lat, lon” (in Park), or pick one from Favourites and Recent places,
+then tap <strong>Search</strong>. The trip plan shows:</p>
+<ul>
+<li>battery on arrival, time and distance;</li>
+<li>numbered charging stops and a battery strip along the route;</li>
+<li>if the trip can't be done, why, with a <strong>Find a fast charger</strong> button.</li>
+</ul>
+<p><strong>Navigate</strong> opens your maps app; star a Recent place to keep it as a favourite. Driftwood learns this
+car's consumption from your drives. The planner's choices (arrival reserve, charge at each stop, charger power,
+consumption, units) are in <a href="settings.html#route-planner">Settings → Route planner</a>.</p>
+<p>Routes come from OpenStreetMap and FOSSGIS Valhalla, weather from Open-Meteo, as credited at the foot of the tab.</p>
+{{/shot}}
+
+<h2 id="charge">Charge</h2>
+{{shot tab-charge}}
+<p>Shows chargers around the car on a map with distance rings, and in a list, nearest first. DC fast chargers stand out.
+It needs an internet connection.</p>
+<ul>
+<li><strong>DC fast</strong> shows only chargers of 40 kW or more; <strong>Refresh</strong> searches again.</li>
+<li>Tap a charger for its operator, address, points, access and hours, with <strong>Navigate</strong> and <strong>Copy address</strong>.</li>
+<li>To see which chargers are working, add a free Open Charge Map key in <a href="settings.html#chargers">Settings → Chargers</a>.</li>
+<li>While the car is plugged in and charging, a “Charging · from the car” card appears (needs the vehicle-data bridge).</li>
+</ul>
+{{/shot}}
+
+<h2 id="maps-apps">Other maps apps</h2>
+<p>Driftwood works with Organic Maps, OsmAnd, Google Maps, Waze and ABRP. It reads Google Maps' and Waze's directions
+for the driver display (it needs notification access for that). The <a href="first-start.html#tour-07">tour</a>
+installs the free eSpeak voice so map apps can speak, and
+<a href="settings.html#abrp-live-data">Settings → ABRP live data</a> sends live car data to A Better Routeplanner.</p>

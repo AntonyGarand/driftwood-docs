@@ -1,0 +1,156 @@
+<div class="callout advanced"><p><strong>For advanced users.</strong> Everything on this page is shown only when
+<strong>Settings → About → Developer options</strong> is on. These tools read the car's systems, change Android settings
+or upload reports to Ocean Live. If you are not sure what a button does, leave it alone.</p></div>
+
+<p>With Developer options on, the Settings list gains two groups after About: <strong>Dashcam (test)</strong> and
+<strong>Developer tools</strong>. Buttons marked “(uploads)” send data to Ocean Live.</p>
+
+<h2 id="dashcam">Dashcam (test)</h2>
+{{shot dev-dashcam-test}}
+<p>Records the car's camera in a loop, to the car's own storage or a USB stick: short clips, oldest deleted first.
+No sound, nothing on screen, and only in Drive. The screen asks you to check your local rules on dashcams before you turn it on.</p>
+<dl class="rows">
+<dt>Record</dt><dd>Switch.</dd>
+<dt>Record to</dt><dd>Car's storage or USB stick. The loop stays small and recording pauses if the car has under 3 GB free.
+Uninstalling Driftwood deletes the clips.</dd>
+<dt>Clip length</dt><dd>1, 2, 3 or 5 minutes.</dd>
+<dt>Space for the loop</dt><dd>1 to 4 GB.</dd>
+<dt>Camera</dt><dd>Which camera to record.</dd>
+</dl>
+<p>While recording, a notification offers <strong>Save last minute</strong> and <strong>Stop</strong>. Saved clips can be deleted here.
+Dashcam can also be a <a href="dock.html#shortcut-choices">dock shortcut</a>.</p>
+{{/shot}}
+
+<h2 id="developer-tools">Developer tools</h2>
+{{shot dev-developer-tools}}
+<p>A single button, <strong>Open developer tools</strong>, opens a page of collapsible groups (ADB tools, car checks, tests
+and uploads). The page has a <em>Back to settings</em> button. The groups follow, in the order they appear on the page.</p>
+{{/shot}}
+
+<h3 id="adb-on-this-car">ADB on this car</h3>
+{{shot dev-adb-on-this-car}}
+<p>The status of the car's debug service (ADB), with buttons to retry, give Driftwood extra permissions (reading the system
+log, dumping services, changing secure settings; Driftwood restarts after a permission change), upload a car data dump,
+and a display check that puts “DISPLAY 1” and “DISPLAY 2” on the extra screens for 20 seconds.</p>
+{{/shot}}
+
+<h3 id="adb-to-my-computer">ADB to my computer</h3>
+{{shot dev-adb-to-my-computer}}
+<p>Driftwood connects out to your computer and joins it to this car's ADB, so adb on the computer reaches the car directly,
+with the same rights as Driftwood's ADB (not root). Type the computer's address and turn the switch on. It switches
+itself off after 2 hours. The command to run on the computer is shown on the screen.</p>
+{{/shot}}
+
+<h3 id="remote-diagnostics">Remote diagnostics</h3>
+{{shot dev-remote-diagnostics}}
+<p>Lets Ocean Live run checks on this car remotely, only while the switch is on (off by default). Driftwood asks Ocean Live for
+a command every 20 seconds, runs it through this car's ADB and sends back the output. Only this car (once approved), and only
+Ocean Live's release key can send commands.</p>
+{{/shot}}
+
+<h3 id="app-library">App library</h3>
+{{shot dev-app-library}}
+<p>The apps chosen for this car on Ocean Live's hardware site, each with its size and an Install button, plus Refresh.</p>
+{{/shot}}
+
+<h3 id="install-an-app">Install an app</h3>
+{{shot dev-install-an-app}}
+<p>From a download link (the APK itself, not the web page) or a file on a USB stick. Android's install screen opens in Park:
+tap Install. <em>Download and install</em> stays greyed out until a link is typed.</p>
+{{/shot}}
+
+<h3 id="commands">Commands</h3>
+{{shot dev-commands}}
+<p>Type a command and <em>Run</em> it (or <em>Run and upload</em>). The group also holds the bridges for connecting a computer:
+a Wi-Fi bridge (anyone on the same Wi-Fi could use it while it's on, so only on your own network; it turns off after 30 minutes),
+a Bluetooth network through a phone's hotspot, a reverse bridge to a computer, and reconnect automatically.</p>
+{{/shot}}
+
+<h3 id="car-controls-test">Car controls (test)</h3>
+{{shot dev-car-controls-test}}
+<p>Test buttons for climate, windows, recirculation, ambient light and seat heat, through Fisker's own Alexa car controls:
+Driftwood sends the same message Alexa would. Try one at a time in Park, then <em>Check what Fisker did</em> (uploads).</p>
+{{/shot}}
+
+<h3 id="climate-check">Climate check</h3>
+{{shot dev-climate-check}}
+<p>Upload buttons that record how the car's climate buttons are built and behave, with step-by-step instructions for the
+climate screen, the physical buttons and adaptive cruise.</p>
+{{/shot}}
+
+<h3 id="media-sources-check">Media sources check</h3>
+{{shot dev-media-sources-check}}
+<p>Uploads what the car's media service offers (Bluetooth, USB) and the media sessions, to set up Bluetooth audio.</p>
+{{/shot}}
+
+<h3 id="home-screen">Home screen</h3>
+{{shot dev-home-screen}}
+<p>Which app the car's Home goes to and starts on: <em>Make Driftwood the home screen</em> or <em>Back to Fisker's</em>.
+The floating Home button's long press always opens Fisker's.</p>
+{{/shot}}
+
+<h3 id="newer-android-check">Newer Android check</h3>
+{{shot dev-newer-android-check}}
+<p>Read-only: the kernel, partitions, A/B slots, vendor interfaces and HALs, uploaded so a newer Android can be judged.
+Changes nothing.</p>
+{{/shot}}
+
+<h3 id="app-crashes">App crashes</h3>
+{{shot dev-app-crashes}}
+<p>After an app crashes, <em>Crash report (uploads)</em> sends why: the crash log, the WebView and Google services versions, and memory.</p>
+{{/shot}}
+
+<h3 id="memory">Memory</h3>
+{{shot dev-memory}}
+<p><em>Free memory</em> closes the background processes of the apps you installed (never Fisker's, Bluetooth or Android's own,
+nothing on screen or playing) and shows the free memory before and after. <em>Speed up all apps</em> compiles every installed
+app ahead of time; it takes a few minutes, and apps open and run faster afterwards.</p>
+{{/shot}}
+
+<h3 id="boot-lock">Boot lock</h3>
+{{shot dev-boot-lock}}
+<p>Whether this car's bootloader accepts Android images that aren't the car maker's. Only reads. A unit that does not report it
+shows <em>Unknown</em>, with a button to send the result to Ocean Live.</p>
+{{/shot}}
+
+<h3 id="back-button">Back button</h3>
+{{shot dev-back-button}}
+<p>Explains the floating Back button over every app (tap: Back, hold: Home, drag: move it) and opens Android's Accessibility
+settings to turn on “Driftwood back button”.</p>
+{{/shot}}
+
+<h3 id="system-screens">System screens</h3>
+{{shot dev-system-screens}}
+<p>Screens of the head unit that any app may open (found by the car probe). Look only: the buttons open them for you to look at,
+and nothing is pressed for you.</p>
+{{/shot}}
+
+<h3 id="network-check">Network check</h3>
+{{shot dev-network-check}}
+<p>This unit's addresses, whether ADB answers on it, and whether your computer is reachable from here.</p>
+{{/shot}}
+
+<h3 id="car-probe">Car probe</h3>
+{{shot dev-car-probe}}
+<p>Lists what this head unit's car interface lets an app read (vehicle properties, sensors, services), saves a report and
+uploads it for the owner. It only reads; nothing is sent to the car.</p>
+{{/shot}}
+
+<h3 id="car-data-vhal">Car data (VHAL)</h3>
+{{shot dev-car-data-vhal}}
+<p>Browse and try every vehicle property through the vehicle-data bridge, if the car has it: search, category filters,
+<em>Settable</em> and <em>Live</em> switches, and <em>Copy values</em>. Tap a property to read it. Head-unit commands can be set
+in Park, each one confirmed. Meanings are unconfirmed until checked on the car.</p>
+{{/shot}}
+
+<h3 id="performance">Performance</h3>
+{{shot dev-performance}}
+<p>Start time, frame times, memory and app size, and whether Driftwood has compiled itself ahead of time, with
+<em>Compile now</em> and buttons to copy or upload a report.</p>
+{{/shot}}
+
+<h3 id="stream-test">Stream test (Driftwood Box)</h3>
+{{shot dev-stream-test-driftwood-box}}
+<p>Shows video from a computer on your network and times each tap until the picture changes, to check how responsive
+streaming is. Tap the picture a few times, then stop and upload.</p>
+{{/shot}}
