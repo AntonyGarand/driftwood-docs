@@ -3,7 +3,8 @@
 A community-made user guide for **Driftwood**, the launcher (home-screen replacement) from the Ocean Live project for the
 centre screen of the **Fisker Ocean**. The guide documents **Driftwood 2.0.0, build 38** (updated 2026-12-20) and is ordered by what a new owner
 does first: the Home screen, quick settings, the dock, profiles, the first-start tour, the settings for day one, then every
-space, the full Settings reference, the complete feature reference and the developer tools.
+space, the full Settings reference, the complete feature reference, the developer tools, About this guide and
+a What's new page with the changes between builds.
 
 **Read it at <https://antonygarand.github.io/driftwood-docs/>.**
 

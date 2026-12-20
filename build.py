@@ -64,6 +64,8 @@ PAGES = [
      "Dashcam (test) and the developer tools page, shown only with Developer options on."),
     ("about", "About this guide", "About this guide",
      "The version documented, how the screenshots were taken, and the disclaimer."),
+    ("changelog", "What's new (changelog)", "What's new in Driftwood",
+     "What changed between Driftwood builds: build 38 and build 30."),
 ]
 
 # Caption edits: replace the manifest caption where it needs to be clearer or more exact.

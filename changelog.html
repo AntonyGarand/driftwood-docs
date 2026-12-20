@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What&#x27;s new in Driftwood | Driftwood user guide</title>
+<meta name="description" content="What changed between Driftwood builds: build 38 and build 30. Unofficial, community-made guide to Driftwood 2.0.0 (build 38) for the Fisker Ocean.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
+<span class="badge">Unofficial · Driftwood 2.0.0 (build 38)</span>
+<details class="menu"><summary>Contents</summary>
+<nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html" aria-current="page"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
+</header>
+<div class="wrap">
+<nav class="sidebar" aria-label="Guide pages"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html" aria-current="page"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav>
+<main id="main" tabindex="-1">
+<h1>What&#x27;s new in Driftwood</h1>
+<p class="lead">What changed between Driftwood builds, written for owners. Ocean Live publishes new builds to the car's
+update feed and Driftwood updates itself (Settings → Updates). The version on your car is shown in Settings → About.</p>
+
+<h2 id="b38">Build 38 · December 2026</h2>
+<p>The newest public stable build when this guide was updated. Ocean Live's update feed labels it
+“AutoKit opens while dri…” (the label is cut short in the feed); it was first seen there on 20 December 2026.
+Builds 31 to 38 arrived after build 30, and this guide has no separate notes for builds 31 to 37: the list below is
+the whole difference between build 30 and build 38.</p>
+
+<h3 id="b38-apps">Apps while driving</h3>
+<ul>
+<li><strong>More apps open while driving.</strong> Build 30 allowed only a fixed list of apps outside Park (Ocean Live's
+apps, Google Maps, Waze, OsmAnd, Spotify, YouTube Music, Pandora, Pocket Casts, ABRP, CoastPlay and NewPipe) and dimmed
+every other app. Build 38 sorts the installed apps by kind: <strong>video apps, games, photo viewers and web browsers
+wait for Park; every other app opens at any speed.</strong> Organic Maps, for example, now opens while driving. Driftwood
+builds its list in the background after it starts; until that is ready, the old rule applies.</li>
+<li><strong>AutoKit opens while driving.</strong> It is never dimmed in Apps, never refused by voice, a dock shortcut or
+Start with the car, and never covered by Driftwood's drive screen.</li>
+<li><strong>The drive screen covers more apps.</strong> When the car is known to be driving, Driftwood's drive screen now
+also covers a game, photo viewer or browser left in front, not only video apps. Sound keeps playing.</li>
+<li><strong>New wording.</strong> The Apps tab header says “Video, games and browsers open in Park.” (it said
+“Some apps open only in Park.”); a dock shortcut to an app that waits says
+“&lt;App&gt;: video, games and browsers open in Park”; the voice reply is “Video, games and browsers open in Park.”</li>
+</ul>
+<p>Details: <a href="apps.html#driving">Apps: which apps open while driving</a>.</p>
+<p><em>Note:</em> the guide inside the app still describes the old rule in a few places, for example “Other apps, video
+and typing wait for Park”, and the Voice settings screen still says “Apps that are off the driving list open in Park
+only.” The rule above is what build 38 does.</p>
+
+<h3 id="b38-battery">Battery tab: the Charging card</h3>
+<div class="pair"><figure class="shot" id="shot-battery-charging-card"><a class="zoom" href="images/battery-charging-card.webp"><img src="images/battery-charging-card.webp" alt="Tapping More on the Charging strip opens a card with power, battery, range, the charge limit and the charge rate buttons, above the Battery dashboard." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Tapping More on the Charging strip opens a card with power, battery, range, the charge limit and the charge rate buttons, above the Battery dashboard.<span class="emu"><span class="emu-label">Emulator:</span> &quot;Not in Demo&quot; and the greyed charge-limit and charge-rate buttons appear because the emulator runs the demo car.</span></figcaption></figure><div class="pair-text"><p>A new <strong>Charging</strong> card sits between the Dashboard / Details / History switch and the view below it.
+Closed, it is one line, for example “Not plugged in · 95 % · 282 mi · limit 80 %”, with a <strong>More</strong> link.
+Open, it shows the charging power, the battery level and the range, the charge limit and the charge rate, with the same
+Start/Stop charging button, charge-limit −/+ and charge-rate buttons as Settings → Charging. It reads the car about every
+two seconds while the tab is on screen. The Dashboard, Details and History views now start below the card.</p></div></div>
+<p>Details: <a href="car.html#charging-card">Car: the Charging card</a>.</p>
+
+<h3 id="b38-charging">Charging</h3>
+<ul>
+<li><strong>“Plugged in” is judged differently.</strong> Driftwood now also reads the car's charge-plug lamp: the car
+counts as plugged in when the charge cable is detected <em>or</em> the lamp is on. As a side effect, a car with at least
+1 kW of battery power and an unusual cable reading (nothing, a V2V or a V2L adapter) now counts as charging, so the
+quick-settings <em>Stop charging</em> tile can appear.</li>
+</ul>
+
+<h3 id="b38-navigation">Navigation (needs an Ocean Live sign-in)</h3>
+<ul>
+<li><strong>Trips sent from the phone.</strong> While you are signed in, online and the screen is on, the car checks
+Ocean Live for a trip sent to your account. When there is one, it switches to the Navigate tab by itself, says where it
+is going and starts guiding at once, with the phone's charging stops as fixed stops. A 15-second “New trip from your
+phone” pill with <strong>Undo</strong> goes back to the previous trip. The car tells Ocean Live when it picked up,
+finished or dismissed such a trip; it sends no position or battery data with that. Ocean Live must also have turned the
+feature on for your account. There is no setting for it, and nothing happens while you are signed out.</li>
+<li><strong>A narrower Eco choice.</strong> In the route preview, an Eco card now appears only when the eco route takes at
+most 10 minutes, or 20 % of the fastest time, longer than Fastest.</li>
+</ul>
+<p>Details: <a href="drive.html#phone-trips">Drive: trips sent from your phone</a> and
+<a href="drive.html#navigate">Navigate</a>.</p>
+
+<h3 id="b38-smaller">Smaller changes</h3>
+<ul>
+<li><strong>Start with the car</strong> waits, away from Park, until Driftwood's list of app kinds is loaded, for up to
+30 seconds.</li>
+<li><strong>Wi-Fi settings</strong>: the status line says “Checking…” until the first reading, and <strong>Connect</strong>
+stays greyed while a connection attempt runs.</li>
+<li><strong>Settings groups</strong> open and close with a fade instead of growing and shrinking.</li>
+<li><strong>Dock position</strong> saves its value once when you let go of the slider (same range and default as before).</li>
+<li><strong>One main screen.</strong> When Driftwood opens, extra copies of its main screen are closed, and opening
+Driftwood (the floating Home button, start with the car, coming back after a drive) brings the existing screen to the
+front instead of starting a second one.</li>
+<li>App names under dock buttons, the OBD adapter list and the car-data status now load in the background, and the
+“DID ranges” field no longer turns what you type into capitals as you type.</li>
+</ul>
+
+<h2 id="b30">Build 30 · 19 December 2026 · “Charging fixes”</h2>
+<p>The build this guide described before. What a driver notices:</p>
+<ol>
+<li><strong>Charging settings were reworked.</strong>
+<ul>
+<li><em>Charge rate</em> is three buttons, <strong>8 A, 16 A or 32 A</strong>, instead of a stepper from 6 to 48 A. The
+value is sent once and not read back, so Driftwood says “not confirmed on this car yet”.</li>
+<li>While the car is charging, Driftwood watches the charging power for 8 seconds after a rate change and shows the
+change as a hint, for example “7.2 kW → 5.8 kW”.</li>
+<li><em>Plugged in</em> means the charge cable is detected; a V2V or V2L adapter is shown as such, and power leaving the
+battery no longer counts as “charging”. Start/Stop charging can answer “Charge cable not read”. (Build 38 changed this
+rule again: see above.)</li>
+<li>ABRP live data stops at once when you switch it off (it could keep running, or run twice).</li>
+</ul></li>
+<li><strong>Climate strip: tap instead of swipe.</strong> Temperature, fan and volume each get a “−” zone on the left and
+a “+” zone on the right; “tap, then swipe” is gone. Each page has seven buttons with one <strong>Climate</strong> button
+in the middle.</li>
+<li><strong>The fan can be switched off.</strong> At fan speed 1, “−” switches the climate (A/C) off and the strip shows
+<strong>Off</strong>; “+” switches it back on.</li>
+<li><strong>Speakers off.</strong> Tapping the speaker icon on the strip sets the volume to 0 and remembers the old level;
+tapping it again (or “+”) restores it.</li>
+<li><strong>New “Steering wheel” card on the Car tab</strong>, on the car's own screen. <em>Adjust</em> puts the car into
+steering-column adjust mode; you then use the left scroll wheel on the wheel itself and tap <em>Done</em>. It also ends
+after 60 seconds, when gear leaves Park, in Demo mode, or when the screen is left. The card itself says “Not yet tested
+in the car. Park only; ends by itself after 60 s.”</li>
+<li><strong>Car buttons are left to Fisker's launcher by default.</strong> If you never changed “Use the car's buttons”
+and Fisker's launcher is still installed, Driftwood no longer acts on the steering-wheel and floating buttons, nor
+writes ambient and button-light settings that were never saved.</li>
+<li><strong>Fisker's own screens open only when Fisker's app can be launched</strong>; otherwise a message says
+“Fisker's screen isn't on this car”. Fisker-backed dock shortcuts hide themselves when the launcher is removed, and
+“Remove / bring back Fisker's launcher” now also needs the vehicle-data bridge.</li>
+<li><strong>Calmer and quicker:</strong> no car reads while the screen is off; the app lists for Apps, Watch, Store and
+two settings screens load in the background (“Finding apps…” the first time).</li>
+</ol>
+
+<h2 id="earlier">Earlier builds</h2>
+<p>This guide has no notes for builds before 30. One thing worth knowing: Driftwood is the new name of Nova, Ocean Live's
+earlier car-screen launcher. The About screen in the app says: “Your settings, profiles and updates carry on as
+before.”</p>
+
+<nav class="pager" aria-label="Previous and next page"><a class="prev" href="about.html"><span>Previous</span> About this guide</a></nav>
+</main>
+</div>
+<footer class="site-footer">
+<p>Unofficial community guide to Driftwood 2.0.0 (build 38). Not affiliated with Fisker or with Ocean Live.
+Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
+<a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
+</footer>
+<dialog id="lightbox" aria-label="Screenshot at full size">
+<form method="dialog"><button class="lb-close" aria-label="Close">×</button></form>
+<img alt="">
+<p class="lb-cap"></p>
+<a class="lb-open" href="#">Open the image file</a>
+</dialog>
+</body>
+</html>
