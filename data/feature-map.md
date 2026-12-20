@@ -302,8 +302,8 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
 | SET-00 | Help | Opens the built-in guide (SH-56). | Any |
-| SET-01 | Demo mode | Shows sample car data on the screens. | Any |
 | SET-02 | Car data → Source | Sets the car-data source (this car's head unit, an OBD adapter, or Demo car), the battery variant and the adapter. | Any |
+| SET-01 | Demo mode | Not a group of its own in build 30: pick *Demo car* inside Car data (SET-02). Shows sample car data on the screens. | Any |
 | SET-35 | Fault code descriptions | Looks up fault codes: module, likely causes, what to do. Sits between Car data and Driver display in the list. | Car, Net |
 | SET-03 | Driver display | Sets Show on driver display, which screen, units, warning lights and turn-by-turn rows (see DD-01 to DD-09). | Any |
 | SET-04 | Driftwood while driving | Offers: keep Driftwood on screen in Drive; on top in every gear; open Driftwood instead of Fisker's home; free memory at start; open FiPilot's speed warning at start; set climate to Auto at start (teach it first); Driftwood climate strip (CS-01). | Car |
@@ -320,6 +320,7 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | SET-15 | Motion effects | Controls the moving background and animations. | Any |
 | SET-16 | Road view | Controls the Road card on Home (HOME-08). | Car, Bridge |
 | SET-17 | Quick settings | Controls the swipe, showing over other apps, and notes (see SH-39). | Any |
+| SET-26 | Wi-Fi | Joins a hotspot or home Wi-Fi, and holds a button that opens Android's Wi-Fi settings. | Car |
 | SET-18 | Driving side | Sets left- or right-hand drive (SH-14). | Any |
 | SET-19 | Dock position | Moves the dock with a slider (SH-13). | Car |
 | SET-20 | Dock tabs | Shows one switch per tab (SH-12). | Any |
@@ -328,7 +329,6 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | SET-23 | Trips | Sets the price per kWh and clears the trip history. | Any |
 | SET-24 | Chargers | Holds the Open Charge Map key (CHG-04). | Net |
 | SET-25 | Voice | Sets up voice (see section 7). | Any |
-| SET-26 | Wi-Fi | Joins a hotspot or home Wi-Fi. | Car |
 | SET-27 | Copilot | Sets up the copilot (see section 8). | Sign-in |
 | SET-28 | Map | Sets the map colours: Auto, Day or Night (NAV-05). | Any |
 | SET-29 | Route planner | Sets "Arrive with at least", "Reach each stop with", "Chargers to plan with", consumption and units. | Any |
