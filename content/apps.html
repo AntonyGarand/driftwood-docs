@@ -3,16 +3,32 @@
 
 <h2 id="apps">Apps</h2>
 {{shot tab-apps}}
-<p>Every installed app, sorted by name, with a <strong>Search apps</strong> box. While driving, apps that are not on
-Driftwood's driving list are dimmed; they open in Park.</p>
+<p>Every installed app, sorted by name, with a <strong>Search apps</strong> box (search works in Park). While driving,
+video apps, games, photo viewers and browsers are dimmed and the header says “Video, games and browsers open in Park.”</p>
 <p>Below the grid: a <strong>Driftwood Store</strong> card (“Apps for the car, and their updates”, <em>Open Store</em>)
 and a list of shortcuts.</p>
 {{/shot}}
 
+<h3 id="driving">Which apps open while driving</h3>
+<p>Driftwood sorts the installed apps by kind. When the car is not in Park:</p>
+<ul>
+<li><strong>video apps, games, photo viewers and web browsers</strong> wait for Park;</li>
+<li><strong>every other app</strong> opens at any speed;</li>
+<li>Ocean Live's apps, Google Maps, Waze, OsmAnd, Spotify, YouTube Music, Pandora, Pocket Casts, ABRP, NewPipe, CoastPlay
+and AutoKit <strong>always open</strong>.</li>
+</ul>
+<p>The same rule applies everywhere: a dock shortcut to an app that waits says
+“&lt;App&gt;: video, games and browsers open in Park”, and voice answers “Video, games and browsers open in Park.”
+Driftwood loads its list of app kinds in the background after it starts.</p>
+<p><strong>AutoKit</strong>, the CarPlay app, opens at any time, like CoastPlay: it is never dimmed here, never refused by
+voice, a dock shortcut or <a href="settings.html#start-with-the-car">Start with the car</a>, and Driftwood's drive screen
+never covers it. Once the car is known to be driving, that drive screen covers a video app, game, photo viewer or browser
+left in front; audio keeps playing. It never does so in Reverse.</p>
+
 {{shot apps-shortcuts}}
 <h3 id="shortcuts">The shortcut list</h3>
-<p>Below the app grid: Driftwood Store, <strong>Help</strong> (every space and voice command), <strong>Look</strong>,
-<strong>Profiles</strong> (Who's driving), <strong>Voice</strong> (Talk to Driftwood), <strong>Updates</strong>
+<p>Below the app grid, under the Driftwood Store card: <strong>Help</strong> (every space and voice command),
+<strong>Look</strong>, <strong>Driving</strong>, <strong>Driver display</strong>, <strong>Profiles</strong> (Who's driving), <strong>Voice</strong> (Talk to Driftwood), <strong>Updates</strong>
 (with the version), <strong>Send to car</strong> (a file from your phone) and <strong>All settings</strong>.</p>
 {{/shot}}
 

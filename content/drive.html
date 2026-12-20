@@ -11,13 +11,23 @@ the tab shows “Sign in to Ocean Live (Settings, Copilot) to use navigation” 
 <ul>
 <li><strong>Search</strong>: results with their distance; far-away ones are marked, and one address that matches two
 places shows both side by side.</li>
-<li><strong>Fastest or Eco</strong>: a route preview with both choices. Eco keeps to a lower top speed.</li>
+<li><strong>Fastest or Eco</strong>: a route preview with both choices. Eco keeps to a lower top speed. The Eco choice
+appears only when the eco route takes at most 10 minutes, or 20 % of the fastest time, longer than the fastest one.</li>
 <li><strong>Arrival battery</strong>: a warning when you would arrive below your reserve, and charging stops added to the route.</li>
 <li><strong>Turn-by-turn</strong>: a map with a next-turn banner, lanes, speed limit and arrival strip. It keeps guiding
 when you leave the tab, and lists the upcoming turns if the map can't start. Directions can also show on the driver display.</li>
 <li><strong>Map colours</strong> in your theme's colours: Auto, Day or Night (<a href="settings.html#map">Settings → Map</a>).</li>
 </ul>
 {{/shot}}
+
+<h3 id="phone-trips">Trips sent from your phone</h3>
+<p>While you are signed in to Ocean Live, a trip sent to your account from your phone starts on the car by itself.
+The car checks your account for a new trip every 10 to 30 seconds while it is online and the screen is on. When one
+arrives, Driftwood switches to the Navigate tab, says where it is going and starts guiding from where you are, with the
+phone's charging stops as fixed stops. A <strong>“New trip from your phone”</strong> pill stays for 15 seconds;
+its <strong>Undo</strong> goes back to the trip you had before.</p>
+<p>There is no setting for it. Ocean Live must also have turned the feature on for your account. Signed out, nothing is
+checked or sent, so the emulator picture cannot show it.</p>
 
 <h2 id="route">Route</h2>
 {{shot tab-route}}
@@ -42,12 +52,13 @@ It needs an internet connection.</p>
 <li><strong>DC fast</strong> shows only chargers of 40 kW or more; <strong>Refresh</strong> searches again.</li>
 <li>Tap a charger for its operator, address, points, access and hours, with <strong>Navigate</strong> and <strong>Copy address</strong>.</li>
 <li>To see which chargers are working, add a free Open Charge Map key in <a href="settings.html#chargers">Settings → Chargers</a>.</li>
-<li>While the car is plugged in and charging, a “Charging · from the car” card appears (needs the vehicle-data bridge).</li>
+<li>While the car is plugged in and charging, a “Charging · from the car” card appears (needs the vehicle-data bridge).
+The Battery tab's <a href="car.html#charging-card">Charging card</a> also has the charge controls.</li>
 </ul>
 {{/shot}}
 
 <h2 id="maps-apps">Other maps apps</h2>
-<p>Driftwood works with Organic Maps, OsmAnd, Google Maps, Waze and ABRP. It reads Google Maps' and Waze's directions
+<p>Driftwood works with Organic Maps, OsmAnd, Google Maps, Waze and ABRP, and all five open while driving. It reads Google Maps' and Waze's directions
 for the driver display (it needs notification access for that). The <a href="first-start.html#tour-07">tour</a>
 installs the free eSpeak voice so map apps can speak, and
 <a href="settings.html#abrp-live-data">Settings → ABRP live data</a> sends live car data to A Better Routeplanner.</p>

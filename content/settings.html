@@ -64,11 +64,9 @@ or other apps; only the reverse camera, in R.</dd>
 <dt>Directions on the car's driver display</dt><dd>Switch. Shows the next turn from Google Maps or Waze; Driftwood needs
 notification access (<em>Allow</em>) to read their directions. Turn-by-turn rows also show while a Driftwood trip is guiding.</dd>
 <dt>Warning lights</dt><dd>One switch per light. Lights you switch off here stay off on the driver display. Safety lights
-(“Required for safety”) can't be switched off.</dd>
+(“Required for safety”) can't be switched off. The optional lights, such as Charge port open and Frost / icy road,
+end the group.</dd>
 </dl>
-{{/shot}}
-{{shot set-03-driver-display-2}}
-<p>The last warning-light switches (such as Frost / icy road and Charge port open) end the group.</p>
 {{/shot}}
 
 <h2 id="driftwood-while-driving">4. Driftwood while driving</h2>
@@ -76,7 +74,8 @@ notification access (<em>Allow</em>) to read their directions. Turn-by-turn rows
 <dl class="rows">
 <dt>Keep Driftwood on screen in Drive</dt><dd>The car blocks apps that aren't Fisker's once it leaves Park; with this on,
 Driftwood comes back over that lock. Needs the Driftwood back button on in Android's Accessibility settings.
-Other apps still open only in Park.</dd>
+Video apps, games, photo viewers and browsers still open only in Park (see
+<a href="apps.html#driving">which apps open while driving</a>).</dd>
 <dt>Allow Fisker's updater while driving</dt><dd>Switch; the screen's advice: don't install updates while driving.</dd>
 <dt>Keep Driftwood on top in every gear</dt><dd>Switch.</dd>
 <dt>Open Driftwood instead of Fisker's home</dt><dd>Switch.</dd>
@@ -88,14 +87,13 @@ installed (never Fisker's or the car's own).</dd>
 <dt>Driftwood climate strip</dt><dd>Driftwood's own climate strip on the climate display; swipe it for its pages (Climate, Heat, Air).</dd>
 </dl>
 {{/shot}}
-{{fig set-04-driftwood-while-driving-2}}
 
 <h2 id="start-with-the-car">5. Start with the car</h2>
 {{shot set-05-start-with-the-car}}
 <dl class="rows">
 <dt>Help</dt><dd>Opens the guide on this topic.</dd>
 <dt>One row per app</dt><dd>A switch, and up and down arrows for the order. Apps start top first, about 1.5 s apart.
-Video apps start in Park only.</dd>
+Video apps start in Park only. Outside Park, the apps wait until Driftwood has loaded its list of app kinds, for up to 30 s.</dd>
 <dt>Shown first</dt><dd>Driftwood comes back to the front at the end, unless you pick another app here.</dd>
 <dt>Run now (in Park)</dt><dd>Runs the start list now.</dd>
 </dl>
@@ -170,9 +168,11 @@ the current state.</p>
 <dl class="rows">
 <dt>Charge rate</dt><dd>8 A, 16 A or 32 A.</dd>
 <dt>Charge limit</dt><dd>50 to 100 %, with − and +.</dd>
-<dt>Charging now</dt><dd>Whether the car is plugged in; start or stop charging.</dd>
+<dt>Charging now</dt><dd>Whether the car is plugged in; start or stop charging. Driftwood judges “plugged in” from the
+car's charge-cable code or its charge-plug lamp.</dd>
 <dt>Charging power limit</dt><dd>For information.</dd>
 </dl>
+<p>The same controls sit in the <a href="car.html#charging-card">Charging card</a> of the Battery tab.</p>
 {{/shot}}
 
 <h2 id="tires">11. Tires</h2>
@@ -203,7 +203,6 @@ the current state.</p>
 <dt>Climate profiles and key fob</dt><dd>Also held by profiles, according to the feature list.</dd>
 </dl>
 {{/shot}}
-{{fig set-13-profiles-2}}
 
 <h2 id="theme">14. Theme</h2>
 {{shot set-14-theme}}
@@ -242,7 +241,9 @@ vehicle-data bridge. The full view is in <a href="car.html#road">Car, Road</a>.<
 <h2 id="wi-fi">18. Wi-Fi</h2>
 {{shot set-18-wi-fi}}
 <dl class="rows">
-<dt>Wi-Fi</dt><dd>Switch, and the network you are connected to. Use your phone's hotspot or home Wi-Fi.</dd>
+<dt>Wi-Fi</dt><dd>Switch, and the network you are connected to. Use your phone's hotspot or home Wi-Fi: pick the network,
+type the password and tap <em>Connect</em>. The status line says “Checking…” until the first reading, and Connect stays
+greyed while a connection attempt runs.</dd>
 <dt>Android's Wi-Fi settings</dt><dd>Opens Android's own page.</dd>
 </dl>
 {{/shot}}
@@ -319,7 +320,8 @@ With it, the text of each reply goes to Ocean Live's server to be spoken.</dd>
 <dt>Voice choices</dt><dd>Luna, Asteria, Athena, Hera, Orion, Apollo, Arcas, Zeus.</dd>
 <dt>Listen for “Hey Nova”</dt><dd>Say “Hey Nova” instead of tapping the mic. Listens only while the screen is on. Off by default.</dd>
 <dt>What can I say</dt><dd>Example commands for Screens, Apps, Music, Charging, Questions, Navigation and Other. Car controls
-(climate, locks, windows) aren't available by voice. Apps off the driving list open in Park only.</dd>
+(climate, locks, windows) aren't available by voice. Video apps, games and browsers open in Park only; Driftwood
+answers “Video, games and browsers open in Park.”</dd>
 </dl>
 {{/shot}}
 
@@ -366,7 +368,8 @@ Android's screen).</dd>
 <em>Install CoastPlay now</em> installs it at once.</dd>
 <dt>CoastPlay beta</dt><dd>Takes CoastPlay's beta builds as soon as they're out, instead of only verified ones.</dd>
 <dt>Beta updates</dt><dd>Earlier, less tested Driftwood updates.</dd>
-<dt>Update card</dt><dd>A waiting update appears as a card with its version and a release note.</dd>
+<dt>Status</dt><dd>Whether an update is waiting; here “No update: this is the newest Driftwood app”. A waiting update
+appears as a card with its version and a release note.</dd>
 <dt>Check for updates now</dt><dd>Checks at once. Driftwood also checks by itself about every six hours.</dd>
 </dl>
 {{/shot}}
@@ -374,7 +377,7 @@ Android's screen).</dd>
 <h2 id="about">31. About</h2>
 {{shot set-31-about}}
 <dl class="rows">
-<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 30) and the note that Driftwood is the new name of Nova.</dd>
+<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 38) and the note that Driftwood is the new name of Nova.</dd>
 <dt>Credits</dt><dd>The car drawing, the fonts and the BatteryBuddy dashboard.</dd>
 <dt>Show the tour again</dt><dd>Replays the <a href="first-start.html#tour">first-start tour</a>.</dd>
 <dt>Drive check</dt><dd>Opens the <a href="first-start.html#drive-check">Drive check</a> (Driftwood and CoastPlay while driving).</dd>

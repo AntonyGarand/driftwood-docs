@@ -1,5 +1,5 @@
-<p class="lead">The Car space has four tabs: <strong>Controls</strong>, <strong>Battery</strong> (with Dashboard,
-Details and History), <strong>Climate</strong> and <strong>Road</strong>. With Driftwood hardware a fifth,
+<p class="lead">The Car space has four tabs: <strong>Controls</strong>, <strong>Battery</strong> (a Charging card,
+then Dashboard, Details and History), <strong>Climate</strong> and <strong>Road</strong>. With Driftwood hardware a fifth,
 <strong>Status</strong>, appears.</p>
 
 <h2 id="controls">Controls</h2>
@@ -13,13 +13,30 @@ tap the car for the battery, drag to turn it. A low tyre is highlighted.</li>
 <li>A <strong>windows and doors</strong> card with the state of each window and door (with the bridge).</li>
 <li>The health list: 12 V battery, gear, car on or off, high-voltage % and temperature, tires, doors and Driftwood's version.</li>
 </ul>
-<p><strong>Steering wheel card</strong> (new in this version, marked “Not yet tested in the car”): in Park, with the bridge,
+<p><strong>Steering wheel card</strong> (marked “Not yet tested in the car”): in Park, with the bridge,
 tap <em>Adjust</em>, move the column with the left scroll wheel on the steering wheel, then tap <em>Done</em>.
 Adjustment ends by itself after 60 s or when the car leaves Park.</p>
 {{/shot}}
 
 <h2 id="battery">Battery</h2>
-<p>The Battery tab has three views: <strong>Dashboard</strong> (where it opens), <strong>Details</strong> and <strong>History</strong>.</p>
+<p>The Battery tab has a <strong>Charging card</strong> at the top, under the Dashboard / Details / History switch,
+and three views below it: <strong>Dashboard</strong> (where it opens), <strong>Details</strong> and <strong>History</strong>.</p>
+
+{{shot battery-charging-card}}
+<h3 id="charging-card">The Charging card</h3>
+<p>The card says whether the car is <em>charging</em>, <em>plugged in</em> or <em>not plugged in</em>. Closed, it is one
+line, for example “Not plugged in · 95% · 282 mi · limit 80 %”, with a <strong>More</strong> link
+(see the <a href="#dashboard">dashboard picture</a>). Driftwood judges “plugged in” and “charging” from the car's
+charge-cable code or its charge-plug lamp.</p>
+<p><strong>More</strong> opens it (the link then reads <em>Less</em>):</p>
+<ul>
+<li>the charging <strong>Power</strong>, the <strong>Battery</strong> level and the <strong>Range</strong>, and the charge limit;</li>
+<li>the <strong>Start charging</strong> or <strong>Stop charging</strong> button, the <strong>Charge limit</strong> row with
+− and +, and the <strong>Charge rate</strong> row (8 A, 16 A or 32 A).</li>
+</ul>
+<p>The values need the vehicle-data bridge; the controls work in Park. They are the same controls as in
+<a href="settings.html#charging">Settings → Charging</a>. The Dashboard, Details and History views start below the card.</p>
+{{/shot}}
 
 {{shot tab-battery}}
 <h3 id="dashboard">Dashboard</h3>
