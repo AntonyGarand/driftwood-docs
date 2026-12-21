@@ -1,6 +1,6 @@
 # Driftwood feature map: by menu, and how to get there
 
-**App:** Driftwood 2.0.0 (build 38), Ocean Live's launcher and companion app for the Fisker Ocean's centre screen.
+**App:** Driftwood 2.0.0 (build 39), Ocean Live's launcher and companion app for the Fisker Ocean's centre screen.
 **Purpose:** one list of every high-level feature, sorted by where you find it. Each feature has a stable ID.
 
 ## Contents
@@ -108,16 +108,16 @@ Pull down from the top edge of the screen.
 | SH-36 | Climate bar | Swaps between Driftwood's climate strip (CS-01) and Fisker's; hold the tile for both choices. Until you choose, Driftwood's strip shows only while the bridge answers. | Car, Bridge |
 | SH-37 | Settings, Home, Send to car | Opens Settings, Home or Send to car (FA-03). | Any |
 | SH-38 | Stop charging | Stops a charge in progress. The tile appears when Driftwood judges the car to be charging, from the charge-cable code or the charge-plug lamp. | Car, Park, Bridge |
-| SH-39 | Over other apps | Lets you pull the sheet down over maps and music, and show short notes. Set it in Settings → Quick settings (SET-17). | Any |
+| SH-39 | Over other apps | Lets you pull the sheet down over maps and music, and show short notes. Not over CoastPlay or AutoKit: they keep every touch, and the pill at the top edge is not drawn over them. Set it in Settings → Quick settings (SET-17). | Any |
 
 ### 2.5 Floating buttons
 
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
-| SH-40 | Back and Home | Goes back, or opens Driftwood, on a tap; opens Fisker's own screen on a hold (see IN-01). Drag a button to move it; its spot is remembered. | Car |
+| SH-40 | Back and Home | Goes back, or opens Driftwood, on a tap; opens Fisker's own screen on a hold (see IN-01). Drag a button to move it; its spot is remembered. A tap on Back or Home also cancels an AutoKit come-back that is still waiting (BG-15). | Car |
 | SH-41 | Mic | Appears while voice is on. Tap it to talk; hold it to open Settings. | Car |
 | SH-42 | Swap | Switches between Driftwood and CoastPlay (INT-01). Appears while CoastPlay is installed. | Car |
-| SH-43 | "Driftwood back button" | Runs the floating buttons as an Android accessibility service. Switch it on from the tour (GS-02) or in Android's Accessibility settings. | Car |
+| SH-43 | "Driftwood back button" | Runs the floating buttons as an Android accessibility service. Switch it on from the tour (GS-02) or in Android's Accessibility settings. The same service brings AutoKit back when the car's own screens hide it (BG-15) and holds the car's keys over AutoKit (BTN-07), so both need it on. | Car |
 
 ### 2.6 Cards and prompts that appear on their own
 
@@ -304,14 +304,14 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 |---|---|---|---|
 | SET-00 | Help | Opens the built-in guide (SH-56). | Any |
 | SET-02 | Car data → Source | Sets the car-data source (this car's head unit, an OBD adapter, or Demo car), the battery variant and the adapter. | Any |
-| SET-01 | Demo mode | Not a group of its own in build 38: pick *Demo car* inside Car data (SET-02). Shows sample car data on the screens. | Any |
+| SET-01 | Demo mode | Not a group of its own: pick *Demo car* inside Car data (SET-02). Shows sample car data on the screens. | Any |
 | SET-35 | Fault code descriptions | Looks up fault codes: module, likely causes, what to do. Sits between Car data and Driver display in the list. | Car, Net |
 | SET-03 | Driver display | Sets Show on driver display, which screen, units, warning lights and turn-by-turn rows (see DD-01 to DD-09). | Any |
 | SET-04 | Driftwood while driving | Offers: keep Driftwood on screen in Drive; on top in every gear; open Driftwood instead of Fisker's home; free memory at start; open FiPilot's speed warning at start; set climate to Auto at start (teach it first); Driftwood climate strip (CS-01). | Car |
 | SET-05 | Start with the car | Picks apps to open when the car starts. Away from Park, they wait until Driftwood's list of app kinds is loaded, for up to 30 s. | Car |
 | SET-06 | Close apps in the background | Closes background apps after a delay (10 s, 30 s or 2 min), with a never-close list and an option to keep apps that are playing or navigating. Off by default. | Car |
 | SET-07 | Automatic heated seats | Turns on heating once per start when the outside temperature is below a set value. Settings: driver level, passenger seat, steering wheel, step-down over 30 minutes. | Car, Bridge |
-| SET-08 | Car buttons | Lets Driftwood use the car's steering-wheel controls (BTN-01 to BTN-06): the rockers, the pads, the Home key and the "floating buttons" beside the wheel. Learn a mapping, keys over other apps, held and flipped variants. Also holds Button lights, Ambient lighting and Screen at start. | Car |
+| SET-08 | Car buttons | Lets Driftwood use the car's steering-wheel controls (BTN-01 to BTN-07): the rockers, the pads, the Home key and the "floating buttons" beside the wheel. Learn a mapping, keys over other apps, held and flipped variants, and a "Keys over AutoKit" switch (on by default) that lets Driftwood keep the car's keys while AutoKit is in front. Also holds Button lights, Ambient lighting and Screen at start. | Car |
 | SET-09 | Fisker's launcher | Removes Fisker's launcher, so only Driftwood is left, or brings it back. Reversible. | Car, Park, Bridge |
 | SET-10 | Charging | Sets the charge rate (8, 16 or 32 A) and the charge limit (50–100 %), and starts or stops charging. "Plugged in" is judged from the charge-cable code or the charge-plug lamp. | Car, Park, Bridge |
 | SET-11 | Tires | Resets tire pressures, which starts the car's calibration. | Car, Park, Bridge |
@@ -335,7 +335,7 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | SET-29 | Route planner | Sets "Arrive with at least", "Reach each stop with", "Chargers to plan with", consumption and units. | Any |
 | SET-30 | Updates | Offers "Install updates by themselves", beta updates, CoastPlay switches and Check for updates now. | Any |
 | SET-31 | About | Shows the version and credits, and holds Show the tour again (GS-02), Drive check (SET-32) and Developer options (section 14). | Any |
-| SET-32 | Drive check | Checks that driving features are set up, with Send report. | Car |
+| SET-32 | Drive check | Checks that driving features are set up, with Send report. Its "Recent screen changes" list also shows an AutoKit come-back (BG-15). | Car |
 | SET-33 | Dashcam (test) | Turns recording on or off and sets where to record (the car's storage or a USB stick), clip length, space for the loop and camera. Deletes saved clips. | Dev, Cam |
 | SET-34 | Developer tools | Opens the developer tools (see section 14). | Dev |
 
@@ -379,9 +379,10 @@ Open from Settings → Copilot (SET-27), the copilot card on Home (HOME-05), or 
 | BTN-01 | Steering-wheel rockers | Sets driver temperature, passenger temperature, fan and volume up or down. | Car, Bridge |
 | BTN-02 | Steering-wheel pads and Home key | Uses the left and right pads (four directions) and the Home key, each with a short and a long press. | Car |
 | BTN-03 | Choose what each button does | Assigns an action to each button in Settings → Car buttons (SET-08): volume, next or previous track, play or pause, Home, driver or passenger warmer or cooler, fan, rotate the screen, or nothing. | Car |
-| BTN-04 | Volume roller and scroll wheel | Keeps the volume roller and scroll wheel working while another app is in front. | Car |
+| BTN-04 | Volume roller and scroll wheel | Keeps the volume roller and scroll wheel working while another app other than AutoKit is in front. Over AutoKit they work only through "Keys over AutoKit" (BTN-07), when its switch is on. | Car |
 | BTN-05 | Left to Fisker by default | Leaves the buttons to Fisker: until you change the "Use the car's buttons" setting (SET-08), they act only when Fisker's launcher is not installed. | Car |
 | BTN-06 | Passed through while adjusting | Passes the left wheel and pad to the car during steering-wheel adjustment (CAR-04). | Car |
+| BTN-07 | Keys over AutoKit | Keeps the car's keys working while AutoKit is in front: Driftwood holds the key focus with an invisible window, so the volume roller and every key with an action (the defaults included) act in Driftwood, media next, previous and play or pause still go to the app that plays (CarPlay), Back and every touch go to AutoKit, and any other key is dropped. On by default; no window in Reverse or while Driftwood's drive screen shows. Switch it in Settings → Car buttons (SET-08). | Car |
 
 ### 9.2 Other entry points
 
@@ -416,7 +417,7 @@ The **Where** column shows where each activity opens from.
 | INT-04 | Firefox | Runs streaming sites (WATCH-03) and the Prime Video web app (WATCH-02). | Any |
 | INT-05 | Voice for map apps | Installs the free eSpeak voice so map apps can speak. | Car, Net |
 | INT-06 | Ocean Live account | Links profiles (SET-13), the copilot (section 8), the natural voice (VC-10) and trips sent from your phone (NAV-06) to your Ocean Live account. | Sign-in |
-| INT-07 | AutoKit | Opens the AutoKit CarPlay app at any time, like CoastPlay: never dimmed in Apps, never refused by voice, a dock shortcut or Start with the car, and never covered by the drive screen (BG-12). | Any |
+| INT-07 | AutoKit | Opens the AutoKit CarPlay app at any time, like CoastPlay: never dimmed in Apps, never refused by voice, a dock shortcut or Start with the car, and never covered by the drive screen (BG-12). When the car's own driving lock or Fisker's home hides AutoKit as the car leaves Park, Driftwood brings it back in front (BG-15); with "Keys over AutoKit" on, the car's keys keep working over it (BTN-07). | Any |
 
 ## 12. Driftwood hardware
 
@@ -451,6 +452,7 @@ Covers Harbor, Flare, Quasar and Buoy.
 | BG-12 | Drive cover | Puts Driftwood's drive screen over a video app, game, photo viewer or browser that is in front once the car is known to be driving. Audio keeps playing. Never in Reverse, never over AutoKit, CoastPlay or the always-allowed apps. | Car |
 | BG-13 | Phone-trip check | Checks Ocean Live every 10 to 30 seconds for a trip sent from your phone (NAV-06) while you are signed in, online and the screen is on, and waits longer after a refusal. Sends nothing when signed out. | Car, Net, Sign-in |
 | BG-14 | One main screen | Keeps one copy of Driftwood's main screen: when Driftwood opens, any other Android task that is a plain copy of that screen is closed, and a request to open Driftwood (floating Home button, start with the car, coming back after a drive) brings the existing screen to the front. | Any |
+| BG-15 | AutoKit comes back | Brings AutoKit back in front when the car's own screens hide it without the owner asking: the car's driving lock, Fisker's home, or Driftwood's own screen coming up by itself. Relaunches AutoKit 0.6 s after the cover, once the car is out of Park and not in Reverse. Gives up if the car is still in Park 1.5 s after the cover, after 2 minutes, or when the owner opens another app or taps a floating button or a Back key; two attempts are at least 15 s apart. No setting; the only trace is the Drive check log (SET-32). | Car |
 
 ## 14. Developer tools
 
