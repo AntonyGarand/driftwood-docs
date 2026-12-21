@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Apps space: Apps, Store, Help and Send to car | Driftwood user guide</title>
-<meta name="description" content="Every installed app, the Driftwood Store, the built-in guide and file transfer from a phone. Unofficial, community-made guide to Driftwood 2.0.0 (build 38) for the Fisker Ocean.">
+<meta name="description" content="Every installed app, the Driftwood Store, the built-in guide and file transfer from a phone. Unofficial, community-made guide to Driftwood 2.0.0 (build 39) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 38)</span>
+<span class="badge">Unofficial · Driftwood 2.0.0 (build 39)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html" aria-current="page"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -26,7 +26,7 @@
 <strong>Settings</strong>. From the Apps tab you also reach Help (the built-in guide) and Send to car.</p>
 
 <h2 id="apps">Apps</h2>
-<div class="pair"><figure class="shot" id="shot-tab-apps"><a class="zoom" href="images/tab-apps.webp"><img src="images/tab-apps.webp" alt="The Apps tab lists every installed app in a grid with a search box, and also gives quick access to the Driftwood Store and Settings." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Apps tab lists every installed app in a grid with a search box, and also gives quick access to the Driftwood Store and Settings.<span class="emu"><span class="emu-label">Emulator:</span> The apps in the grid are the emulator&#x27;s own.</span></figcaption></figure><div class="pair-text"><p>Every installed app, sorted by name, with a <strong>Search apps</strong> box (search works in Park). While driving,
+<div class="pair"><figure class="shot" id="shot-tab-apps"><a class="zoom" href="images/tab-apps.webp"><img src="images/tab-apps.webp" alt="The Apps tab lists every installed app as an icon grid with a search box, and also shows a shortcut to the Driftwood Store and the start of the Settings list." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Apps tab lists every installed app as an icon grid with a search box, and also shows a shortcut to the Driftwood Store and the start of the Settings list.<span class="emu"><span class="emu-label">Emulator:</span> The apps in the grid are the emulator&#x27;s own.</span></figcaption></figure><div class="pair-text"><p>Every installed app, sorted by name, with a <strong>Search apps</strong> box (search works in Park). While driving,
 video apps, games, photo viewers and browsers are dimmed and the header says “Video, games and browsers open in Park.”</p>
 <p>Below the grid: a <strong>Driftwood Store</strong> card (“Apps for the car, and their updates”, <em>Open Store</em>)
 and a list of shortcuts.</p></div></div>
@@ -46,8 +46,16 @@ Driftwood loads its list of app kinds in the background after it starts.</p>
 voice, a dock shortcut or <a href="settings.html#start-with-the-car">Start with the car</a>, and Driftwood's drive screen
 never covers it. Once the car is known to be driving, that drive screen covers a video app, game, photo viewer or browser
 left in front; audio keeps playing. It never does so in Reverse.</p>
+<p><strong>AutoKit comes back by itself.</strong> When you leave Park with AutoKit in front, the car's own driving lock
+can hide it behind another screen. Driftwood then starts AutoKit again in front about half a second later, once the car
+is out of Park and not in Reverse. It does the same when Fisker's home screen or Driftwood's own screen comes up over
+AutoKit without you asking, in Park or within 10 seconds of leaving Park. You stay in charge: Driftwood gives up when you
+open another app or tap a floating button, and it tries at most once every 15 seconds. There is no setting for this; it
+needs the “Driftwood back button” service on, and the <a href="first-start.html#drive-check">Drive check</a> lists each
+come-back under “Recent screen changes”. With
+<a href="settings.html#car-buttons">Keys over AutoKit</a> on, the car's keys keep working over AutoKit too.</p>
 
-<div class="pair"><figure class="shot" id="shot-apps-shortcuts"><a class="zoom" href="images/apps-shortcuts.webp"><img src="images/apps-shortcuts.webp" alt="At the bottom of the Apps tab are shortcut rows for Profiles, Voice, Updates, Send to car and All settings." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>At the bottom of the Apps tab are shortcut rows for Profiles, Voice, Updates, Send to car and All settings.<span class="emu"><span class="emu-label">Emulator:</span> The apps in the grid are the emulator&#x27;s own (Calculator, Dev Tools, ICC Simulator and so on).</span></figcaption></figure><div class="pair-text"><h3 id="shortcuts">The shortcut list</h3>
+<div class="pair"><figure class="shot" id="shot-apps-shortcuts"><a class="zoom" href="images/apps-shortcuts.webp"><img src="images/apps-shortcuts.webp" alt="The Apps tab shows all installed apps as a grid, with shortcut rows for Profiles, Voice, Updates, Send to car and All settings below." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Apps tab shows all installed apps as a grid, with shortcut rows for Profiles, Voice, Updates, Send to car and All settings below.<span class="emu"><span class="emu-label">Emulator:</span> The apps in the grid are the emulator&#x27;s own (Calculator, Dev Tools, ICC Simulator and so on).</span></figcaption></figure><div class="pair-text"><h3 id="shortcuts">The shortcut list</h3>
 <p>Below the app grid, under the Driftwood Store card: <strong>Help</strong> (every space and voice command),
 <strong>Look</strong>, <strong>Driving</strong>, <strong>Driver display</strong>, <strong>Profiles</strong> (Who's driving), <strong>Voice</strong> (Talk to Driftwood), <strong>Updates</strong>
 (with the version), <strong>Send to car</strong> (a file from your phone) and <strong>All settings</strong>.</p></div></div>
@@ -57,32 +65,32 @@ left in front; audio keeps playing. It never does so in Reverse.</p>
 It has three views: <strong>Your library</strong>, <strong>Browse</strong> and <strong>Updates</strong>.
 Installs run one at a time, always through Android's install screen, in Park.</p>
 
-<div class="pair"><figure class="shot" id="shot-tab-store"><a class="zoom" href="images/tab-store.webp"><img src="images/tab-store.webp" alt="The Store tab is where you find, install and update apps for the car; Your library lists the apps ready to use or install." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store tab is where you find, install and update apps for the car; Your library lists the apps ready to use or install.</figcaption></figure><div class="pair-text"><h3 id="store-tab">The Store tab</h3>
+<div class="pair"><figure class="shot" id="shot-tab-store"><a class="zoom" href="images/tab-store.webp"><img src="images/tab-store.webp" alt="The Store tab shows your library of installable apps, such as Firefox, with Install buttons and a Prime Video entry that plays in Driftwood&#x27;s own player." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store tab shows your library of installable apps, such as Firefox, with Install buttons and a Prime Video entry that plays in Driftwood&#x27;s own player.</figcaption></figure><div class="pair-text"><h3 id="store-tab">The Store tab</h3>
 <p>The Store opens on Your library. A <strong>Prime Video</strong> card sits at the top of every view
 (“Plays full screen in Driftwood's player, like the app. Plays in Park.”), with <em>Use Firefox</em> and <em>Watch</em>.</p>
 <p><strong>Install from file</strong> installs an APK or app bundle (.apks, .xapk, .apkm) that you pick, after you check
 its name and version. <strong>Refresh</strong> reloads the list.</p></div></div>
 
-<div class="pair"><figure class="shot" id="shot-store-your-library"><a class="zoom" href="images/store-your-library.webp"><img src="images/store-your-library.webp" alt="The Store&#x27;s Your library view lists the apps and web services Driftwood offers, with Install, Watch and Use Firefox buttons." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Your library view lists the apps and web services Driftwood offers, with Install, Watch and Use Firefox buttons.</figcaption></figure><div class="pair-text"><h3 id="library">Your library</h3>
+<div class="pair"><figure class="shot" id="shot-store-your-library"><a class="zoom" href="images/store-your-library.webp"><img src="images/store-your-library.webp" alt="The Store&#x27;s Your library tab lists the apps you can open or install, such as Prime Video, Firefox and Firefox Focus." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Your library tab lists the apps you can open or install, such as Prime Video, Firefox and Firefox Focus.</figcaption></figure><div class="pair-text"><h3 id="library">Your library</h3>
 <p>Apps you can install, each with its size and an <strong>Install</strong> button. In the picture: Firefox, and
 Firefox Focus (lighter). Firefox runs the streaming sites and the Prime Video web app.</p></div></div>
 
-<div class="pair"><figure class="shot" id="shot-store-browse"><a class="zoom" href="images/store-browse.webp"><img src="images/store-browse.webp" alt="The Store&#x27;s Browse view lists every app in the catalogue, with a search box, category filters and an Install button for each app." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Browse view lists every app in the catalogue, with a search box, category filters and an Install button for each app.</figcaption></figure><div class="pair-text"><h3 id="browse">Browse</h3>
+<div class="pair"><figure class="shot" id="shot-store-browse"><a class="zoom" href="images/store-browse.webp"><img src="images/store-browse.webp" alt="The Store&#x27;s Browse view lets you search about 4,000 apps, filter them by category and install them with one tap." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Browse view lets you search about 4,000 apps, filter them by category and install them with one tap.</figcaption></figure><div class="pair-text"><h3 id="browse">Browse</h3>
 <p>A search box (here “Search 4180 apps”), category chips, and an alphabetical list of apps, each with a short
 description, version, size and an <strong>Install</strong> button.</p></div></div>
 
-<div class="pair"><figure class="shot" id="shot-store-updates"><a class="zoom" href="images/store-updates.webp"><img src="images/store-updates.webp" alt="The Store&#x27;s Updates view tells you when every installed app is up to date." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Updates view tells you when every installed app is up to date.</figcaption></figure><div class="pair-text"><h3 id="store-updates">Updates</h3>
+<div class="pair"><figure class="shot" id="shot-store-updates"><a class="zoom" href="images/store-updates.webp"><img src="images/store-updates.webp" alt="The Store&#x27;s Updates view shows the Prime Video card and the message &#x27;Everything is up to date&#x27; when no app updates are waiting." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Store&#x27;s Updates view shows the Prime Video card and the message &#x27;Everything is up to date&#x27; when no app updates are waiting.</figcaption></figure><div class="pair-text"><h3 id="store-updates">Updates</h3>
 <p>Updates for apps from the Store. When there is nothing to do it says “Everything is up to date.”</p></div></div>
 
 <h2 id="help">Help: the built-in guide</h2>
-<div class="pair"><figure class="shot" id="shot-help"><a class="zoom" href="images/help.webp"><img src="images/help.webp" alt="Help is the built-in guide: a search box and a list of topics such as Getting started, Navigate and Troubleshooting." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Help is the built-in guide: a search box and a list of topics such as Getting started, Navigate and Troubleshooting.</figcaption></figure><div class="pair-text"><p>Driftwood's own guide, with a button for every tab, setting and action. Open it from the Help shortcut, from
+<div class="pair"><figure class="shot" id="shot-help"><a class="zoom" href="images/help.webp"><img src="images/help.webp" alt="The built-in Help guide lists its topics, with a search box at the top." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The built-in Help guide lists its topics, with a search box at the top.</figcaption></figure><div class="pair-text"><p>Driftwood's own guide, with a button for every tab, setting and action. Open it from the Help shortcut, from
 <a href="settings.html#help">Settings → Help</a>, or by saying “help”.</p>
 <p>It has a search box (“mic”, “charging stops”, “profiles”) and topics: The short version, Getting started, Home and
 the dock, Profiles and Who's driving, The tabs, Navigate, Voice commands, The AI copilot, Climate and start
 automations, Driftwood while driving, Settings reference, Updates, CoastPlay, Troubleshooting and Questions.</p></div></div>
 
 <h2 id="send-to-car">Send to car</h2>
-<div class="pair"><figure class="shot" id="shot-send-to-car"><a class="zoom" href="images/send-to-car.webp"><img src="images/send-to-car.webp" alt="Send to car shows a QR code to scan with your phone so a file lands in the car&#x27;s Downloads, or a link for when your phone is not on the car&#x27;s Wi-Fi." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Send to car shows a QR code to scan with your phone so a file lands in the car&#x27;s Downloads, or a link for when your phone is not on the car&#x27;s Wi-Fi.<span class="emu"><span class="emu-label">Emulator:</span> The address and code are the emulator&#x27;s; yours will differ each time.</span></figcaption></figure><div class="pair-text"><p>Gets a file from your phone into the car's <strong>Downloads</strong> folder. Open it from the Apps tab or from
+<div class="pair"><figure class="shot" id="shot-send-to-car"><a class="zoom" href="images/send-to-car.webp"><img src="images/send-to-car.webp" alt="Send to car shows a QR code to scan with your phone so files land in the car&#x27;s Downloads." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Send to car shows a QR code to scan with your phone so files land in the car&#x27;s Downloads.<span class="emu"><span class="emu-label">Emulator:</span> The address and code are the emulator&#x27;s; yours will differ each time.</span></figcaption></figure><div class="pair-text"><p>Gets a file from your phone into the car's <strong>Downloads</strong> folder. Open it from the Apps tab or from
 <a href="quick-settings.html">quick settings</a>. Nothing opens by itself.</p>
 <ul>
 <li><strong>Same Wi-Fi</strong>: scan the code with your phone and pick a file; it goes straight to the car. Your phone
@@ -94,7 +102,7 @@ for one file (200 MB).</li>
 <p>Received files are listed below; they can be opened, installed or deleted. <em>Close</em> returns to Apps.</p></div></div>
 
 <h2 id="settings-tab">Settings</h2>
-<div class="pair"><figure class="shot" id="shot-tab-settings"><a class="zoom" href="images/tab-settings.webp"><img src="images/tab-settings.webp" alt="The Settings tab lists all Driftwood settings as groups you tap to expand, with Help at the top." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Settings tab lists all Driftwood settings as groups you tap to expand, with Help at the top.</figcaption></figure><div class="pair-text"><p>The third tab of the Apps space. It starts with <strong>Help</strong> (an entry that opens the guide), followed by
+<div class="pair"><figure class="shot" id="shot-tab-settings"><a class="zoom" href="images/tab-settings.webp"><img src="images/tab-settings.webp" alt="Settings lists every group of options as a collapsed row that you tap to open, with a Help link at the top." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Settings lists every group of options as a collapsed row that you tap to open, with a Help link at the top.</figcaption></figure><div class="pair-text"><p>The third tab of the Apps space. It starts with <strong>Help</strong> (an entry that opens the guide), followed by
 the Settings groups. Each group opens and closes with a tap. The <a href="day-one.html">day-one page</a> covers the
 groups to look at first, and the <a href="settings.html">Settings reference</a> covers all of them.</p></div></div>
 
@@ -117,7 +125,7 @@ and the internet, takes a follow-up question within about 90 seconds, and has a 
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 38). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.0.0 (build 39). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

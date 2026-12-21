@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What&#x27;s new in Driftwood | Driftwood user guide</title>
-<meta name="description" content="What changed between Driftwood builds: build 38 and build 30. Unofficial, community-made guide to Driftwood 2.0.0 (build 38) for the Fisker Ocean.">
+<meta name="description" content="What changed between Driftwood builds: builds 39, 38 and 30. Unofficial, community-made guide to Driftwood 2.0.0 (build 39) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 38)</span>
+<span class="badge">Unofficial · Driftwood 2.0.0 (build 39)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html" aria-current="page"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -25,8 +25,45 @@
 <p class="lead">What changed between Driftwood builds, written for owners. Ocean Live publishes new builds to the car's
 update feed and Driftwood updates itself (Settings → Updates). The version on your car is shown in Settings → About.</p>
 
-<h2 id="b38">Build 38 · December 2026</h2>
+<h2 id="b39">Build 39 · December 2026</h2>
 <p>The newest public stable build when this guide was updated. Ocean Live's update feed labels it
+“AutoKit while driving”. It is one feature, and it only matters when AutoKit, the CarPlay app, is installed:
+without AutoKit, nothing changes.</p>
+
+<h3 id="b39-autokit">AutoKit while driving</h3>
+<div class="pair"><figure class="shot" id="shot-set-08-car-buttons"><a class="zoom" href="images/set-08-car-buttons.webp"><img src="images/set-08-car-buttons.webp" alt="The Car buttons group in Settings lets you choose what the car&#x27;s volume roller, scroll wheels, rockers and Home button do." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Car buttons group in Settings lets you choose what the car&#x27;s volume roller, scroll wheels, rockers and Home button do.</figcaption></figure><div class="pair-text"><p><strong>The car's keys work over AutoKit.</strong> A new switch in Settings → Car buttons, <strong>Keys over
+AutoKit</strong>, is on by default. With it on, Driftwood keeps the car's keys while AutoKit is in front: the volume
+roller and the buttons you gave an action work in Driftwood, media next and previous still go to CarPlay, and every
+touch still goes to AutoKit. Before, the car sent its keys to the app in front, so over AutoKit they never reached
+Driftwood. Turn the switch off if AutoKit needs the car's keys itself. It works only while “Use the car's buttons” is on,
+and not in Reverse.</p></div></div>
+<ul>
+<li><strong>AutoKit comes back by itself.</strong> When you leave Park with AutoKit in front, the car's own driving lock
+can hide it behind another screen. Driftwood now brings AutoKit back about half a second later, once the car is out of
+Park and not in Reverse. It does the same when Fisker's home screen or Driftwood's own screen covers AutoKit without you
+asking. You stay in charge: Driftwood gives up when you open another app or tap a floating button, and it tries at most
+once every 15 seconds. There is no setting for this.</li>
+<li><strong>Floating buttons.</strong> A tap on the floating Back or Home button also cancels an AutoKit come-back that
+is still waiting. Over AutoKit, the floating Back button first lets go of the keys, so Back still reaches AutoKit.</li>
+<li><strong>Quick settings over other apps.</strong> The small pill at the top edge that lets you pull the quick
+settings sheet down is no longer shown over AutoKit, as it was already not shown over CoastPlay. A swipe from the top
+edge goes to AutoKit.</li>
+</ul>
+<p>Details: <a href="settings.html#car-buttons">Settings: Car buttons</a>,
+<a href="apps.html#driving">Apps: which apps open while driving</a> and
+<a href="home-screen.html#floating">Home screen: floating Back and Home buttons</a>.</p>
+<p><em>Note:</em> these notes come from reading the app; the AutoKit behaviour has not been tried in a car. The guide
+inside the app does not mention “Keys over AutoKit” or AutoKit coming back, and it still says “Not over CoastPlay” for
+quick settings over other apps and “The car's own driving lock may still hide apps once you leave Park”. This page
+describes what build 39 does.</p>
+
+<h3 id="b39-rest">Everything else</h3>
+<p>Nothing else changed on screen. The rule of which apps open while driving, Driftwood's own drive screen, every tab,
+the tour and the other Settings groups are as in build 38. The Drive check page can now list an AutoKit come-back under
+“Recent screen changes”.</p>
+
+<h2 id="b38">Build 38 · December 2026</h2>
+<p>The build this guide described before. Ocean Live's update feed labels it
 “AutoKit opens while dri…” (the label is cut short in the feed); it was first seen there on 20 December 2026.
 Builds 31 to 38 arrived after build 30, and this guide has no separate notes for builds 31 to 37: the list below is
 the whole difference between build 30 and build 38.</p>
@@ -52,7 +89,7 @@ and typing wait for Park”, and the Voice settings screen still says “Apps th
 only.” The rule above is what build 38 does.</p>
 
 <h3 id="b38-battery">Battery tab: the Charging card</h3>
-<div class="pair"><figure class="shot" id="shot-battery-charging-card"><a class="zoom" href="images/battery-charging-card.webp"><img src="images/battery-charging-card.webp" alt="Tapping More on the Charging strip opens a card with power, battery, range, the charge limit and the charge rate buttons, above the Battery dashboard." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Tapping More on the Charging strip opens a card with power, battery, range, the charge limit and the charge rate buttons, above the Battery dashboard.<span class="emu"><span class="emu-label">Emulator:</span> &quot;Not in Demo&quot; and the greyed charge-limit and charge-rate buttons appear because the emulator runs the demo car.</span></figcaption></figure><div class="pair-text"><p>A new <strong>Charging</strong> card sits between the Dashboard / Details / History switch and the view below it.
+<div class="pair"><figure class="shot" id="shot-battery-charging-card"><a class="zoom" href="images/battery-charging-card.webp"><img src="images/battery-charging-card.webp" alt="On the Battery tab, tapping More on the Charging card opens it to show power, battery, range, the charge limit and the charge rate buttons." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>On the Battery tab, tapping More on the Charging card opens it to show power, battery, range, the charge limit and the charge rate buttons.<span class="emu"><span class="emu-label">Emulator:</span> &quot;Not in Demo&quot; and the greyed charge-limit and charge-rate buttons appear because the emulator runs the demo car.</span></figcaption></figure><div class="pair-text"><p>A new <strong>Charging</strong> card sits between the Dashboard / Details / History switch and the view below it.
 Closed, it is one line, for example “Not plugged in · 95 % · 282 mi · limit 80 %”, with a <strong>More</strong> link.
 Open, it shows the charging power, the battery level and the range, the charge limit and the charge rate, with the same
 Start/Stop charging button, charge-limit −/+ and charge-rate buttons as Settings → Charging. It reads the car about every
@@ -140,7 +177,7 @@ before.”</p>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 38). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.0.0 (build 39). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>
