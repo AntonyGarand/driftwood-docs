@@ -137,6 +137,13 @@ are the car's own.</p>
 launcher is not installed. Hold Home in Park to turn the screen.</dd>
 <dt>Keys over other apps</dt><dd>Without it the keys work only while Driftwood is in front. Turn on “Driftwood car keys” in
 Android's Accessibility settings, or here through the car's ADB. It only sees key presses and passes on every key it isn't given.</dd>
+<dt>Keys over AutoKit</dt><dd>Switch, <strong>on</strong> by default; it matters only when AutoKit, the CarPlay app, is
+installed. The car sends its keys to the app in front, so over AutoKit they never reached Driftwood. With this on,
+Driftwood holds the keys while AutoKit is in front: the volume roller and the keys you gave an action work in Driftwood,
+media next, previous and play or pause still go to CarPlay, and Back and every touch still go to AutoKit. A key with no
+action does nothing there. It acts only while “Use the car's buttons” is on, not in Reverse and not while Driftwood's drive
+screen is showing. It runs through the “Driftwood back button” service in Android's Accessibility settings. Turn it off if
+AutoKit needs the car's keys itself. This is separate from “Keys over other apps” above.</dd>
 <dt>Press a button</dt><dd>Learn mode: press any button in the car and give it an action here. A key with no action is never taken.</dd>
 <dt>One row per key</dt><dd>Its action: volume, next or previous track, play or pause, Home, driver or passenger warmer or
 cooler, fan, rotate the screen, or nothing. Rockers have <em>Flip</em> for one that turns the wrong way round; held,
@@ -234,7 +241,7 @@ vehicle-data bridge. The full view is in <a href="car.html#road">Car, Road</a>.<
 {{shot set-17-quick-settings}}
 <dl class="rows">
 <dt>Swipe down for quick settings</dt><dd>Pull down from the very top of the screen for the <a href="quick-settings.html">quick settings</a> sheet.</dd>
-<dt>Over other apps</dt><dd>The same swipe over maps, music and other apps, through Driftwood's buttons service. Not over CoastPlay.</dd>
+<dt>Over other apps</dt><dd>The same swipe over maps, music and other apps, through Driftwood's buttons service. Not over CoastPlay or AutoKit: they keep every touch, and the pill at the top edge is not shown over them. (The text on the screen still names only CoastPlay.)</dd>
 </dl>
 {{/shot}}
 
@@ -368,7 +375,7 @@ Android's screen).</dd>
 <em>Install CoastPlay now</em> installs it at once.</dd>
 <dt>CoastPlay beta</dt><dd>Takes CoastPlay's beta builds as soon as they're out, instead of only verified ones.</dd>
 <dt>Beta updates</dt><dd>Earlier, less tested Driftwood updates.</dd>
-<dt>Status</dt><dd>Whether an update is waiting; here “No update: this is the newest Driftwood app”. A waiting update
+<dt>Status</dt><dd>Whether an update is waiting, and how a CoastPlay install is going. A waiting update
 appears as a card with its version and a release note.</dd>
 <dt>Check for updates now</dt><dd>Checks at once. Driftwood also checks by itself about every six hours.</dd>
 </dl>
@@ -377,7 +384,7 @@ appears as a card with its version and a release note.</dd>
 <h2 id="about">31. About</h2>
 {{shot set-31-about}}
 <dl class="rows">
-<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 38) and the note that Driftwood is the new name of Nova.</dd>
+<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 39) and the note that Driftwood is the new name of Nova.</dd>
 <dt>Credits</dt><dd>The car drawing, the fonts and the BatteryBuddy dashboard.</dd>
 <dt>Show the tour again</dt><dd>Replays the <a href="first-start.html#tour">first-start tour</a>.</dd>
 <dt>Drive check</dt><dd>Opens the <a href="first-start.html#drive-check">Drive check</a> (Driftwood and CoastPlay while driving).</dd>

@@ -1,8 +1,47 @@
 <p class="lead">What changed between Driftwood builds, written for owners. Ocean Live publishes new builds to the car's
 update feed and Driftwood updates itself (Settings → Updates). The version on your car is shown in Settings → About.</p>
 
-<h2 id="b38">Build 38 · December 2026</h2>
+<h2 id="b39">Build 39 · December 2026</h2>
 <p>The newest public stable build when this guide was updated. Ocean Live's update feed labels it
+“AutoKit while driving”. It is one feature, and it only matters when AutoKit, the CarPlay app, is installed:
+without AutoKit, nothing changes.</p>
+
+<h3 id="b39-autokit">AutoKit while driving</h3>
+{{shot set-08-car-buttons}}
+<p><strong>The car's keys work over AutoKit.</strong> A new switch in Settings → Car buttons, <strong>Keys over
+AutoKit</strong>, is on by default. With it on, Driftwood keeps the car's keys while AutoKit is in front: the volume
+roller and the buttons you gave an action work in Driftwood, media next and previous still go to CarPlay, and every
+touch still goes to AutoKit. Before, the car sent its keys to the app in front, so over AutoKit they never reached
+Driftwood. Turn the switch off if AutoKit needs the car's keys itself. It works only while “Use the car's buttons” is on,
+and not in Reverse.</p>
+{{/shot}}
+<ul>
+<li><strong>AutoKit comes back by itself.</strong> When you leave Park with AutoKit in front, the car's own driving lock
+can hide it behind another screen. Driftwood now brings AutoKit back about half a second later, once the car is out of
+Park and not in Reverse. It does the same when Fisker's home screen or Driftwood's own screen covers AutoKit without you
+asking. You stay in charge: Driftwood gives up when you open another app or tap a floating button, and it tries at most
+once every 15 seconds. There is no setting for this.</li>
+<li><strong>Floating buttons.</strong> A tap on the floating Back or Home button also cancels an AutoKit come-back that
+is still waiting. Over AutoKit, the floating Back button first lets go of the keys, so Back still reaches AutoKit.</li>
+<li><strong>Quick settings over other apps.</strong> The small pill at the top edge that lets you pull the quick
+settings sheet down is no longer shown over AutoKit, as it was already not shown over CoastPlay. A swipe from the top
+edge goes to AutoKit.</li>
+</ul>
+<p>Details: <a href="settings.html#car-buttons">Settings: Car buttons</a>,
+<a href="apps.html#driving">Apps: which apps open while driving</a> and
+<a href="home-screen.html#floating">Home screen: floating Back and Home buttons</a>.</p>
+<p><em>Note:</em> these notes come from reading the app; the AutoKit behaviour has not been tried in a car. The guide
+inside the app does not mention “Keys over AutoKit” or AutoKit coming back, and it still says “Not over CoastPlay” for
+quick settings over other apps and “The car's own driving lock may still hide apps once you leave Park”. This page
+describes what build 39 does.</p>
+
+<h3 id="b39-rest">Everything else</h3>
+<p>Nothing else changed on screen. The rule of which apps open while driving, Driftwood's own drive screen, every tab,
+the tour and the other Settings groups are as in build 38. The Drive check page can now list an AutoKit come-back under
+“Recent screen changes”.</p>
+
+<h2 id="b38">Build 38 · December 2026</h2>
+<p>The build this guide described before. Ocean Live's update feed labels it
 “AutoKit opens while dri…” (the label is cut short in the feed); it was first seen there on 20 December 2026.
 Builds 31 to 38 arrived after build 30, and this guide has no separate notes for builds 31 to 37: the list below is
 the whole difference between build 30 and build 38.</p>

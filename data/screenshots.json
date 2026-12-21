@@ -1,25 +1,14 @@
 {
- "app": "Driftwood 2.0.0 (build 38)",
+ "app": "Driftwood 2.0.0 (build 39)",
  "screenshots": [
   {
    "file": "apps-shortcuts.webp",
    "note": "Apps tab scrolled down: shortcuts list",
-   "caption": "At the bottom of the Apps tab are shortcut rows for Profiles, Voice, Updates, Send to car and All settings.",
+   "caption": "The Apps tab shows all installed apps as a grid, with shortcut rows for Profiles, Voice, Updates, Send to car and All settings below.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
-    "Apps heading",
-    "Search apps",
-    "App grid",
-    "Profiles",
-    "Voice",
-    "Updates",
-    "Send to car",
-    "All settings",
-    "Dock: Home, Drive, Media, Car, Apps, Climate"
-   ],
-   "visible_text": [
     "Search apps",
     "Calculator",
     "Calendar",
@@ -39,19 +28,27 @@
     "Search",
     "Settings",
     "WebView Browser Tester",
+    "Profiles",
+    "Voice",
+    "Updates",
+    "Send to car",
+    "All settings"
+   ],
+   "visible_text": [
+    "Apps",
+    "12.6 V",
+    "Demo car",
     "Profiles - Who's driving",
     "Voice - Talk to Driftwood",
     "Updates - Version 2.0.0",
     "Send to car - A file from your phone",
-    "All settings",
-    "12.7 V",
-    "Demo car"
+    "All settings"
    ]
   },
   {
    "file": "battery-charging-card.webp",
    "note": "Battery tab, the Charging card opened with More",
-   "caption": "Tapping More on the Charging strip opens a card with power, battery, range, the charge limit and the charge rate buttons, above the Battery dashboard.",
+   "caption": "On the Battery tab, tapping More on the Charging card opens it to show power, battery, range, the charge limit and the charge rate buttons.",
    "sections": [
     "Controls",
     "Battery",
@@ -63,44 +60,41 @@
     "A-",
     "A+",
     "100%",
-    "Charging card (Less)",
+    "CHARGING",
+    "Less",
+    "Power",
+    "Battery",
+    "Range",
     "Charge limit",
     "Charge rate",
-    "Speedometer dashboard",
-    "Media card",
-    "Bottom info strip",
-    "Presets",
-    "Settings",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "Dashboard gauges",
+    "Dock: Home, Drive, Media, Car, Apps, Climate"
    ],
    "visible_text": [
-    "CHARGING",
     "Not plugged in",
-    "Power 0.0 kW",
-    "Battery 95%",
-    "Range 282 mi",
+    "0.0 kW",
+    "60%",
+    "178 mi",
     "Charge limit 80 %",
-    "Charge rate 8 A / 16 A / 32 A",
     "Not in Demo",
-    "Less",
+    "8 A",
+    "16 A",
+    "32 A",
     "READY",
+    "P R N D",
     "0 KM/H",
     "78% BATTERY",
     "344 km RANGE",
+    "ADAS View Off",
     "Nothing pla...",
-    "12.6 V",
+    "12.7 V",
     "Demo car"
    ]
   },
   {
    "file": "battery-dashboard-settings.webp",
    "note": "Battery dashboard, its own Settings button (Look tab)",
-   "caption": "The dashboard's own Settings window has a Look tab for the skin, layout, theme, background colour and picture, and the measurement units.",
+   "caption": "The dashboard's own Settings window has tabs along the top; the Look tab lets you choose skin, layout, theme, background and units.",
    "sections": [
     "Settings",
     "Close",
@@ -112,15 +106,15 @@
     "Car and data",
     "Tools and tests",
     "Search settings",
-    "Skin and layout",
-    "Skin: Modern 1",
-    "Layout: Layout 3",
+    "SKIN AND LAYOUT",
+    "Skin",
+    "Layout",
     "Dashboard theme",
     "Visualizer colours (media card)",
-    "Backgrounds",
+    "BACKGROUNDS",
     "Background colour",
     "Background picture",
-    "Units",
+    "UNITS",
     "Temperature unit",
     "Speed unit",
     "Efficiency units"
@@ -151,7 +145,7 @@
   {
    "file": "battery-details.webp",
    "note": "Battery tab, Details view",
-   "caption": "The Details view of the Battery tab lists the charge level, the 12 V battery check and many pack, cell, temperature and range figures.",
+   "caption": "The Details view of the Battery tab lists cells, temperatures, health, limits and the pack's range and trip figures, with many values still empty or unconfirmed.",
    "sections": [
     "Controls",
     "Battery",
@@ -160,45 +154,56 @@
     "Dashboard",
     "Details",
     "History",
-    "Charging strip (More)",
-    "Battery 95% charge (Power, Pack, Current)",
-    "12 V battery OK",
-    "Cells",
-    "Temperatures",
-    "Health",
-    "Cell charge",
-    "Limits",
+    "CHARGING",
     "More",
-    "Pack - from the car",
-    "Range and trip",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "Battery",
+    "12 V battery OK",
+    "CELLS",
+    "TEMPERATURES",
+    "HEALTH",
+    "CELL CHARGE *",
+    "LIMITS *",
+    "MORE",
+    "PACK · FROM THE CAR",
+    "RANGE AND TRIP"
    ],
    "visible_text": [
-    "95% charge",
+    "60% charge",
     "Live from the car",
+    "Power / Pack / Current: –",
     "12 V battery OK · 12.7 V resting",
-    "Resting reading 3 min ago",
-    "The car reads 12.6 V · 12 V charge 85%",
-    "unconfirmed",
-    "Battery (usable) 95%",
-    "Pack capacity 106.0 kWh",
-    "Energy left in pack 100.7 kWh",
-    "Pack voltage 380 V",
-    "Range 453 km",
-    "Trip distance 0.0 km",
+    "Resting reading 4 min ago",
+    "The car reads 12.6 V · 12 V charge 85% unconfirmed",
+    "The car's own 12 V charge and health figures can be wrong after a 12 V disconnect, a deep drain, or on cars built before Oct 2023, until its battery sensor is recalibrated. Help, Troubleshooting has the steps.",
+    "Isolation –",
+    "12 V battery 12.6 V",
+    "Odometer –",
     "Updated never",
-    "* From the BMS's own names for these values; not yet checked against the car."
+    "* From the BMS's own names for these values; not yet checked against the car.",
+    "Battery (usable) 60%",
+    "Battery (as the car shows it) 60%",
+    "Pack capacity 106.0 kWh",
+    "Energy left in pack 63.6 kWh",
+    "Pack voltage 380 V",
+    "Pack current 0 A",
+    "Pack power 0.0 kW",
+    "Pack temperature (average) 22°C",
+    "Pack busbar temperature 0°C",
+    "12 V battery charge 85%",
+    "12 V supply (at the amplifier) 12.6 V",
+    "12 V battery voltage 12.6 V",
+    "Range 286 km",
+    "Trip distance 0.0 km",
+    "Trip energy used 0.0 kWh",
+    "Trip average consumption —",
+    "Consumption now 0.0 kWh/100 km",
+    "Total energy used 0.0 kWh"
    ]
   },
   {
    "file": "battery-history.webp",
    "note": "Battery tab, History view",
-   "caption": "The History view of the Battery tab shows this week's distance and energy use and a list of recorded trips, which is empty until you have driven.",
+   "caption": "The History view of the Battery tab shows this week's driving totals and a list of recorded trips, which stays empty until you have driven.",
    "sections": [
     "Controls",
     "Battery",
@@ -207,32 +212,30 @@
     "Dashboard",
     "Details",
     "History",
-    "Charging strip (More)",
+    "CHARGING",
+    "More",
     "Trips",
     "Charging",
-    "This week",
-    "Trips",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "THIS WEEK",
+    "TRIPS"
    ],
    "visible_text": [
-    "Trips appear here once you've driven. Driftwood records them by itself.",
+    "Not plugged in · 60% · 178 mi · limit 80 %",
+    "THIS WEEK",
     "mi 0.0",
     "kWh used 0.0",
     "mi/kWh –",
-    "THIS WEEK",
-    "TRIPS"
+    "Trips appear here once you've driven. Driftwood records them by itself."
    ]
   },
   {
    "file": "dev-adb-on-this-car.webp",
    "note": "Developer tools: ADB on this car",
-   "caption": "The ADB on this car section offers buttons to retry the connection, give Driftwood extra permissions, upload a car data dump or display check, and run a screen test.",
+   "caption": "In the developer tools, the 'ADB on this car' group offers buttons to try again, grant extra permissions, upload a car data dump or display check, and run a screen test.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Back to settings",
     "Remote diagnostics",
     "ADB to my computer",
@@ -254,30 +257,36 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens"
    ],
    "visible_text": [
-    "ADB on this car",
     "ADB didn't answer just now (it may be restarting). The buttons still try, waiting up to 15 s.",
-    "Try again",
-    "Give Driftwood extra permissions",
     "Reading the system log, dumping services, changing secure settings. Driftwood restarts after a permission change.",
-    "Car data dump (uploads)",
     "What the car service and the log show about the car, uploaded to hardware.oceanlive.org for you.",
-    "Display check (uploads)",
-    "Screen test",
     "Puts a big \"DISPLAY 1\" (blue) and \"DISPLAY 2\" (green) on the extra screens for 20 s. Tell me where each one appears.",
-    "Boot lock",
+    "Boot lock: Whether this car's bootloader accepts Android images that aren't the car maker's. Only reads.",
     "Unknown",
-    "Send result to Ocean Live"
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "verified boot state: (not reported)",
+    "flash locked: (not reported)",
+    "vbmeta device state: (not reported)",
+    "verity mode: (not reported)",
+    "slot: (not reported)",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-adb-to-my-computer.webp",
    "note": "Developer tools: ADB to my computer",
-   "caption": "The ADB to my computer section lets the car connect out to your computer so you can use adb on the car, with a field for the computer's address and an on/off switch.",
+   "caption": "In the developer tools, the 'ADB to my computer' group explains how to let a computer reach the car's ADB and has an address field with an on/off switch.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Back to settings",
     "Remote diagnostics",
     "ADB to my computer",
@@ -296,32 +305,28 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Network check",
     "Car probe"
    ],
    "visible_text": [
-    "ADB to my computer",
     "Driftwood connects out to your computer and joins it to this car's ADB, so adb on the computer reaches the car directly. Same rights as Driftwood's ADB, not root. Switches itself off after 2 hours. On the computer run: socat TCP-LISTEN:7000,reuseaddr,fork TCP-LISTEN:5555,reuseaddr, then adb connect 127.0.0.1:5555.",
     "Computer address (IP or IP:port, port 7000 if none)",
     "Off",
-    "Boot lock",
+    "Boot lock: Whether this car's bootloader accepts Android images that aren't the car maker's. Only reads.",
     "Unknown",
     "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
-    "verified boot state: (not reported)",
-    "flash locked: (not reported)",
-    "vbmeta device state: (not reported)",
-    "verity mode: (not reported)",
-    "slot: (not reported)",
     "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
-    "Send result to Ocean Live"
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-app-crashes.webp",
    "note": "Developer tools: App crashes",
-   "caption": "The App crashes group uploads a crash report after an app has crashed: the crash log, the WebView and Google services versions, and memory.",
+   "caption": "In Developer tools, the App crashes group explains that after a crash the app uploads the crash log, the WebView and Google services versions, and memory, and offers a button to send the crash report.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -349,17 +354,21 @@
     "Performance"
    ],
    "visible_text": [
-    "App crashes",
     "After an app crashes, this uploads why: the crash log, the WebView and Google services versions, and memory.",
     "Crash report (uploads)",
-    "Boot lock",
-    "Unknown"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "verified boot state: (not reported)",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "Apps | Store | Settings tabs (Settings selected)",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-app-library.webp",
    "note": "Developer tools: App library",
-   "caption": "The App library group in Developer tools lists the apps chosen for this car, such as Firefox and Firefox Focus, each with an Install button and a Refresh button.",
+   "caption": "In Developer tools, the App library group lists the apps chosen for this car (Firefox and Firefox Focus) with an Install button for each and a Refresh button.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -374,9 +383,13 @@
     "App crashes",
     "Memory",
     "App library",
+    "Firefox - Install",
+    "Firefox Focus (lighter) - Install",
+    "Refresh",
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Network check",
@@ -388,16 +401,17 @@
     "Firefox Focus (lighter) 121 MB",
     "Install",
     "Refresh",
-    "Boot lock: Unknown",
-    "Send result to Ocean Live",
-    "Demo car",
-    "12.7 V"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-back-button.webp",
    "note": "Developer tools: Back button",
-   "caption": "The Back button group explains the floating Back button for screens without Android's navigation bar and offers a button that opens Accessibility settings to turn it on.",
+   "caption": "In Developer tools, the Back button group describes a floating Back button for screens without Android's navigation bar and has a button that opens Accessibility settings.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -415,7 +429,9 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
+    "Open Accessibility settings",
     "System screens",
     "Network check",
     "Car probe",
@@ -425,16 +441,17 @@
    "visible_text": [
     "A floating Back button over every app, for screens without Android's navigation bar. Tap: Back. Hold: Home. Drag: move it. Turn on \"Driftwood back button\" in the page this opens.",
     "Open Accessibility settings",
-    "Boot lock: Unknown",
-    "Send result to Ocean Live",
-    "Demo car",
-    "12.6 V"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-boot-lock.webp",
    "note": "Developer tools: Boot lock",
-   "caption": "The Boot lock group shows whether the car's bootloader accepts Android images that are not from the car maker, and lets you send the result to Ocean Live.",
+   "caption": "In Developer tools, the Boot lock group reads whether the car's bootloader accepts Android images that aren't the car maker's; on this unit the result is Unknown, with a button to send it to Ocean Live.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -452,6 +469,7 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Network check",
@@ -470,14 +488,14 @@
     "slot: (not reported)",
     "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
     "Send result to Ocean Live",
-    "Demo car",
-    "12.6 V"
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-car-controls-test.webp",
    "note": "Developer tools: Car controls (test)",
-   "caption": "The Car controls (test) section has buttons that send Fisker's own Alexa-style car commands, such as windows, recirculation, ambient light, passenger seat and experimental climate settings.",
+   "caption": "In Developer tools, the Car controls (test) group offers test buttons for windows, recirculation, ambient light, passenger seat and experimental climate, plus a button to check what the car software did.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -513,23 +531,23 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button"
    ],
    "visible_text": [
-    "Car controls (test)",
     "Through Fisker's own Alexa car controls: Driftwood sends the same message Alexa would, and Fisker's software acts on it. Try one at a time in Park, then Check what Fisker did.",
     "Experimental climate (only in Fisker's test files, may do nothing):",
     "Check what Fisker did (uploads)",
-    "12.7 V",
-    "Boot lock",
     "Unknown",
-    "Send result to Ocean Live"
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-car-data-vhal.webp",
    "note": "Developer tools: Car data (VHAL)",
-   "caption": "The Car data (VHAL) section shows the car's own property values through the VHAL bridge, with search, category filters and a list of properties to tap and read.",
+   "caption": "In Developer tools, the Car data (VHAL) group lists the car's own property values through the VHAL bridge, with a search box, category filters, Settable and Live switches and a list of properties.",
    "sections": [
     "App crashes",
     "Memory",
@@ -554,13 +572,6 @@
     "Settable",
     "Live (2 s)",
     "Copy values",
-    "Performance"
-   ],
-   "visible_text": [
-    "Car data (VHAL)",
-    "The car's own property values through the VHAL bridge, if this car has it. Head-unit commands can be set in Park (each one confirmed). Meanings are unconfirmed until checked on the car.",
-    "Bridge answers (127.0.0.1:8899)",
-    "974 properties",
     "BJEVN60_POWER_MODE",
     "BJEVN60_THERMAL_STATUS",
     "BJEVN60_VOLTAGE_STATUS",
@@ -568,13 +579,33 @@
     "BUS1_AMP_ALERTSRCSET",
     "BUS1_AMP_ALERTVOLSETSTS",
     "BUS1_AMP_BALSETSTS",
-    "tap to read"
+    "Performance"
+   ],
+   "visible_text": [
+    "The car's own property values through the VHAL bridge, if this car has it. Head-unit commands can be set in Park (each one confirmed). Meanings are unconfirmed until checked on the car.",
+    "Bridge answers (127.0.0.1:8899)",
+    "Check again",
+    "Search name or id",
+    "974 properties",
+    "Settable",
+    "Live (2 s)",
+    "Copy values",
+    "BJEVN60_POWER_MODE 0x2140a070 · I · info/other",
+    "BJEVN60_THERMAL_STATUS 0x2140a0b0 · I · climate",
+    "BJEVN60_VOLTAGE_STATUS 0x2140a0a0 · I · info/other",
+    "BUS1_AMP_0X675_STATUS 0x2140104d · I · audio",
+    "BUS1_AMP_ALERTSRCSET 0x21400168 · I · audio",
+    "BUS1_AMP_ALERTVOLSETSTS 0x21400167 · I · audio",
+    "BUS1_AMP_BALSETSTS 0x21400179 · I · audio",
+    "tap to read",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-car-probe.webp",
    "note": "Developer tools: Car probe",
-   "caption": "The Car probe section of the developer tools lists what the head unit's car interface lets an app read and has a button to run the probe and upload the report.",
+   "caption": "In Developer tools, the Car probe group lists what the head unit's car interface lets an app read, saves a report and uploads it, with a button to run the probe.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -601,20 +632,19 @@
     "Car data (VHAL)"
    ],
    "visible_text": [
-    "Car probe",
     "Lists what this head unit's car interface lets an app read (vehicle properties, sensors, services), saves a report and uploads it to hardware.oceanlive.org for the owner. It only reads; nothing is sent to the car.",
     "Run car probe",
-    "Boot lock",
     "Unknown",
     "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
-    "verified boot state: (not reported)",
-    "Send result to Ocean Live"
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-climate-check.webp",
    "note": "Developer tools: Climate check",
-   "caption": "The Climate check group in the developer tools has buttons that upload how the car's climate controls are built, so Driftwood can get its own climate controls.",
+   "caption": "The Climate check section of the developer tools has buttons that upload how the climate controls are built, plus guided recordings of the climate and cruise buttons.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -648,14 +678,22 @@
     "Adaptive cruise: start this, then use the cruise as normal for 40 s (on, set, + and -, gap, cancel). A passenger presses the button; the driver only drives. Driftwood only listens: it never sends anything to the car.",
     "Boot lock",
     "Unknown",
-    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at."
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys"
    ]
   },
   {
    "file": "dev-commands.webp",
    "note": "Developer tools: Commands",
-   "caption": "The Commands group lets you type a command and run it, and holds the options for connecting a computer over Wi-Fi, Bluetooth or a reverse bridge.",
+   "caption": "The Commands section of the developer tools lets you type a command and run it, and has switches for the Wi-Fi bridge, Bluetooth network and reverse bridge to a computer.",
    "sections": [
+    "Back to settings",
+    "Remote diagnostics",
+    "ADB to my computer",
+    "ADB on this car",
+    "Car controls (test)",
+    "Climate check",
+    "Media sources check",
     "Home screen",
     "Stream test (Driftwood Box)",
     "Newer Android check",
@@ -664,46 +702,36 @@
     "App library",
     "Install an app",
     "Commands",
-    "Command field",
+    "Command",
     "Run",
     "Run and upload",
     "Wi-Fi bridge for a computer",
     "Network over Bluetooth",
     "Reverse bridge to a computer",
+    "Computer's address (address:port)",
     "Reconnect automatically",
-    "Boot lock",
-    "Back button",
-    "System screens",
-    "Network check",
-    "Car probe",
-    "Car data (VHAL)",
-    "Performance"
+    "Boot lock"
    ],
    "visible_text": [
     "Command: id",
-    "Run",
-    "Run and upload",
     "Wi-Fi bridge for a computer",
     "Lets a computer on this Wi-Fi run adb connect <car address>:5556. Anyone on the same Wi-Fi could use it while it's on: only on your own network. Turns off after 30 minutes.",
     "Network over Bluetooth",
     "This screen has no Bluetooth for Android.",
     "Reverse bridge to a computer",
+    "For when the computer can't reach the car (the car's firewall refuses incoming connections): Driftwood connects out to the computer, where icc-adb-relay.py runs; then adb connect 127.0.0.1:5555 there. Turns off after 30 minutes.",
     "Computer's address (address:port): 192.0.2.10:443",
     "Reconnect automatically",
-    "Boot lock: Unknown",
-    "Send result to Ocean Live",
-    "Demo car",
-    "12.7 V"
+    "Driftwood remembers the address that worked on each Wi-Fi and connects by itself when the car is on that Wi-Fi again (also after a restart), retrying until the Wi-Fi goes. On once a connection has worked.",
+    "Boot lock",
+    "Unknown"
    ]
   },
   {
    "file": "dev-dashcam-test.webp",
    "note": "Settings, group \"Dashcam (test)\" opened",
-   "caption": "In Settings, the Dashcam (test) group shows a Record switch, where to record to, clip length, loop space and the camera in use.",
+   "caption": "The Dashcam (test) group in Settings has a Record switch and choices for where to record, clip length, loop size and camera.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Theme",
     "Motion effects",
     "Road view",
@@ -735,21 +763,18 @@
     "Records the car's camera in a loop, to the car's own storage or a USB stick: short clips, oldest deleted first. No sound, nothing on screen. Only in Drive. Check your local rules on dashcams before you turn it on.",
     "Record",
     "Off",
-    "Record to: Car's storage / USB stick",
+    "Record to: Car's storage | USB stick",
     "Clips go to Driftwood's folder on the car (Android/data/org.oceanlive.nova/files/Nova Dashcam). The loop stays small and recording pauses if the car has under 3 GB free. Uninstalling Driftwood deletes them.",
-    "Clip length: 1 min / 2 min / 3 min / 5 min",
-    "Space for the loop: 1 GB / 2 GB / 3 GB / 4 GB",
+    "Clip length: 1 min | 2 min | 3 min | 5 min",
+    "Space for the loop: 1 GB | 2 GB | 3 GB | 4 GB",
     "Camera: 0 · back · 1280x720"
    ]
   },
   {
    "file": "dev-developer-tools.webp",
    "note": "Settings, group \"Developer tools\" opened",
-   "caption": "In Settings, the Developer tools group explains that it holds ADB tools, car checks, tests and uploads, and has a button that opens the developer tools page.",
+   "caption": "The Developer tools group in Settings has a short description and an Open developer tools button that opens the developer tools page.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Fisker's launcher",
     "Charging",
     "Tires",
@@ -786,7 +811,7 @@
   {
    "file": "dev-home-screen.webp",
    "note": "Developer tools: Home screen",
-   "caption": "The Home screen group lets you choose which app the car's Home goes to: Driftwood or Fisker's own launcher.",
+   "caption": "The Home screen section of the developer tools lets you make Driftwood the car's home screen or go back to Fisker's.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -820,13 +845,15 @@
     "Make Driftwood the home screen",
     "Back to Fisker's",
     "Boot lock",
-    "Unknown"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys"
    ]
   },
   {
    "file": "dev-install-an-app.webp",
    "note": "Developer tools: Install an app",
-   "caption": "The Install an app group lets you type a download link for an APK and tap Download and install, or pick a file from a USB stick.",
+   "caption": "The Install an app section of the developer tools lets you install an app from a download link or by picking a file.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -842,8 +869,12 @@
     "Memory",
     "App library",
     "Install an app",
+    "Download link",
+    "Download and install",
+    "Pick a file",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Network check",
@@ -851,20 +882,19 @@
     "Car data (VHAL)"
    ],
    "visible_text": [
+    "Install an app",
     "From a download link (the APK itself, not the web page) or a file on a USB stick. Android's install screen opens in Park: tap Install.",
     "Download link",
     "Download and install",
     "Pick a file",
-    "Boot lock: Unknown",
-    "Send result to Ocean Live",
-    "Demo car",
-    "12.6 V"
+    "Boot lock",
+    "Unknown"
    ]
   },
   {
    "file": "dev-media-sources-check.webp",
    "note": "Developer tools: Media sources check",
-   "caption": "The Media sources check group uploads what the car's media service offers (Bluetooth, USB) and the media sessions, to set up Bluetooth audio.",
+   "caption": "The Media sources check section of the developer tools uploads what the car's media service offers so Bluetooth audio can be set up.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -897,13 +927,14 @@
     "Media sources check (uploads)",
     "Boot lock",
     "Unknown",
-    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at."
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys"
    ]
   },
   {
    "file": "dev-memory.webp",
    "note": "Developer tools: Memory",
-   "caption": "The Memory group can close background apps you installed to free memory, or compile all installed apps ahead of time so they open and run faster.",
+   "caption": "The Memory tool in the developer tools frees memory used by background apps and can pre-compile all installed apps so they open faster.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -931,19 +962,19 @@
     "Car data (VHAL)"
    ],
    "visible_text": [
-    "Memory",
     "Closes the background processes of the apps you installed (never Fisker's, Bluetooth or Android's own, nothing on screen or playing). Shows the free memory before and after.",
     "Speed up all apps compiles every installed app fully ahead of time (a few minutes; apps open and run faster afterwards).",
-    "Free memory",
-    "Speed up all apps",
-    "Boot lock",
-    "Unknown"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-network-check.webp",
    "note": "Developer tools: Network check",
-   "caption": "The Network check group shows this unit's addresses, whether ADB answers on it and whether your computer can be reached, once you enter the computer's address and run the check.",
+   "caption": "The Network check tool shows the car's addresses and checks whether your computer can be reached from the car.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -961,6 +992,7 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Network check",
@@ -971,18 +1003,19 @@
    ],
    "visible_text": [
     "This unit's addresses, whether ADB answers on it, and whether your computer is reachable from here.",
-    "Your computer's address: 192.0.2.10",
+    "Your computer's address",
+    "192.0.2.10",
     "Run network check",
-    "Boot lock: Unknown",
-    "Send result to Ocean Live",
-    "Demo car",
-    "12.6 V"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-newer-android-check.webp",
    "note": "Developer tools: Newer Android check",
-   "caption": "The Newer Android check group reads the kernel, partitions, A/B slots, vendor interfaces and HALs and uploads them, so a newer Android can be judged. It changes nothing.",
+   "caption": "The Newer Android check reads details about the car's system and uploads them so Ocean Live can judge whether a newer Android would work.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -1010,18 +1043,18 @@
     "Performance"
    ],
    "visible_text": [
-    "Newer Android check",
     "Read-only: the kernel, partitions, A/B slots, vendor interfaces and HALs, uploaded so we can judge a newer Android. Changes nothing.",
     "Newer Android check (uploads)",
-    "Boot lock",
     "Unknown",
-    "12.7 V"
+    "build: sdk_phone_x86_64-userdebug 8.1.0 OSM1.180201.023 4931629 test-keys",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-performance.webp",
    "note": "Developer tools: Performance",
-   "caption": "The Performance section reports start times, frame statistics, memory use, app size and ahead-of-time compile status, with buttons to copy or upload the report.",
+   "caption": "The Performance tool shows start times, frame smoothness, memory use, app size and ahead-of-time compile status, with buttons to copy or upload a report.",
    "sections": [
     "App crashes",
     "Memory",
@@ -1036,43 +1069,45 @@
     "Car probe",
     "Car data (VHAL)",
     "Performance",
-    "Start (process → first frame)",
-    "Frames (Driftwood's main screen)",
-    "Keep measuring frames",
-    "Motion effects",
+    "START (PROCESS → FIRST FRAME)",
+    "FRAMES (DRIFTWOOD'S MAIN SCREEN)",
+    "Keep measuring frames (go to Home for 30 s, then come back)",
+    "Motion effects (to compare with and without)",
     "Reset frames",
     "Android's frame stats",
-    "Memory",
-    "Size",
-    "Compiled ahead of time",
+    "MEMORY",
+    "SIZE",
+    "COMPILED AHEAD OF TIME",
     "Check",
     "Compile now",
     "Copy report",
     "Upload report"
    ],
    "visible_text": [
-    "This start: 799 ms, Home drawn at 1582 ms",
-    "process → onCreate: 75 ms",
-    "onCreate: 91 ms",
-    "onCreate → first frame: 633 ms",
-    "first frame → Home drawn: 783 ms",
-    "Median for this version: 799 ms",
-    "600 frames, 100.0% janky, 99.8% > 33 ms, p50 105 / p90 122 / p99 143 ms",
+    "This start: 1651 ms, Home drawn at 2431 ms",
+    "process → onCreate: 97 ms",
+    "onCreate: 169 ms",
+    "onCreate → first frame: 1385 ms",
+    "first frame → Home drawn: 780 ms",
+    "Median for this version: 819 ms",
+    "188 frames, 76.6% janky, 3.7% > 33 ms, p50 19 / p90 31 / p99 54 ms",
     "Not measuring (only the first 3 minutes after a start, or with the switch on).",
-    "Total (PSS) 142.2 MB: Java 12.7 MB, native 37.2 MB, graphics 0.0 MB, code 56.4 MB",
-    "The car has 2584.1 MB free",
+    "Total (PSS) 139.3 MB: Java 13.7 MB, native 36.2 MB, graphics 0.0 MB, code 56.9 MB",
+    "The car has 2597.6 MB free",
     "APK 48.8 MB, voice model 0.0 MB",
     "x86_64, native libraries kept in the APK",
-    "Last compile: Not compiled by Driftwood yet"
+    "Last compile: Not compiled by Driftwood yet",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-remote-diagnostics.webp",
    "note": "Developer tools: Remote diagnostics",
-   "caption": "On the developer tools page, Remote diagnostics lets Ocean Live run checks on the car remotely, and it is switched off by default.",
+   "caption": "Remote diagnostics has one switch that lets Ocean Live run checks on the car remotely; it is off by default.",
    "sections": [
-    "Back to settings",
     "Remote diagnostics",
+    "Let Ocean Live run checks on this car remotely",
     "ADB to my computer",
     "ADB on this car",
     "Car controls (test)",
@@ -1095,19 +1130,18 @@
     "Performance"
    ],
    "visible_text": [
-    "Remote diagnostics",
     "Let Ocean Live run checks on this car remotely",
     "Driftwood asks hardware.oceanlive.org for a command every 20 s, runs it through this car's ADB and sends back the output. Only this car (once approved), only while this is on, and only Ocean Live's release key can send commands.",
     "Off",
-    "Boot lock",
-    "Whether this car's bootloader accepts Android images that aren't the car maker's. Only reads.",
-    "Checking..."
+    "Checking…",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-stream-test-driftwood-box.webp",
    "note": "Developer tools: Stream test (Driftwood Box)",
-   "caption": "The Stream test (Driftwood Box) group shows video from a computer on your network and times each tap to the changed picture.",
+   "caption": "The Stream test shows video from a computer on your network and times how fast the picture reacts to your taps.",
    "sections": [
     "Back to settings",
     "Remote diagnostics",
@@ -1135,19 +1169,20 @@
     "Car data (VHAL)"
    ],
    "visible_text": [
-    "Stream test (Driftwood Box)",
     "Shows video from a computer running tools/stream-test/stream_server.py (port 80) and times each tap to the changed picture. Tap the picture a few times, then Stop and upload.",
     "Computer address:port",
     "192.0.2.10:80",
     "Start stream test",
-    "Boot lock",
-    "Unknown"
+    "Unknown",
+    "This unit doesn't report its boot lock to apps. Send the result so it can be looked at.",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "dev-system-screens.webp",
    "note": "Developer tools: System screens",
-   "caption": "The System screens group lists screens of the head unit that any app may open, such as Android settings and the engineering menus, as buttons to look at.",
+   "caption": "System screens lists shortcuts to hidden head-unit screens, such as Android settings and the engineering menus, that you can look at but that change nothing by themselves.",
    "sections": [
     "Media sources check",
     "Home screen",
@@ -1159,6 +1194,7 @@
     "Install an app",
     "Commands",
     "Boot lock",
+    "Send result to Ocean Live",
     "Back button",
     "System screens",
     "Android settings",
@@ -1186,19 +1222,19 @@
     "Center display test",
     "Touch bar display test",
     "OTA installer (Fisker): look, don't install",
-    "Boot lock: Unknown",
-    "Demo car",
-    "12.7 V"
+    "Unknown",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "dock-shortcuts.webp",
    "note": "Shortcut strip at the end of the dock, page 2",
-   "caption": "Swipe the small strip at the end of the dock to its second page for the Day/night, Quiet and Settings shortcuts.",
+   "caption": "The shortcut strip at the end of the dock, second page, with Day/night, Quiet and Settings buttons.",
    "sections": [
-    "Driftwood title",
+    "Driftwood",
     "Good morning card with Plan a trip",
-    "Battery card",
+    "Range card 60% 178 mi",
     "Music card with Allow",
     "Climate",
     "Charge",
@@ -1208,31 +1244,29 @@
     "Shortcut strip: Day/night, Quiet, Settings"
    ],
    "visible_text": [
-    "Sunday · 10:44 AM · 70°F outside",
+    "Monday · 10:32 AM · 54°F outside",
     "Good morning",
     "Where to today? Search in Park, or just ask Driftwood.",
-    "95%",
-    "282 mi",
+    "178 mi",
     "Enough for today and back.",
     "Ready · parked",
     "12 V battery OK · 12.7 V resting",
-    "Music - Allow Driftwood to see what's playing",
-    "Climate - A/C and defrost",
-    "Charge - Chargers near you",
-    "Apps - Everything installed",
-    "Home - Save Home in Drive",
+    "Allow Driftwood to see what's playing",
     "Day/night",
     "Quiet",
     "Settings",
-    "12.6 V",
+    "12.7 V",
     "Demo car"
    ]
   },
   {
    "file": "drive-check.webp",
    "note": "Settings, About, Drive check",
-   "caption": "Drive check lists what Driftwood needs to stay on screen when you leave Park, with a tick or cross for each item.",
+   "caption": "The Drive check page lists what Driftwood needs to stay on screen while you drive, with Check again and Send report buttons.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Back to settings",
     "Drive check",
     "Driftwood buttons (Accessibility)",
@@ -1264,13 +1298,15 @@
     "Car's driving lock seen: not yet (drive once, then check again)",
     "Last overlay error: none",
     "CoastPlay: not installed",
-    "10:29:32 default home: DRIFTWOOD"
+    "10:17:08 default home: DRIFTWOOD",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "help.webp",
    "note": "Apps tab, Help: the built-in guide",
-   "caption": "Help is the built-in guide: a search box and a list of topics such as Getting started, Navigate and Troubleshooting.",
+   "caption": "The built-in Help guide lists its topics, with a search box at the top.",
    "sections": [
     "Apps",
     "Store",
@@ -1292,21 +1328,21 @@
     "Updates",
     "CoastPlay",
     "Troubleshooting",
-    "Questions",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "Questions"
    ],
    "visible_text": [
-    "Help",
-    "Back to settings",
     "Search the guide (\"mic\", \"charging stops\", \"profiles\")",
+    "The short version",
     "Getting started: What you need · Install · The first-start tour",
+    "Home and the dock: The top bar · The dock · The Home tab",
+    "Profiles and Who's driving: What a profile keeps · Who's driving? · Adding drivers and linking an account",
+    "The tabs: Media · Watch · Car",
     "Navigate: Driftwood's own turn-by-turn · Searching for a place · One address, two places",
+    "Voice commands: Voice commands · Say: screens · Say: apps",
+    "Climate and start automations: Driftwood's climate strip · Set climate to Auto at start · Other start automations",
+    "Settings reference: Car data · Driftwood while driving · ABRP live data",
     "Updates: Updates · Installs always use Android's install screen",
+    "CoastPlay: CoastPlay · Phones on the USB port",
     "Troubleshooting: The mic hears nothing · \"Voice isn't set up yet\" · Commands are hard to catch",
     "Questions: Can I still get to Fisker's own screen? · Does Driftwood change anything on my car? · Can I watch video while driving?"
    ]
@@ -1314,25 +1350,28 @@
   {
    "file": "home.webp",
    "note": "Home tab",
-   "caption": "The Home tab greets the driver over an evening sea scene and shows range, music and quick shortcuts.",
+   "caption": "The Home tab greets you, shows the range and battery level of the car, a music card and four quick shortcuts above the dock.",
    "sections": [
-    "Driftwood title",
+    "Driftwood (title)",
     "D driver button",
-    "12.7 V chip",
+    "12.6 V chip",
     "Demo car chip",
-    "Good morning card with Plan a trip",
-    "Range card 95%",
-    "Music card with Allow",
-    "Tiles: Climate, Charge, Apps, Home",
+    "Good morning card with Plan a trip button",
+    "Battery card (60%, 178 mi)",
+    "Music card with Allow button",
+    "Shortcut tiles: Climate, Charge, Apps, Home",
     "Dock: Home, Drive, Media, Car, Apps, Climate strip"
    ],
    "visible_text": [
-    "Sunday · 10:50 AM · 70°F outside",
+    "Driftwood",
+    "12.6 V",
+    "Demo car",
+    "Monday · 10:53 AM · 54°F outside",
     "Good morning",
     "Where to today? Search in Park, or just ask Driftwood.",
     "Plan a trip",
-    "95%",
-    "282 mi",
+    "60%",
+    "178 mi",
     "Enough for today and back.",
     "Ready · parked",
     "12 V battery OK · 12.7 V resting",
@@ -1342,18 +1381,23 @@
     "Climate - A/C and defrost",
     "Charge - Chargers near you",
     "Apps - Everything installed",
-    "Home - Save Home in Drive"
+    "Home - Save Home in Drive",
+    "Home",
+    "Drive",
+    "Media",
+    "Car",
+    "Apps",
+    "Climate"
    ]
   },
   {
    "file": "media-bluetooth.webp",
    "note": "Media tab, Bluetooth source",
-   "caption": "On the Media tab, choose the Bluetooth source to see your paired phones and pair a new one.",
+   "caption": "The Bluetooth source on the Media tab shows paired phones and a button to pair a new one.",
    "sections": [
     "Listen",
     "Watch",
-    "Nothing playing",
-    "Allow access",
+    "Nothing playing / Allow access",
     "Apps",
     "Bluetooth",
     "Phones",
@@ -1365,39 +1409,44 @@
    "visible_text": [
     "Nothing playing",
     "Allow Driftwood to see what's playing",
+    "Allow access",
     "Bluetooth audio not found. Is the phone connected to the car?",
     "PHONES",
     "No paired phones yet.",
+    "Pair a new phone",
     "This car has no Bluetooth adapter for Driftwood.",
-    "Watch - Video and TV apps, while you're parked.",
-    "12.7 V",
+    "Watch",
+    "Video and TV apps, while you're parked.",
+    "Open Watch",
+    "12.6 V",
     "Demo car"
    ]
   },
   {
    "file": "quick-settings.webp",
    "note": "Pull down from the top edge: quick settings",
-   "caption": "Pulling down from the top edge opens quick settings with toggles, car readings, and brightness and volume sliders.",
+   "caption": "Pulling down from the top edge opens quick settings with the time, car facts, toggle tiles for Wi-Fi, day or night and driver display, plus brightness and media volume sliders.",
    "sections": [
-    "Clock 10:50 AM, Sunday 20 December",
-    "Readings: 70°F outside, 95% charge, 12.7 V battery",
+    "Clock and date: 10:53 AM, Monday 21 December",
+    "Info chips: 54°F outside, 60 % charge, 12.6 V 12 V battery",
     "Tiles: Wi-Fi, Day or night, Driver display, Car data",
     "Tiles: Send to car, Settings, Driftwood",
-    "Sliders: Brightness 40%, Media volume 33%"
+    "Brightness slider",
+    "Media volume slider"
    ],
    "visible_text": [
-    "10:50 AM",
-    "Sunday 20 December",
-    "70°F outside",
-    "95 % charge",
-    "12.7 V 12 V battery",
-    "Wi-Fi AndroidWifi",
-    "Day or night Auto (by the sun)",
-    "Driver display Directions on",
-    "Car data Demo car",
-    "Send to car From your phone",
-    "Settings All settings",
-    "Driftwood Home",
+    "10:53 AM",
+    "Monday 21 December",
+    "54°F outside",
+    "60 % charge",
+    "12.6 V 12 V battery",
+    "Wi-Fi - AndroidWifi",
+    "Day or night - Auto (by the sun)",
+    "Driver display - Directions on",
+    "Car data - Demo car",
+    "Send to car - From your phone",
+    "Settings - All settings",
+    "Driftwood - Home",
     "Brightness 40 %",
     "Media volume 33 %"
    ]
@@ -1405,20 +1454,21 @@
   {
    "file": "send-to-car.webp",
    "note": "Apps tab, Send to car",
-   "caption": "Send to car shows a QR code to scan with your phone so a file lands in the car's Downloads, or a link for when your phone is not on the car's Wi-Fi.",
+   "caption": "Send to car shows a QR code to scan with your phone so files land in the car's Downloads.",
    "sections": [
     "Send to car",
     "Close",
-    "Same Wi-Fi (QR code, address, code, New code)",
+    "Same Wi-Fi (QR code, New code)",
     "Through the internet (Get a link)",
     "Received"
    ],
    "visible_text": [
+    "Send to car",
     "Scan a code with your phone, pick a file, and it lands in the car's Downloads. Nothing opens by itself.",
     "Same Wi-Fi",
     "Private: the file goes straight to the car.",
-    "http://192.168.232.2:46162/s/",
-    "f4a5 20d6 6ac8 e8a8 6a53 9f57 d8d7 7600",
+    "http://192.168.232.2:43683/s/",
+    "e4e1 f924 bb26 d4a4 3436 57da b9d9 75e4",
     "Your phone must be on the same Wi-Fi as the car (or on the car's hotspot). Up to 10 files, 500 MB each. Works for 15 minutes while this screen is open.",
     "New code",
     "Through the internet",
@@ -1431,13 +1481,12 @@
   {
    "file": "set-01-car-data.webp",
    "note": "Settings, group \"Car data\" opened",
-   "caption": "The Car data group in Settings lets you choose between sample Demo car data and a real OBD adapter.",
+   "caption": "The Car data group in Settings lets you choose between sample Demo car data and an OBD adapter.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
-    "Car data (open)",
+    "Car data",
+    "Demo car",
+    "OBD adapter",
     "Fault code descriptions",
     "Driver display",
     "Driftwood while driving",
@@ -1463,24 +1512,23 @@
     "Trips"
    ],
    "visible_text": [
+    "Apps",
+    "Store",
+    "Settings",
+    "12.6 V",
     "Demo car",
-    "OBD adapter",
-    "Sample car data on the screens, for trying Driftwood. Nothing is read from or sent to a car.",
-    "The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
-    "12.7 V"
+    "Help: The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
+    "Sample car data on the screens, for trying Driftwood. Nothing is read from or sent to a car."
    ]
   },
   {
    "file": "set-02-fault-code-descriptions.webp",
    "note": "Settings, group \"Fault code descriptions\" opened",
-   "caption": "The Fault code descriptions group explains that descriptions are an optional download and offers a Get descriptions button.",
+   "caption": "The Fault code descriptions group explains the optional download of fault code meanings and offers a Get descriptions button.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
-    "Fault code descriptions (open)",
+    "Fault code descriptions",
     "Get descriptions",
     "Driver display",
     "Driftwood while driving",
@@ -1508,14 +1556,16 @@
    "visible_text": [
     "Type a fault code you saw (in Ocean Live, on the car's screen or on a service report) to see what it means, likely causes and what to do. The descriptions are an optional download, kept on this box. Driftwood does not read codes from the car.",
     "Get descriptions",
-    "12.6 V"
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-03-driver-display.webp",
    "note": "Settings, group \"Driver display\" opened",
-   "caption": "The Driver display group controls what Driftwood shows on the car's driver display, including units, turn-by-turn directions and which warning lights appear.",
+   "caption": "The Driver display group controls whether Driftwood shows on the car's driver display, the units, turn-by-turn directions and which warning lights appear.",
    "sections": [
+    "Fault code descriptions",
     "Driver display",
     "Show Driftwood on driver display",
     "Miles (mph, Wh/mi)",
@@ -1547,26 +1597,23 @@
     "Lane keeping available",
     "Auto hold",
     "Charge port open",
-    "Frost / icy road",
-    "Driftwood while driving"
+    "Frost / icy road"
    ],
    "visible_text": [
     "No driver display connected. With Driftwood Harbor's second video card the car's own cluster shows until Driftwood takes over.",
     "If Driftwood ever stops drawing the driver display, the box switches it back to the car's own cluster by itself. The driver display never shows video or other apps; only the reverse camera, in R.",
-    "Shows the next turn from Google Maps or Waze. Driftwood needs notification access to read their directions.",
-    "Shows while a Driftwood trip is guiding",
-    "Lights you switch off here stay off on the driver display. Safety lights can't be switched off.",
+    "Turn-by-turn: Shows the next turn from Google Maps or Waze. Driftwood needs notification access to read their directions.",
+    "Directions on the car's driver display: Shows while a Driftwood trip is guiding",
+    "Driftwood shows its directions on the driver display only while a Driftwood trip is running. CarPlay (CoastPlay) and the car's own navigation take priority. If CarPlay guides at the same time as a Driftwood trip, end one of them or turn this off.",
+    "Warning lights: Lights you switch off here stay off on the driver display. Safety lights can't be switched off.",
     "Required for safety"
    ]
   },
   {
    "file": "set-04-driftwood-while-driving.webp",
    "note": "Settings, group \"Driftwood while driving\" opened",
-   "caption": "The Driftwood while driving group in Settings sets how Driftwood stays on screen, starts up and handles the climate strip while the car is in gear.",
+   "caption": "The Driftwood while driving group sets how Driftwood stays on screen and behaves when the car is in gear, plus the climate-at-start and climate strip options.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -1595,25 +1642,22 @@
     "Road view"
    ],
    "visible_text": [
-    "Keep Driftwood on screen in Drive",
-    "Allow Fisker's updater while driving",
-    "Keep Driftwood on top in every gear",
-    "Open Driftwood instead of Fisker's home",
-    "Free memory when Driftwood starts",
-    "Open FiPilot's speed warning on start",
-    "Set climate to Auto at start",
+    "The car blocks apps that aren't Fisker's once it leaves Park. With this on, Driftwood comes back over that lock (needs the Driftwood back button turned on in Android's Accessibility settings). Other apps still open only in Park.",
+    "Don't install updates while driving.",
+    "Driftwood floats over the car's screen in Park too, so changing gear never flashes Fisker's screen.",
+    "When the car starts or Fisker's home comes up by itself, Driftwood opens.",
+    "Once per car start, in Park: closes the background processes of apps you installed (never Fisker's or the car's own), so Driftwood and your apps run smoother.",
+    "When the car starts, Driftwood opens Fisker's Settings, Driving Assistance, FiPilot at Speed Limit Assistance, so you can switch the speed warning off for this drive with one tap. You tap the switch; Driftwood never does. Needs the Driftwood back button turned on.",
+    "Once per car start, in Park: Driftwood opens Fisker's climate screen for a few seconds and presses AUTO if it is off, then brings back what you had. It stops at any notice and never confirms one. Needs the Driftwood back button. This may not work on every car software version. Teach it first: turn AUTO on and tap Run now, then turn AUTO off and tap Run now again.",
     "Driftwood can read AUTO: not yet",
-    "Driftwood climate strip"
+    "Driftwood's own climate strip on the climate display: swipe it for its pages (Climate, Heat, Air). Quick settings' Climate bar tile swaps it for Fisker's own strip while Fisker's launcher is there."
    ]
   },
   {
    "file": "set-05-start-with-the-car.webp",
    "note": "Settings, group \"Start with the car\" opened",
-   "caption": "The \"Start with the car\" group lets you choose which apps start when the car starts, and in what order, using up/down arrows and a switch for each app.",
+   "caption": "The Start with the car group lets you pick which apps launch when the car starts and put them in order.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -1647,9 +1691,7 @@
     "Charging"
    ],
    "visible_text": [
-    "Apps that start when the car starts, top first, about 1.5 s apart, so they have their data when you switch to them.",
-    "Driftwood comes back to the front at the end, unless you pick another app to show first.",
-    "Video apps start in Park only.",
+    "Apps that start when the car starts, top first, about 1.5 s apart, so they have their data when you switch to them. Driftwood comes back to the front at the end, unless you pick another app to show first. Video apps start in Park only. In background: the app's service where it has one, otherwise its screen opens for a moment.",
     "Shown first: Driftwood",
     "Run now (in Park)"
    ]
@@ -1657,11 +1699,8 @@
   {
    "file": "set-06-close-apps-in-the-background.webp",
    "note": "Settings, group \"Close apps in the background\" opened",
-   "caption": "The \"Close apps in the background\" group has one switch that closes apps you have left once they have stayed in the background for a set time.",
+   "caption": "The Close apps in the background group has one switch that closes apps you left running after a set time.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -1697,11 +1736,8 @@
   {
    "file": "set-07-automatic-heated-seats.webp",
    "note": "Settings, group \"Automatic heated seats\" opened",
-   "caption": "The \"Automatic heated seats\" group turns the seat heating on for you when it is cold outside, with choices for the temperature, seat levels and how the heat steps down.",
+   "caption": "The Automatic heated seats group turns on seat heating for you when it's cold, with choices for the temperature, seat levels, steering wheel and step-down.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -1732,26 +1768,20 @@
    "visible_text": [
     "Once per car start, when it's cold outside, Driftwood turns the seat heating on for you. If you change a seat's heating yourself (here, on the climate strip, or in the car), Driftwood leaves that seat alone for the rest of the drive. Nothing happens without the car's climate bridge.",
     "A driver profile (Climate, Driver profiles) can switch it on for its driver.",
-    "Turn on below: - 50°F outside +",
-    "Driver seat: Level 1, Level 2, Level 3 (Level 3 selected)",
-    "Passenger seat: Off, Same as driver, Only when someone is in the seat (selected)",
+    "Turn on below: 50°F outside (with - and + buttons)",
+    "Driver seat: Level 1, Level 2, Level 3",
+    "Passenger seat: Off, Same as driver, Only when someone is in the seat",
     "The passenger seat sensor (the seat belt reminder) reads: nobody. Not yet checked on the car: if it's wrong, choose Off or Same as driver.",
-    "Also heat the steering wheel - Only when the car reads it as off.",
-    "Step down: Off (stay on), 3 → 2 → 1 → off, every 10 min (selected)",
-    "Like Tesla: your level for 10 minutes, then 2, then 1 after 20 minutes, off after 30 (the wheel too).",
-    "12.7 V"
+    "Also heat the steering wheel: Only when the car reads it as off.",
+    "Step down: Off (stay on), 3 → 2 → 1 → off, every 10 min",
+    "Like Tesla: your level for 10 minutes, then 2, then 1 after 20 minutes, off after 30 (the wheel too)."
    ]
   },
   {
    "file": "set-08-car-buttons-2.webp",
    "note": "Settings, group \"Car buttons\" opened, scrolled down",
-   "caption": "The lower part of the Car buttons settings, where you assign actions to the scroll wheel, rockers, home button and wheel pads, and set the button lights, ambient lighting and screen orientation at start.",
+   "caption": "Further down in Car buttons, you can set the button backlight, the ambient lighting level and which orientation the screen takes at start.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
-    "Left scroll wheel up",
-    "Left scroll wheel down",
     "Left scroll wheel press",
     "Right scroll wheel press",
     "Media next (left pad inner?)",
@@ -1762,61 +1792,44 @@
     "Fan rocker",
     "Volume rocker",
     "Home button",
-    "Wheel, right pad up",
-    "Wheel, right pad down",
-    "Wheel, right pad left",
-    "Wheel, right pad right",
-    "Wheel, left pad up",
-    "Wheel, left pad down",
-    "Wheel, left pad left",
-    "Wheel, left pad right",
+    "Wheel pad rows",
     "Back to the defaults",
-    "Button lights",
-    "Ambient lighting",
-    "Screen at start",
+    "Button lights (Low, Medium, High, Max)",
+    "Ambient lighting (slider)",
+    "Screen at start (Leave as is, Landscape, Portrait, Same as last time)",
     "Fisker's launcher",
     "Charging",
     "Tires",
     "ABRP live data",
-    "Profiles"
+    "Profiles",
+    "Theme",
+    "Motion effects"
    ],
    "visible_text": [
-    "Left scroll wheel up: Volume up",
-    "Left scroll wheel down: Volume down",
-    "Left scroll wheel press: Play / pause",
-    "Right scroll wheel press: Nothing",
-    "Media next (left pad inner?): Next track",
-    "Media previous (left pad outer?): Previous track",
-    "Media next and previous (likely the left pad) go to the app that plays, or to Driftwood's own player while it plays.",
-    "Driver temperature rocker: Driver temperature, Flip",
-    "Passenger temperature rocker: Passenger temperature, Flip",
-    "Fan rocker: Fan speed, Flip",
-    "Volume rocker: Volume, Flip",
-    "Home button: Driftwood home screen, Held: Rotate screen",
-    "Wheel pad rows (right and left, up/down/left/right): Nothing",
-    "A rocker that turns the wrong way round: Flip. Held, temperature, fan and volume repeat. The volume rocker and the wheel pads may never light up: the car sends them as keys, or handles them itself.",
-    "Button lights: The backlight of the floating buttons. Fisker's launcher used to switch these on; Driftwood does now.",
-    "Button light levels: Low, Medium, High, Max (Max selected)",
-    "Ambient lighting: Fisker's launcher used to switch the ambient lighting on; Driftwood does now.",
-    "Ambient slider value: 4",
+    "Button lights",
+    "The backlight of the floating buttons. Fisker's launcher used to switch these on; Driftwood does now.",
+    "Ambient lighting",
+    "Fisker's launcher used to switch the ambient lighting on; Driftwood does now.",
+    "4",
     "The car's ambient lighting: not read yet",
-    "Screen at start: The car turns the centre screen back toward portrait when it starts. Driftwood can turn it to your orientation once the car is in Park and the screen has stopped moving (at most two turns per start).",
-    "Screen at start options: Leave as is (selected), Landscape, Portrait, Same as last time",
-    "12.7 V",
-    "Demo car"
+    "Screen at start",
+    "The car turns the centre screen back toward portrait when it starts. Driftwood can turn it to your orientation once the car is in Park and the screen has stopped moving (at most two turns per start).",
+    "Leave as is",
+    "Landscape",
+    "Portrait",
+    "Same as last time"
    ]
   },
   {
    "file": "set-08-car-buttons.webp",
    "note": "Settings, group \"Car buttons\" opened",
-   "caption": "The Car buttons group lets you map the car's volume roller, scroll wheels, rockers and Home button to actions, and set button lights and ambient lighting.",
+   "caption": "The Car buttons group in Settings lets you choose what the car's volume roller, scroll wheels, rockers and Home button do.",
    "sections": [
     "Car buttons",
     "Use the car's buttons",
     "Listening",
-    "Keys over other apps: off",
-    "Turn on",
-    "Open Android's settings",
+    "Keys over other apps: off (Turn on, Open Android's settings)",
+    "Keys over AutoKit",
     "Press a button",
     "Keys",
     "Volume roller up",
@@ -1833,26 +1846,20 @@
     "Fan rocker",
     "Volume rocker",
     "Home button",
-    "Wheel, right pad up",
-    "Wheel, right pad down",
-    "Wheel, right pad left",
-    "Wheel, right pad right",
-    "Wheel, left pad up",
-    "Wheel, left pad down",
-    "Wheel, left pad left",
-    "Wheel, left pad right",
+    "Wheel, right pad up/down/left/right",
+    "Wheel, left pad up/down/left/right",
     "Back to the defaults",
-    "Button lights",
-    "Low / Medium / High / Max",
+    "Button lights (Low, Medium, High, Max)",
     "Ambient lighting"
    ],
    "visible_text": [
+    "Car buttons",
     "Use the car's buttons",
-    "Listening",
     "Keys over other apps: off",
-    "Without it the keys work only while Driftwood is in front. Turn on \"Driftwood car keys\" in Android's Accessibility settings, or here through the car's ADB. It only sees key presses and passes every key it isn't given.",
+    "Turn on",
+    "Open Android's settings",
+    "Keys over AutoKit",
     "Press a button",
-    "Learn mode: press any button in the car and give it an action here. A key nobody gave an action is never taken.",
     "Volume up",
     "Volume down",
     "Play / pause",
@@ -1863,25 +1870,22 @@
     "Passenger temperature",
     "Fan speed",
     "Volume",
+    "Flip",
     "Driftwood home screen",
     "Held: Rotate screen",
-    "Flip",
-    "A rocker that turns the wrong way round: Flip. Held, temperature, fan and volume repeat. The volume rocker and the wheel pads may never light up: the car sends them as keys, or handles them itself.",
+    "Back to the defaults",
     "Button lights",
-    "Max",
-    "Ambient lighting",
-    "The car's ambient lighting: not read yet",
-    "4"
+    "Low",
+    "Medium",
+    "High",
+    "Max"
    ]
   },
   {
    "file": "set-09-fisker-s-launcher.webp",
    "note": "Settings, group \"Fisker's launcher\" opened",
-   "caption": "In Settings, the Fisker's launcher group opens to explain that it hides Fisker's own home app so only Driftwood is left, with a status line underneath.",
+   "caption": "The Fisker's launcher group explains how Driftwood can hide the car's own home app, and shows its current status.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -1891,7 +1895,7 @@
     "Close apps in the background",
     "Automatic heated seats",
     "Car buttons",
-    "Fisker's launcher (open)",
+    "Fisker's launcher (expanded)",
     "Charging",
     "Tires",
     "ABRP live data",
@@ -1909,34 +1913,20 @@
     "Trips"
    ],
    "visible_text": [
-    "Help - The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
-    "Fisker's launcher",
     "Hides Fisker's own home app for this profile, so only Driftwood is left, or brings it back. Reversible: nothing on the screen's system changes. Needs the vehicle data bridge with SH, Park, and Driftwood as the home screen.",
-    "Fisker's launcher: not found on this screen"
+    "Fisker's launcher: checking…"
    ]
   },
   {
    "file": "set-10-charging.webp",
    "note": "Settings, group \"Charging\" opened",
-   "caption": "The \"Charging\" group shows the charge rate and charge limit controls and whether the car is plugged in; the controls only work in Park on a real car.",
+   "caption": "The Charging group shows the charge rate, the charge limit and whether the car is charging.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
-    "Help",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
-    "Start with the car",
-    "Close apps in the background",
-    "Automatic heated seats",
-    "Car buttons",
-    "Fisker's launcher",
-    "Charging",
-    "Charge rate",
-    "Charge limit",
+    "Charging (expanded)",
+    "Charge rate (8 A, 16 A, 32 A)",
+    "Charge limit (- 80 % +)",
     "Charging now",
+    "Charging power limit (information)",
     "Tires",
     "ABRP live data",
     "Profiles",
@@ -1952,36 +1942,24 @@
    ],
    "visible_text": [
     "Not yet tested in this car. Park only.",
-    "Charge rate: 8 A, 16 A, 32 A (dimmed)",
+    "Charge rate",
+    "8 A",
+    "16 A",
+    "32 A",
     "Not in Demo",
-    "Charge limit: - 80 % +",
-    "Not in Demo",
-    "Charging now: Not plugged in",
-    "Charging power limit (information): 0",
-    "12.7 V",
-    "Demo car"
+    "Charge limit",
+    "80 %",
+    "Charging now",
+    "Not plugged in",
+    "Charging power limit (information): 0"
    ]
   },
   {
    "file": "set-11-tires.webp",
    "note": "Settings, group \"Tires\" opened",
-   "caption": "The Tires group in Settings shows the pressure of each tire and the calibration state, with a button to reset the tire pressures.",
+   "caption": "The Tires group lists the pressure reading for each tire and a button to reset the tire pressure calibration.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
-    "Help",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
-    "Start with the car",
-    "Close apps in the background",
-    "Automatic heated seats",
-    "Car buttons",
-    "Fisker's launcher",
-    "Charging",
-    "Tires",
+    "Tires (expanded)",
     "Front left",
     "Front right",
     "Rear left",
@@ -2001,42 +1979,24 @@
     "Dock shortcuts"
    ],
    "visible_text": [
-    "Tires",
     "Front left: not read",
     "Front right: not read",
     "Rear left: not read",
     "Rear right: not read",
     "Calibration: not read (before: not read)",
-    "Reset tire pressures (greyed out)",
-    "Not in Demo",
-    "12.7 V",
-    "Demo car"
+    "Reset tire pressures",
+    "Not in Demo"
    ]
   },
   {
    "file": "set-12-abrp-live-data.webp",
    "note": "Settings, group \"ABRP live data\" opened",
-   "caption": "The ABRP live data group lets you enter your ABRP token and an Iternio API key and switch on sending live car data to A Better Routeplanner.",
+   "caption": "The ABRP live data group lets you enter your ABRP token and an Iternio API key, and switch on sending live data to A Better Routeplanner.",
    "sections": [
-    "Apps",
-    "Store",
-    "Settings",
-    "Help",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
-    "Start with the car",
-    "Close apps in the background",
-    "Automatic heated seats",
-    "Car buttons",
-    "Fisker's launcher",
-    "Charging",
-    "Tires",
-    "ABRP live data",
-    "Your ABRP token",
-    "Iternio API key (from Ocean Live)",
-    "Send live data",
+    "ABRP live data (expanded)",
+    "Your ABRP token (text field)",
+    "Iternio API key (from Ocean Live) (text field)",
+    "Send live data (switch)",
     "Profiles",
     "Theme",
     "Motion effects",
@@ -2049,38 +2009,22 @@
     "Dock shortcuts"
    ],
    "visible_text": [
-    "ABRP live data",
     "Sends the car's battery %, speed, position and power to A Better Routeplanner, so it plans with real data. Your token: ABRP, car settings, Live data, Generic.",
     "Your ABRP token",
     "Iternio API key (from Ocean Live)",
     "Send live data",
-    "Off",
-    "12.6 V",
-    "Demo car"
+    "Off"
    ]
   },
   {
    "file": "set-13-profiles.webp",
    "note": "Settings, group \"Profiles\" opened",
-   "caption": "The Profiles settings list each driver on this car, let you add a driver and choose whether Driftwood asks who is driving at start.",
+   "caption": "The Profiles group lists the drivers on this car, lets you add a driver, and lets you skip the question of who is driving at start.",
    "sections": [
-    "Help",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
-    "Start with the car",
-    "Close apps in the background",
-    "Automatic heated seats",
-    "Car buttons",
-    "Fisker's launcher",
-    "Charging",
-    "Tires",
-    "ABRP live data",
-    "Profiles",
+    "Profiles (expanded)",
     "Driver 1 (driving)",
     "Add a driver",
-    "Don't ask at start",
+    "Don't ask at start (switch)",
     "Theme",
     "Motion effects",
     "Road view",
@@ -2092,7 +2036,7 @@
     "Dock shortcuts"
    ],
    "visible_text": [
-    "Each driver's look and dock, floating buttons, map day/night, units, places, route planner settings and media source. Voice and copilot settings stay with the car.",
+    "Each driver's look and dock, floating buttons, map day/night, units, places, route planner settings and media source. Voice and copilot settings stay with the car. A profile linked to an Ocean Live account is saved there and follows the driver to another Ocean with Driftwood; others stay on this car.",
     "Driver 1 (driving)",
     "On this car only",
     "Add a driver",
@@ -2103,7 +2047,7 @@
   {
    "file": "set-14-theme.webp",
    "note": "Settings, group \"Theme\" opened",
-   "caption": "The Theme group offers a choice of looks, from the Classic themes such as Driftwood and Ocean to the Fun themes such as Synthwave and Terminal.",
+   "caption": "The Theme group in Settings lets you pick the whole look of Driftwood from a grid of Classic and Fun themes.",
    "sections": [
     "Apps",
     "Store",
@@ -2124,19 +2068,7 @@
     "Profiles",
     "Theme",
     "Classic",
-    "Driftwood",
-    "Ocean",
-    "Midnight",
-    "Aurora",
-    "Ember",
-    "Forest",
     "Fun",
-    "Synthwave",
-    "Terminal",
-    "Arcade",
-    "Night Sky",
-    "Blossom",
-    "Carbon",
     "Motion effects",
     "Road view",
     "Quick settings",
@@ -2145,29 +2077,18 @@
    "visible_text": [
     "Theme",
     "The whole look: background, cards, corners, dock, fonts and colours. Driftwood is light by day and turns to the deep sea at night, with the map (Settings, Map: Auto, Day or Night); the others are dark at every hour. Midnight is the calmest for night driving.",
-    "Classic",
-    "Driftwood ✓ In use",
-    "Sunny beach by day, the deep sea at night",
-    "Ocean: Deep navy, blueprint grid, frosted glass",
-    "Midnight: True black, the calmest for night driving",
-    "Aurora: Violet night with slow ribbons of light",
-    "Ember: Warm charcoal with a copper glow",
-    "Forest: Deep green with topogr...",
-    "Fun",
-    "Synthwave: Synthwave sunset over a neon grid",
-    "Terminal: Green-screen computer with a blinking cursor",
-    "Arcade: 8-bit pixel stars and stepped corners",
-    "Night Sky: Drifting stars; the accent follows the sky",
-    "Blossom: Pink spring dusk with drifting petals",
-    "Carbon: Carbon-fibre weave, rac... red",
-    "12.7 V",
-    "Demo car"
+    "Classic: Driftwood ✓ In use (Sunny beach by day, the deep sea at night), Ocean (Deep navy, blueprint grid, frosted glass), Midnight (True black, the calmest for night driving), Aurora (Violet night with slow ribbons of light), Ember (Warm charcoal with a copper glow), Forest (Deep green with topogr... contours)",
+    "Fun: Synthwave (Synthwave sunset over a neon grid), Terminal (Green-screen computer with a blinking cursor), Arcade (8-bit pixel stars and stepped corners), Night Sky (Drifting stars; the accent follows the sky), Blossom (Pink spring dusk with drifting petals), Carbon (Carbon-fibre weave, rac... red)",
+    "Each preview card shows 'Aa 72%'",
+    "Demo car",
+    "12.6 V",
+    "Apps tab highlighted in dock"
    ]
   },
   {
    "file": "set-15-motion-effects.webp",
    "note": "Settings, group \"Motion effects\" opened",
-   "caption": "The Motion effects group has one switch that turns the moving background and animations on or off.",
+   "caption": "The Motion effects group has a single switch that turns the moving background and animations on or off.",
    "sections": [
     "Apps",
     "Store",
@@ -2198,20 +2119,20 @@
     "Dock shortcuts",
     "12 V battery",
     "Trips",
-    "Chargers"
+    "Chargers (partly cut off)"
    ],
    "visible_text": [
     "Motion effects",
     "Moving background and animations",
     "Off keeps Driftwood fastest on this car: the background, wheels, equalizer and art stay still. Screen changes still animate.",
-    "12.7 V",
-    "Demo car"
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-16-road-view.webp",
    "note": "Settings, group \"Road view\" opened",
-   "caption": "The Road view group has a switch to show a Road view card on the Home screen, which displays what driver assist sees around the car.",
+   "caption": "The Road view group has a switch for a beta Road view card on Home that shows what driver assist sees around the car.",
    "sections": [
     "Apps",
     "Store",
@@ -2247,14 +2168,14 @@
     "Road view",
     "Road view card on Home (Beta)",
     "What driver assist sees around the car: lanes, other cars and their brake lights, drawn calmly. Read only, for information only. Needs the vehicle-data bridge. The full view is in Car, Road.",
-    "12.6 V",
-    "Demo car"
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-17-quick-settings.webp",
    "note": "Settings, group \"Quick settings\" opened",
-   "caption": "The Quick settings group has two switches for the swipe-down quick settings panel, inside Driftwood and over other apps.",
+   "caption": "The Quick settings group has two switches for the pull-down quick settings panel, one inside Driftwood and one over other apps.",
    "sections": [
     "Apps",
     "Store",
@@ -2292,15 +2213,18 @@
     "Pull down from the very top of the screen for Wi-Fi, Bluetooth, brightness, volume, day or night and more. Big buttons, fine while driving. Its Climate bar tile swaps the climate display between Driftwood's bar and Fisker's own (while Fisker's launcher is there; hold it for both choices).",
     "Over other apps",
     "The same swipe over maps, music and other apps, through Driftwood's buttons service (Accessibility). Pull from the middle of the top edge. Taps there still reach the app, a moment late. Not over CoastPlay: CarPlay and Android Auto keep every touch.",
-    "12.6 V",
-    "Demo car"
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-18-wi-fi.webp",
    "note": "Settings, group \"Wi-Fi\" opened",
-   "caption": "The Wi-Fi settings let you turn Wi-Fi on and connect the car to your phone's hotspot or home Wi-Fi.",
+   "caption": "The Wi-Fi group shows a Wi-Fi switch, the network the car is connected to, and a button that opens Android's Wi-Fi settings.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -2320,13 +2244,14 @@
     "Road view",
     "Quick settings",
     "Wi-Fi",
-    "AndroidWifi",
+    "Wi-Fi switch",
+    "AndroidWifi (Connected)",
     "Android's Wi-Fi settings",
     "Driving side",
     "Dock position",
     "Dock tabs",
     "Dock shortcuts",
-    "12 V battery"
+    "12 V battery (partly cut off)"
    ],
    "visible_text": [
     "Wi-Fi",
@@ -2334,14 +2259,19 @@
     "Use your phone's hotspot or home Wi-Fi, for video and downloads without the car's own data.",
     "AndroidWifi",
     "Connected",
-    "Android's Wi-Fi settings"
+    "Android's Wi-Fi settings",
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-19-driving-side.webp",
    "note": "Settings, group \"Driving side\" opened",
-   "caption": "The Driving side setting tells Driftwood which side the steering wheel is on, so the dock and floating buttons move to the driver's side.",
+   "caption": "The Driving side group lets you choose left-hand or right-hand drive and reset the floating buttons to their default position.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -2371,18 +2301,24 @@
     "12 V battery"
    ],
    "visible_text": [
+    "Driving side",
     "Which side the steering wheel is on. The dock, the floating buttons and the climate controls move to the driver's side.",
     "Left-hand drive",
     "Right-hand drive",
     "Drag any floating button to move them all; they snap to the nearest spot on the left or right edge.",
-    "Reset floating buttons position"
+    "Reset floating buttons position",
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-20-dock-position.webp",
    "note": "Settings, group \"Dock position\" opened",
-   "caption": "The Dock position setting has a slider to move the menu bar up or down until it sits just above the climate buttons.",
+   "caption": "The Dock position group has a slider to move the menu bar up or down until it sits just above the climate buttons.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
     "Help",
     "Car data",
     "Fault code descriptions",
@@ -2410,16 +2346,38 @@
     "Trips"
    ],
    "visible_text": [
+    "Dock position",
     "Move the menu bar up or down until it sits just above the climate buttons. It moves as you slide.",
     "44",
-    "Other apps (maps, ABRP, Firefox) end at the bottom of this dock too, so nothing hides behind the climate strip."
+    "Other apps (maps, ABRP, Firefox) end at the bottom of this dock too, so nothing hides behind the climate strip.",
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-21-dock-tabs.webp",
    "note": "Settings, group \"Dock tabs\" opened",
-   "caption": "The Dock tabs settings: switches to show or hide each page of the dock.",
+   "caption": "In Settings, Dock tabs lets you hide the pages you don't use from the dock, one switch per page.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
+    "Start with the car",
+    "Close apps in the background",
+    "Automatic heated seats",
+    "Car buttons",
+    "Fisker's launcher",
+    "Charging",
+    "Tires",
+    "ABRP live data",
+    "Profiles",
+    "Theme",
+    "Motion effects",
+    "Road view",
+    "Quick settings",
+    "Wi-Fi",
+    "Driving side",
+    "Dock position",
     "Dock tabs",
     "Drive · Charge",
     "Drive · Route",
@@ -2435,15 +2393,39 @@
     "Dock shortcuts"
    ],
    "visible_text": [
+    "Dock tabs",
     "Hide pages you don't use. A space with none left leaves the dock.",
-    "Car · Battery - Also has History (trips, charging) and the 12 V details"
+    "Car · Battery",
+    "Also has History (trips, charging) and the 12 V details",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-22-dock-shortcuts.webp",
    "note": "Settings, group \"Dock shortcuts\" opened",
-   "caption": "The Dock shortcuts settings: choose and order the shortcuts on the dock's second page and turn the climate strip on or off.",
+   "caption": "Dock shortcuts shows the climate strip switch and the ordered list of shortcuts on the dock, which you can reorder, remove or add to.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
+    "Start with the car",
+    "Close apps in the background",
+    "Automatic heated seats",
+    "Car buttons",
+    "Fisker's launcher",
+    "Charging",
+    "Tires",
+    "ABRP live data",
+    "Profiles",
+    "Theme",
+    "Motion effects",
+    "Road view",
+    "Quick settings",
+    "Wi-Fi",
+    "Driving side",
+    "Dock position",
+    "Dock tabs",
     "Dock shortcuts",
     "Climate strip on the dock too",
     "On the dock, in order",
@@ -2451,21 +2433,32 @@
     "2. Do not disturb",
     "3. Driftwood Settings",
     "Add",
-    "+ A favourite app",
+    "A favourite app",
     "Back to the usual shortcuts",
     "12 V battery"
    ],
    "visible_text": [
+    "Dock shortcuts",
     "The strip at the foot of the dock has two pages. Climate: Fisker's climate screen, AUTO and defrost. Shortcuts: the ones you choose here. Long press the strip in Park to change them there.",
+    "Climate strip on the dock too",
     "Climate, AUTO, defrost and these shortcuts at the foot of the dock.",
     "Surround view and 3D view open Fisker's own camera views, at parking speeds: in Park, Driftwood brings up Fisker's home screen and presses that button beside the car picture for you.",
-    "Up to 4, on the dock's second page (swipe the strip or tap its dots). The car's screen shows the first 3. AUTO and FiPilot work in Park only. Driftwood only opens FiPilot's page; you turn the speed warning off yourself."
+    "Up to 4, on the dock's second page (swipe the strip or tap its dots). The car's screen shows the first 3. AUTO and FiPilot work in Park only. Driftwood only opens FiPilot's page; you turn the speed warning off yourself.",
+    "On the dock, in order",
+    "1. Day or night",
+    "2. Do not disturb",
+    "3. Driftwood Settings",
+    "Add",
+    "+ A favourite app",
+    "Back to the usual shortcuts",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-23-12-v-battery.webp",
    "note": "Settings, group \"12 V battery\" opened",
-   "caption": "The 12 V battery group in Settings has a switch for battery alerts, which shows a message and a highlighted card on Home when the 12 V battery's grade gets worse.",
+   "caption": "The 12 V battery group has one switch that turns on alerts when the 12 V battery's condition gets worse.",
    "sections": [
     "Apps",
     "Store",
@@ -2499,25 +2492,23 @@
     "Chargers"
    ],
    "visible_text": [
+    "Help",
+    "The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
     "12 V battery",
     "12 V battery alerts",
     "A message and a highlighted card on Home when the 12 V battery's grade gets worse. The guard keeps watching either way (Battery, Details).",
-    "Help: The Driftwood guide: every tab, voice command and setting. Or say \"help\"."
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-24-trips.webp",
    "note": "Settings, group \"Trips\" opened",
-   "caption": "The Trips group in Settings explains that Driftwood records trips and charging sessions by itself and lets you enter a price per kWh.",
+   "caption": "The Trips group explains that trips and charging sessions are recorded automatically and lets you enter a price per kWh.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
-    "Help",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
     "Start with the car",
     "Close apps in the background",
     "Automatic heated seats",
@@ -2538,22 +2529,53 @@
     "Dock shortcuts",
     "12 V battery",
     "Trips",
-    "Price per kWh"
+    "Price per kWh",
+    "Chargers",
+    "Voice",
+    "Copilot",
+    "Map",
+    "Route planner",
+    "Updates"
    ],
    "visible_text": [
     "Trips",
     "Driftwood records trips and charging sessions by itself (Battery, History).",
     "Price per kWh",
-    "not set"
+    "not set",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-25-chargers.webp",
    "note": "Settings, group \"Chargers\" opened",
-   "caption": "The Chargers settings: an optional Open Charge Map key lets the Charge tab show which chargers are working.",
+   "caption": "The Chargers group has an optional field for a free Open Charge Map key, which lets the Charge tab show which chargers are working.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
+    "Start with the car",
+    "Close apps in the background",
+    "Automatic heated seats",
+    "Car buttons",
+    "Fisker's launcher",
+    "Charging",
+    "Tires",
+    "ABRP live data",
+    "Profiles",
+    "Theme",
+    "Motion effects",
+    "Road view",
+    "Quick settings",
+    "Wi-Fi",
+    "Driving side",
+    "Dock position",
+    "Dock tabs",
+    "Dock shortcuts",
+    "12 V battery",
+    "Trips",
     "Chargers",
-    "Open Charge Map key (text field)",
+    "Open Charge Map key",
     "Save",
     "Voice",
     "Copilot",
@@ -2562,16 +2584,25 @@
     "Updates"
    ],
    "visible_text": [
+    "Chargers",
     "Optional: with a free Open Charge Map API key, the Charge tab also shows which chargers are working.",
     "Open Charge Map key",
-    "Save"
+    "Save",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-26-voice.webp",
    "note": "Settings, group \"Voice\" opened",
-   "caption": "The Voice settings: voice commands, voice model download, microphone test, spoken replies, Driftwood's voice, the \"Hey Nova\" wake word, and a list of what you can say.",
+   "caption": "The Voice group covers voice commands, the voice model download, microphone tests, spoken replies, Driftwood's voice choices, the Hey Nova wake phrase and a list of things you can say.",
    "sections": [
+    "Apps",
+    "Store",
+    "Settings",
+    "12 V battery",
+    "Trips",
+    "Chargers",
     "Voice",
     "Voice commands",
     "Voice model",
@@ -2595,41 +2626,41 @@
     "Hey Nova",
     "Listen for \"Hey Nova\"",
     "What can I say",
-    "Screens",
-    "Apps",
-    "Music",
-    "Charging",
-    "Questions",
-    "Navigation",
-    "Other",
     "Copilot",
     "Map",
     "Route planner",
     "Updates"
    ],
    "visible_text": [
-    "Voice commands - Tap the mic and say what you want. Nothing listens until you tap.",
+    "Voice commands",
+    "Tap the mic and say what you want. Nothing listens until you tap.",
     "Voice is recognised on the car; nothing is sent anywhere.",
+    "Voice model",
     "Needed for voice commands: English (US), about 40 MB, downloaded once over Wi-Fi or the hotspot.",
+    "Download voice model (40 MB)",
     "Microphone: not muted",
     "Checks the way Driftwood opens the microphone (a few seconds). \"Test all\" tries every way (up to half a minute).",
+    "Speak replies - Say the answer aloud too. The answer is always on screen.",
+    "Pause music while listening - The car's microphone hears the speakers, so music makes commands harder to catch.",
     "Natural voice (online) - Needs the Ocean Live sign-in (Settings, Copilot). Until then Driftwood uses its offline voice.",
     "With the natural voice, the text of each reply goes to Ocean Live's server to be spoken. The text is not stored; short common replies are kept there as audio so they play at once. Offline, Driftwood uses its offline voice.",
     "Listen for \"Hey Nova\" - Say \"Hey Nova\" instead of tapping the mic. Listens on the car only while the screen is on, and steps aside for calls, CarPlay and other apps using the microphone. Nothing is sent anywhere.",
-    "\"Open media\" · \"Show the battery\" · \"Go to settings\" · \"Open trip history\"",
-    "\"Open Spotify\" · \"Open YouTube\"",
-    "\"Play\" · \"Pause\" · \"Next song\" · \"Previous song\" · \"Louder\" · \"Quieter\"",
-    "\"Find a charger\" · \"Nearest fast charger\" · \"Navigate to the nearest charger\"",
-    "\"What's my battery?\" · \"How much range?\" · \"How's my 12 volt battery?\" · \"What's the outside temperature?\"",
-    "\"Stop navigation\" · \"Mute directions\" · \"Unmute directions\"",
-    "\"Help\" · \"What can I say?\" · \"Cancel\"",
-    "Car controls (climate, locks, windows) aren't available by voice. Apps that are off the driving list open in Park only."
+    "Screens: \"Open media\" · \"Show the battery\" · \"Go to settings\" · \"Open trip history\"",
+    "Apps: \"Open Spotify\" · \"Open YouTube\"",
+    "Music: \"Play\" · \"Pause\" · \"Next song\" · \"Previous song\" · \"Louder\" · \"Quieter\"",
+    "Charging: \"Find a charger\" · \"Nearest fast charger\" · \"Navigate to the nearest charger\"",
+    "Questions: \"What's my battery?\" · \"How much range?\" · \"How's my 12 volt battery?\" · \"What's the outside temperature?\"",
+    "Navigation: \"Stop navigation\" · \"Mute directions\" · \"Unmute directions\"",
+    "Other: \"Help\" · \"What can I say?\" · \"Cancel\"",
+    "Car controls (climate, locks, windows) aren't available by voice. Apps that are off the driving list open in Park only.",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-27-copilot.webp",
    "note": "Settings, group \"Copilot\" opened",
-   "caption": "The Copilot group in Settings has a switch to use the copilot, which answers questions in your own words, and explains what data is sent and what is not.",
+   "caption": "The Copilot group lets you turn on a copilot that answers free-form questions and explains exactly what data is sent when you use it.",
    "sections": [
     "Apps",
     "Store",
@@ -2663,15 +2694,16 @@
     "Ask Driftwood questions in your own words: \"find a fast charger on my way that has coffee\", \"will I make it to Chicago with 20% left?\", \"why is my range lower today?\". Tap the mic and ask; tap again or pause when you're done.",
     "Use the copilot",
     "Questions that aren't voice commands go to the copilot. Needs the voice model and the internet.",
-    "Voice commands the car recognises clearly stay on the car: their audio is never sent.",
-    "Your exact GPS position isn't sent to the copilot or Claude",
-    "The copilot can look things up and start navigation. It never controls the car."
+    "Voice commands the car recognises clearly stay on the car: their audio is never sent. Anything else you say after tapping the mic (a question, or a command the car isn't sure of) is sent as audio to Ocean Live's server to be turned into text using Cloudflare Workers AI, and is not stored (if the server can't be reached, the car does it itself). The text of the question is sent to Ocean Live's server and to Claude (Anthropic) to answer it, with your units, the local time and whether you are driving. Your exact GPS position isn't sent to the copilot or Claude, but the names of nearby chargers and places, with their distances and directions, are, and they show roughly where you are. Route planning sends the start (rounded to about 100 m) and end points to OpenStreetMap routing services; with Ocean Live sign-in, routing goes through Ocean Live's map gateway, which keeps no logs; positions rounded. Questions and the copilot's answers are logged with your account like \"Any questions?\"; delete them by deleting the account on account.oceanlive.org.",
+    "The copilot can look things up and start navigation. It never controls the car.",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "set-28-map.webp",
    "note": "Settings, group \"Map\" opened",
-   "caption": "In Settings, the Map group lets you choose whether the map uses day colours, night colours, or switches automatically with sunrise and sunset.",
+   "caption": "In Settings, the Map group explains the automatic day and night map and lets you choose the map colours: Auto, Day or Night.",
    "sections": [
     "Apps",
     "Store",
@@ -2710,14 +2742,14 @@
     "Auto",
     "Day",
     "Night",
-    "12.6 V",
-    "Demo car"
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "set-29-route-planner.webp",
    "note": "Settings, group \"Route planner\" opened",
-   "caption": "The Route planner group in Settings lets you choose the minimum charge to arrive with, the charge at each stop, the charger power to plan with, how cautious the consumption estimate is, and the units.",
+   "caption": "In Settings, the Route planner group lets you choose the minimum arrival charge, the charge at each stop, the charger power, the consumption assumption and the distance units.",
    "sections": [
     "Apps",
     "Store",
@@ -2751,9 +2783,9 @@
    "visible_text": [
     "Route planner",
     "Driftwood learns this car's consumption from your own drives (speed, temperature, wind, hills) and predicts the charge you'll arrive with. The route, elevation and weather come from OpenStreetMap services and Open-Meteo; the plan is made on the car.",
-    "Arrive with at least: 5%, 10%, 15%, 20%, 25%, 30%",
-    "Reach each charging stop with: 5%, 10%, 15%, 20%",
-    "Chargers to plan with: 50 kW+, 100 kW+, 150 kW+",
+    "Arrive with at least: 5% 10% 15% 20% 25% 30%",
+    "Reach each charging stop with: 5% 10% 15% 20%",
+    "Chargers to plan with: 50 kW+ 100 kW+ 150 kW+",
     "Plan for consumption: Average, Careful, Very careful",
     "Units: Miles, Kilometres"
    ]
@@ -2761,13 +2793,11 @@
   {
    "file": "set-30-updates.webp",
    "note": "Settings, group \"Updates\" opened",
-   "caption": "The Updates group in Settings has switches for automatic installs of Driftwood updates and CoastPlay, a CoastPlay beta option, the update status and a button to check for updates now.",
+   "caption": "In Settings, the Updates group lets you choose whether Driftwood and CoastPlay install updates by themselves, shows the CoastPlay beta options and the update status, and has a button to check for updates.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
-    "Tires",
-    "ABRP live data",
     "Profiles",
     "Theme",
     "Motion effects",
@@ -2792,11 +2822,11 @@
     "CoastPlay beta",
     "Beta updates (earlier, less tested)",
     "Status",
+    "CoastPlay card (Retry)",
     "Check for updates now",
     "About"
    ],
    "visible_text": [
-    "Updates",
     "Install updates by themselves",
     "Firmware and the Driftwood app install in Park (for the Driftwood app, tap Install on Android's screen); Android installs in the background and starts next time.",
     "Install and update CoastPlay",
@@ -2806,15 +2836,18 @@
     "Takes CoastPlay's beta builds as soon as they're out, instead of only verified ones. Same safety checks. Turning it off keeps the beta until a verified build is newer.",
     "Beta updates (earlier, less tested)",
     "Status",
-    "No update: this is the newest Driftwood app",
-    "Check for updates now",
-    "About"
+    "CoastPlay 26.12.18.0658: tap Install on the screen Android shows",
+    "CoastPlay",
+    "Failed: Android's install screen wasn't finished",
+    "Version 26.12.18.0658",
+    "Retry",
+    "Check for updates now"
    ]
   },
   {
    "file": "set-31-about.webp",
    "note": "Settings, group \"About\" opened",
-   "caption": "In Settings, the About group shows the app version, credits, buttons to replay the tour or open the Drive check, and a Developer options switch.",
+   "caption": "In Settings, the About group shows the Driftwood app version, credits, a button to replay the tour, the Drive check and the Developer options switch.",
    "sections": [
     "Apps",
     "Store",
@@ -2847,24 +2880,20 @@
     "Developer options"
    ],
    "visible_text": [
-    "About",
-    "Driftwood app",
-    "2.0.0 (build 38)",
+    "Driftwood app 2.0.0 (build 39)",
     "Driftwood is the new name of Nova, the car-screen launcher from Ocean Live. Your settings, profiles and updates carry on as before.",
     "Car drawing from \"Fisker Ocean (low-poly)\" by LagzDesign (sketchfab.com/LagzDesign), CC BY 4.0, changed: drawn as lines. Fonts: Sora, Nunito Sans, Space Grotesk and Inter, SIL Open Font License 1.1.",
     "Battery dashboard from BatteryBuddy by DarrenHD23 (MIT)",
     "Show the tour again",
     "Drive check (Driftwood and CoastPlay while driving)",
     "Developer options",
-    "ADB tools, car checks, tests and uploads.",
-    "12.6 V",
-    "Demo car"
+    "ADB tools, car checks, tests and uploads."
    ]
   },
   {
    "file": "settings-all-closed.webp",
    "note": "Settings tab, top of the list, all groups closed",
-   "caption": "The top of Settings: a Help row followed by a list of collapsed groups such as Car data, Driver display, Car buttons, Dock tabs and Chargers.",
+   "caption": "The Settings tab starts with a Help link to the Driftwood guide, followed by a list of collapsed groups such as Car data, Driver display, Charging, Theme and Dock.",
    "sections": [
     "Apps",
     "Store",
@@ -2894,24 +2923,19 @@
     "Dock shortcuts",
     "12 V battery",
     "Trips",
-    "Chargers",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "Chargers"
    ],
    "visible_text": [
-    "Help - The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
-    "12.6 V",
-    "Demo car"
+    "Help",
+    "The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
+    "Demo car",
+    "12.6 V"
    ]
   },
   {
    "file": "store-browse.webp",
    "note": "Store tab, browse view",
-   "caption": "The Store's Browse view lists every app in the catalogue, with a search box, category filters and an Install button for each app.",
+   "caption": "The Store's Browse view lets you search about 4,000 apps, filter them by category and install them with one tap.",
    "sections": [
     "Apps",
     "Store",
@@ -2934,7 +2958,7 @@
     "Reading",
     "Writing",
     "Navigation",
-    "Prime Video (Use Firefox, Watch)",
+    "Prime Video (Use Firefox / Watch)",
     "0x56erify",
     "10-bit Clock Widget",
     "1010! Klooni",
@@ -2950,6 +2974,7 @@
     "39C3 Schedule",
     "3D Geometry Animation",
     "3D Model Viewer",
+    "3D Model Viewer",
     "3X-UI Manager",
     "500 - Multiplayer card game",
     "508.dev Soundboard",
@@ -2963,18 +2988,21 @@
     "A Whip"
    ],
    "visible_text": [
+    "STORE",
     "Search 4180 apps",
-    "Prime Video - Plays full screen in Driftwood's player, like the app. Plays in Park.",
+    "Prime Video",
+    "Plays full screen in Driftwood's player, like the app. Plays in Park.",
     "Use Firefox",
     "Watch",
-    "Install (on every row)",
-    "Each row shows a short description, version and size, e.g. 0x56erify 0.1.3 · 5 MB"
+    "0x56erify - Local, offline SHA-256/SHA-512 checksum verification. 0.1.3 · 5 MB",
+    "A Whip - Turn your phone into a whip. 1.1.0 · 3 MB",
+    "Install"
    ]
   },
   {
    "file": "store-updates.webp",
    "note": "Store tab, updates view",
-   "caption": "The Store's Updates view tells you when every installed app is up to date.",
+   "caption": "The Store's Updates view shows the Prime Video card and the message 'Everything is up to date' when no app updates are waiting.",
    "sections": [
     "Apps",
     "Store",
@@ -2985,25 +3013,28 @@
     "Your library",
     "Browse",
     "Updates",
-    "Prime Video (Use Firefox, Watch)",
-    "Everything is up to date."
+    "Prime Video (Use Firefox / Watch)"
    ],
    "visible_text": [
-    "Everything is up to date.",
-    "Prime Video - Plays full screen in Driftwood's player, like the app. Plays in Park.",
+    "STORE",
+    "Prime Video",
+    "Plays full screen in Driftwood's player, like the app. Plays in Park.",
     "Use Firefox",
-    "Watch"
+    "Watch",
+    "Everything is up to date.",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "store-your-library.webp",
    "note": "Store tab, your library view",
-   "caption": "The Store's Your library view lists the apps and web services Driftwood offers, with Install, Watch and Use Firefox buttons.",
+   "caption": "The Store's Your library tab lists the apps you can open or install, such as Prime Video, Firefox and Firefox Focus.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
-    "Store",
+    "STORE",
     "Install from file",
     "Refresh",
     "Your library",
@@ -3011,41 +3042,51 @@
     "Updates",
     "Prime Video",
     "Firefox",
-    "Firefox Focus (lighter)",
-    "Home",
-    "Drive",
-    "Media",
-    "Car",
-    "Apps",
-    "Climate"
+    "Firefox Focus (lighter)"
    ],
    "visible_text": [
-    "STORE",
-    "Your library",
     "Prime Video",
     "Plays full screen in Driftwood's player, like the app. Plays in Park.",
     "Use Firefox",
     "Watch",
     "Firefox 142 MB",
+    "Install",
     "Firefox Focus (lighter) 121 MB",
     "Install",
-    "Install from file",
-    "Refresh"
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-apps.webp",
    "note": "Apps space, Apps tab",
-   "caption": "The Apps tab lists every installed app in a grid with a search box, and also gives quick access to the Driftwood Store and Settings.",
+   "caption": "The Apps tab lists every installed app as an icon grid with a search box, and also shows a shortcut to the Driftwood Store and the start of the Settings list.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
     "Apps title with Search apps field",
-    "App grid: Calculator, Calendar, Camera, Clock, Contacts, Custom Locale, Dev Tools, Driftwood Bridge, Email, Files, Gallery, ICC Simulator, Messaging, Music, Phone, Search, Settings, WebView Browser Tester",
+    "Calculator",
+    "Calendar",
+    "Camera",
+    "Clock",
+    "Contacts",
+    "Custom Locale",
+    "Dev Tools",
+    "Driftwood Bridge",
+    "Email",
+    "Files",
+    "Gallery",
+    "ICC Simulator",
+    "Messaging",
+    "Music",
+    "Phone",
+    "Search",
+    "Settings",
+    "WebView Browser Tester",
     "Driftwood Store card (Open Store)",
-    "Settings: Help, Look, ...",
-    "Dock"
+    "Settings: Help, Look",
+    "Dock: Home, Drive, Media, Car, Apps, Climate strip"
    ],
    "visible_text": [
     "Apps",
@@ -3054,147 +3095,185 @@
     "Apps for the car, and their updates.",
     "Open Store",
     "Settings",
-    "Help — Every space and voice command",
-    "Look — Driftwood"
+    "Help - Every space and voice command",
+    "Look - Driftwood",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-battery.webp",
    "note": "Car space, Battery tab",
-   "caption": "The Battery tab shows a charging status line and a large live dashboard with speed, range, trip figures and a quick-launch bar.",
+   "caption": "The Battery tab shows a charging status line and a full instrument dashboard with speedometer, range, trip figures and a bottom row of readings.",
    "sections": [
     "Controls",
     "Battery",
     "Climate",
     "Road",
-    "Dashboard / Details / History",
-    "A- A+ 100%",
-    "CHARGING banner (More)",
-    "Speedometer, range and battery gauge",
-    "Trip stats strip (EFF, DIST, AVG, KWH, TIME, REGEN)",
-    "Media mini player",
-    "Bottom info bar (Range, Regen, Cells, Thermal, Cabin, Outside, Solar now, 12V values)",
-    "Bottom shortcut bar (Climate, Media, Screen size, apps, Presets, Settings)",
-    "Dock"
+    "Dashboard",
+    "Details",
+    "History",
+    "A–  A+  100%",
+    "CHARGING bar with More",
+    "Instrument cluster",
+    "Trip stats row (EFF, DIST, AVG, KWH, TIME, REGEN)",
+    "Mini music player",
+    "Bottom readings strip",
+    "Climate, Media, Screen size, app shortcuts, Presets, Settings"
    ],
    "visible_text": [
-    "CHARGING Not plugged in · 95% · 282 mi · limit 80 %",
+    "CHARGING Not plugged in · 60% · 178 mi · limit 80 %",
     "More",
+    "10:58:29",
+    "ADAS View Off",
     "READY",
     "P R N D",
-    "10:52:34",
-    "ADAS View Off",
     "0 KM/H",
     "78% BATTERY",
     "344 km RANGE",
-    "Nothing pla...",
-    "Music from the phon...",
-    "20m56s",
+    "Nothing pla... Music from the phon...",
+    "EFF DIST AVG KWH TIME REGEN",
+    "0.0 km",
+    "-- km/h",
+    "0.0",
+    "38m05s",
     "0.00 kWh",
-    "344 km",
-    "12 °C",
+    "RANGE 344 km",
+    "REGEN 0.00 kWh",
+    "OUTSIDE 12 °C",
     "Presets",
-    "Settings"
+    "Settings",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-car.webp",
    "note": "Car space, Controls tab",
-   "caption": "The Controls tab shows the car with its lock state, battery level and tire pressures, followed by climate, battery and window and door status.",
+   "caption": "The Controls tab shows the car with its lock state, tire pressures and battery level, followed by climate, battery and windows-and-doors cards.",
    "sections": [
     "Controls",
     "Battery",
     "Climate",
     "Road",
-    "Car illustration (Locked, Battery 95%, Check tires)",
-    "Rear left / Rear right / Front left / Front right tire pressures",
-    "Climate card (- / +, A/C, Front heat, Rear heat)",
+    "Car illustration (Locked, Battery 60%, Check tires)",
+    "Tire pressures",
+    "Climate card",
     "Battery card",
-    "Windows and doors",
-    "Dock: Home, Drive, Media, Car, Apps, Climate"
+    "Windows and doors"
    ],
    "visible_text": [
     "Locked",
-    "Battery 95%",
+    "Battery 60%",
     "Check tires",
     "Rear left 36 psi",
     "Rear right 40 psi",
     "Front left 41 psi",
     "Front right 41 psi",
     "Tap the car for the battery · drag to turn it",
-    "70°",
-    "Outside 70°F",
+    "Climate 70° Outside 54°F",
+    "A/C",
+    "Front heat",
+    "Rear heat",
     "Driftwood presses the climate strip for you. Fan: the car's buttons below the screen.",
-    "95% 282 mi",
+    "Battery 60% 178 mi",
     "12 V battery OK · 12.7 V resting",
-    "All windows closed",
-    "unconfirmed"
+    "Windows and doors: All windows closed",
+    "Front left window Closed",
+    "Tailgate glass unconfirmed 0.0",
+    "Driver door unconfirmed Closed"
    ]
   },
   {
    "file": "tab-charge.webp",
    "note": "Drive space, Charge tab",
-   "caption": "The Charge tab looks for chargers near the car and offers a DC fast filter.",
+   "caption": "The Charge tab shows a radar-style map of nearby chargers and a list sorted by distance, with a DC fast filter and a Refresh button.",
    "sections": [
-    "Tab chips: Navigate, Route, Charge",
-    "CHARGERS NEARBY with filter chips DC fast and Loading...",
-    "Dock: Drive selected"
-   ],
-   "visible_text": [
+    "Navigate",
+    "Route",
+    "Charge",
     "CHARGERS NEARBY",
     "DC fast",
-    "Loading...",
-    "Looking for chargers...",
-    "Live charger status: add an Open Charge Map key in Settings, Chargers.",
-    "Charger data © OpenStreetMap contributors",
-    "12.6 V",
+    "Refresh",
+    "Radar map",
+    "Charging station / Helen list"
+   ],
+   "visible_text": [
+    "352 within 25 km · updated 1 h ago",
+    "2 mi",
+    "Charging station AC 0.1 mi – kW",
+    "Helen AC 0.2 mi 22 kW Type 2",
+    "Helen DC fast 0.4 mi 50 kW CCS CHAdeMO Type 2",
+    "Helen DC fast 0.4 mi 300 kW CCS",
+    "Helen DC fast 0.5 mi 100 kW CCS",
+    "12.7 V",
     "Demo car"
    ]
   },
   {
    "file": "tab-climate.webp",
    "note": "Car space, Climate tab",
-   "caption": "The Climate tab lets you set driver and passenger temperature, fan speed, airflow, defrost and seat heat, and lists the car's current climate readings.",
+   "caption": "The Climate tab lets you set driver and passenger temperature, fan speed, A/C modes, defrost, heated seats and steering wheel, and airflow direction.",
    "sections": [
     "Controls",
     "Battery",
     "Climate",
     "Road",
-    "CLIMATE: Outside 70°F",
-    "Driver temperature (- / +), Fan (- / +), Passenger temperature (- / +)",
-    "A/C, AUTO, Recirculate, MAX A/C",
-    "Front defrost, Rear defrost, Wheel heat",
-    "Driver seat off, Passenger seat off",
+    "Climate - Outside 54°F",
+    "Driver temperature",
+    "Fan",
+    "Passenger temperature",
+    "A/C",
+    "AUTO",
+    "Recirculate",
+    "MAX A/C",
+    "Front defrost",
+    "Rear defrost",
+    "Wheel heat",
+    "Driver seat off",
+    "Passenger seat off",
     "Airflow: Face, Face and feet, Feet, Feet and windshield, Windshield",
     "Driver profiles (Save current)",
     "Dog mode",
-    "CLIMATE · FROM THE CAR list",
-    "Dock"
+    "Climate - from the car",
+    "Dock: Home, Drive, Media, Car, Apps, Climate strip"
    ],
    "visible_text": [
-    "Outside 70°F",
+    "Outside 54°F",
     "Driver 70°",
     "Fan 2",
     "Passenger 70°",
-    "AUTO",
-    "No profiles yet. Set the climate the way you like it, then Save current.",
+    "Driver profiles",
     "Each driver's climate and seat position. Applying sets the climate; the seat is never moved.",
+    "No profiles yet. Set the climate the way you like it, then Save current.",
+    "Dog mode",
     "Keeps a calm message on the screens while a pet waits in the car. Park only.",
-    "Outside temperature 21°C",
+    "CLIMATE · FROM THE CAR",
+    "Outside temperature 12°C",
+    "Driver set temperature unconfirmed 21.0°C",
+    "Passenger set temperature unconfirmed 21.0°C",
     "Fan 2 of 7",
     "A/C Off",
     "Auto climate On",
     "Recirculation Fresh air",
+    "Climate on On",
+    "Temperatures linked Separate",
+    "Front defrost Off",
+    "Rear defrost Off",
     "Air direction None",
-    "Cabin particles (PM2.5) 0 µg/m³",
-    "Air purifier Off",
-    "unconfirmed"
+    "Driver seat heat unconfirmed Off",
+    "Passenger seat heat unconfirmed Off",
+    "Steering wheel heat Off",
+    "Cabin particles (PM2.5) unconfirmed 0 µg/m³",
+    "Air purifier unconfirmed Off",
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-media.webp",
    "note": "Media space, Listen tab",
-   "caption": "The Media space opens on the Listen tab, with a large cover art area, the current track, a progress bar and a choice of audio sources.",
+   "caption": "The Listen tab shows the music player with nothing playing and an Allow access button, plus shortcuts to Apps, Bluetooth and Karaoke and a card for Watch.",
    "sections": [
     "Listen",
     "Watch",
@@ -3203,16 +3282,12 @@
     "Apps",
     "Bluetooth",
     "Karaoke",
-    "Watch card with Open Watch button",
-    "Dock: Home, Drive, Media, Car, Apps, Climate"
+    "Watch card with Open Watch"
    ],
    "visible_text": [
     "Nothing playing",
     "Allow Driftwood to see what's playing",
     "Allow access",
-    "Apps",
-    "Bluetooth",
-    "Karaoke",
     "Watch",
     "Video and TV apps, while you're parked.",
     "Open Watch",
@@ -3223,17 +3298,17 @@
   {
    "file": "tab-navigate.webp",
    "note": "Drive space, Navigate tab",
-   "caption": "The Navigate tab asks you to sign in to Ocean Live before navigation can be used.",
+   "caption": "The Navigate tab asks you to sign in to Ocean Live before navigation can be used, with a button that opens Settings.",
    "sections": [
-    "Tab chips: Navigate, Route, Charge",
-    "NAVIGATE card with Open Settings",
-    "Dock: Drive selected"
+    "Navigate",
+    "Route",
+    "Charge",
+    "NAVIGATE card",
+    "Open Settings"
    ],
    "visible_text": [
-    "NAVIGATE",
     "Sign in to Ocean Live (Settings, Copilot) to use navigation.",
     "Routes and search come from Ocean Live's map service, so navigation needs the same sign-in as the copilot.",
-    "Open Settings",
     "12.6 V",
     "Demo car"
    ]
@@ -3241,15 +3316,14 @@
   {
    "file": "tab-road.webp",
    "note": "Car space, Road tab",
-   "caption": "The Road tab shows what the car's driver assist sees: your car on a lane view, with other vehicles appearing around it when reported.",
+   "caption": "The Road tab shows a simple view of what driver assist sees around the car, for information only.",
    "sections": [
     "Controls",
     "Battery",
     "Climate",
     "Road",
     "Road view (Beta)",
-    "Lane view with car",
-    "Dock"
+    "Dock: Home, Drive, Media, Car, Apps, Climate strip"
    ],
    "visible_text": [
     "Road view",
@@ -3257,32 +3331,34 @@
     "What driver assist sees. For information only.",
     "Driver assist isn't reporting any vehicles",
     "The car only shares a few vehicles, mostly ahead of you in your direction",
-    "Vehicles show best with adaptive cruise on"
+    "Vehicles show best with adaptive cruise on",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-route.webp",
    "note": "Drive space, Route tab",
-   "caption": "The Route tab lets you type a destination and search to plan a trip.",
+   "caption": "The Route tab lets you type a destination (a place, address or coordinates) and tap Search to plan a trip.",
    "sections": [
-    "Tab chips: Navigate, Route, Charge",
+    "Navigate",
+    "Route",
+    "Charge",
     "PLAN A TRIP",
-    "Destination field with Search button",
-    "Dock: Drive selected"
+    "Destination field",
+    "Search"
    ],
    "visible_text": [
-    "PLAN A TRIP",
     "Destination: a place, address or lat, lon",
-    "Search",
     "Routes © OpenStreetMap contributors (ODbL), FOSSGIS Valhalla; weather Open-Meteo; chargers OpenStreetMap",
-    "12.7 V",
+    "12.6 V",
     "Demo car"
    ]
   },
   {
    "file": "tab-settings.webp",
    "note": "Apps space, Settings tab",
-   "caption": "The Settings tab lists all Driftwood settings as groups you tap to expand, with Help at the top.",
+   "caption": "Settings lists every group of options as a collapsed row that you tap to open, with a Help link at the top.",
    "sections": [
     "Apps",
     "Store",
@@ -3312,38 +3388,31 @@
     "Dock shortcuts",
     "12 V battery",
     "Trips",
-    "Chargers",
-    "Dock"
+    "Chargers"
    ],
    "visible_text": [
     "Help",
     "The Driftwood guide: every tab, voice command and setting. Or say \"help\".",
-    "Car data",
-    "Fault code descriptions",
-    "Driver display",
-    "Driftwood while driving",
-    "Start with the car",
-    "Fisker's launcher",
-    "ABRP live data",
-    "Dock tabs",
-    "12 V battery",
-    "Chargers"
+    "12.6 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-store.webp",
    "note": "Apps space, Store tab",
-   "caption": "The Store tab is where you find, install and update apps for the car; Your library lists the apps ready to use or install.",
+   "caption": "The Store tab shows your library of installable apps, such as Firefox, with Install buttons and a Prime Video entry that plays in Driftwood's own player.",
    "sections": [
     "Apps",
     "Store",
     "Settings",
     "STORE (Install from file, Refresh)",
-    "Your library / Browse / Updates",
+    "Your library",
+    "Browse",
+    "Updates",
     "Prime Video (Use Firefox, Watch)",
     "Firefox (Install)",
     "Firefox Focus (lighter) (Install)",
-    "Dock"
+    "Dock: Home, Drive, Media, Car, Apps, Climate strip"
    ],
    "visible_text": [
     "STORE",
@@ -3357,44 +3426,49 @@
     "Use Firefox",
     "Watch",
     "Firefox 142 MB",
+    "Install",
     "Firefox Focus (lighter) 121 MB",
-    "Install"
+    "Install",
+    "12.7 V",
+    "Demo car"
    ]
   },
   {
    "file": "tab-watch.webp",
    "note": "Media space, Watch tab",
-   "caption": "The Watch tab lists video and streaming apps you can install or open, with an AI box card at the top.",
+   "caption": "The Watch tab lists video apps, streaming services that open in Firefox, and your own video players, each with an Install, Get Firefox or Open button.",
    "sections": [
-    "Tab chips: Listen, Watch",
-    "WATCH: AI box card (USB, Wi-Fi)",
+    "Listen",
+    "Watch",
+    "WATCH",
+    "AI box (USB, Wi-Fi)",
     "VIDEO: YouTube, YouTube (LibreTube), Twitch",
-    "PRIME VIDEO: Prime Video",
+    "PRIME VIDEO",
     "STREAMING SERVICES · IN FIREFOX: Netflix, Disney+, Max, Pluto TV, Tubi",
-    "YOUR OWN VIDEOS: Jellyfin, VLC, mpv",
-    "Dock: Media selected"
+    "YOUR OWN VIDEOS: Jellyfin, VLC, mpv"
    ],
    "visible_text": [
     "Plays in Park. While driving, the car blocks video; NewPipe's audio-only player keeps going.",
-    "AI box - USB: plug the box in with USB debugging on. Wi-Fi: Driftwood on the box. AutoKit: CarPlay.",
-    "YouTube - NewPipe · no ads, audio-only while driving - Install",
-    "YouTube (LibreTube) - Another YouTube app, if you prefer its look - Install",
-    "Twitch - Xtra · live streams and videos - Install",
-    "Prime Vid... - Full screen, like the app · sign in ... - Driftwood - Open",
-    "Netflix - netflix.com · may not play on this car - Get Firefox",
-    "Disney+ - disneyplus.com - Get Firefox",
-    "Max - max.com - Get Firefox",
-    "Pluto TV - pluto.tv · free live TV - Get Firefox",
-    "Tubi - tubitv.com · free films and shows - Get Firefox",
-    "Jellyfin - Your home media server - Install",
-    "VLC - Files on a USB stick or the car - Install",
-    "mpv - A light player for any file - Install"
+    "AI box",
+    "USB: plug the box in with USB debugging on. Wi-Fi: Driftwood on the box. AutoKit: CarPlay.",
+    "YouTube Install",
+    "YouTube (LibreTube) Install",
+    "Twitch Install",
+    "Prime Vid... Driftwood Open",
+    "Netflix netflix.com · may not play on this car Get Firefox",
+    "Disney+ Get Firefox",
+    "Max Get Firefox",
+    "Pluto TV Get Firefox",
+    "Tubi Get Firefox",
+    "Jellyfin Install",
+    "VLC Install",
+    "mpv Install"
    ]
   },
   {
    "file": "tour-01.webp",
    "note": "The first-start tour, step 1: Welcome to Driftwood",
-   "caption": "The first-start tour begins with a welcome that explains it sets everything up and can be skipped.",
+   "caption": "The first-start tour begins with a welcome message and a Next button, and you can skip it at any time.",
    "sections": [
     "Step 1 of 10",
     "Skip tour",
@@ -3407,13 +3481,14 @@
     "Welcome to Driftwood",
     "Driftwood is a faster home screen for your Ocean: your car, music, maps, apps and climate in one place.",
     "This short tour sets everything up. Most steps have a \"Do it for me\" button, so you won't need Android's menus.",
-    "You can skip any step and come back later: Settings, About, \"Show the tour again\"."
+    "You can skip any step and come back later: Settings, About, \"Show the tour again\".",
+    "Next"
    ]
   },
   {
    "file": "tour-02.webp",
    "note": "The first-start tour, step 2: Driving side",
-   "caption": "The Driving side step asks whether your car is left-hand or right-hand drive.",
+   "caption": "In the second tour step you choose whether your car is left-hand or right-hand drive, so the dock, floating buttons and climate controls sit on the driver's side.",
    "sections": [
     "Step 2 of 10",
     "Skip tour",
@@ -3425,17 +3500,18 @@
    ],
    "visible_text": [
     "Step 2 of 10",
-    "Skip tour",
     "Driving side",
     "Is your Ocean left-hand drive (steering wheel on the left) or right-hand drive?",
     "Driftwood puts the dock's Home, the floating buttons and the driver's climate controls on your side. You can change it later in Settings.",
-    "Which side the steering wheel is on. The dock, the floating buttons and the climate controls move to the driver's side."
+    "Which side the steering wheel is on. The dock, the floating buttons and the climate controls move to the driver's side.",
+    "Left-hand drive",
+    "Right-hand drive"
    ]
   },
   {
    "file": "tour-03.webp",
    "note": "The first-start tour, step 3: Setting up",
-   "caption": "Tour step 3 explains that Driftwood sets up its own permissions automatically and shows that the Permissions status is On.",
+   "caption": "The Setting up step explains that Driftwood gives itself the permissions it needs automatically and shows that Permissions are On.",
    "sections": [
     "Step 3 of 10",
     "Skip tour",
@@ -3457,7 +3533,7 @@
   {
    "file": "tour-04.webp",
    "note": "The first-start tour, step 4: Floating Back and Home",
-   "caption": "Tour step 4 explains the floating Back and Home button and offers a button to enable it automatically or to open Android's settings.",
+   "caption": "This step explains the small floating Back and Home button and offers a button to switch it on for you or open Android's settings.",
    "sections": [
     "Step 4 of 10",
     "Skip tour",
@@ -3472,7 +3548,7 @@
     "Step 4 of 10",
     "Floating Back and Home",
     "The Ocean's screen has no Back or Home button, so Driftwood adds a small floating one over every app.",
-    "Tap it: go back. Hold it: go home. Drag it: move it anywhere.",
+    "Tap it: go back.  Hold it: go home.  Drag it: move it anywhere.",
     "Android lists this under Accessibility because it draws over other apps. It doesn't read your screen.",
     "If \"Do it for me\" doesn't work: open Android's settings, tap Accessibility, then \"Driftwood back button\", and switch it on.",
     "Floating buttons",
@@ -3484,7 +3560,7 @@
   {
    "file": "tour-05.webp",
    "note": "The first-start tour, step 5: Home screen and driving",
-   "caption": "Tour step 5 explains making Driftwood the car's home screen and letting it stay on top while driving; both statuses show On.",
+   "caption": "This step explains making Driftwood the car's home screen and letting it stay on top while driving; both are shown as On.",
    "sections": [
     "Step 5 of 10",
     "Skip tour",
@@ -3509,7 +3585,7 @@
   {
    "file": "tour-06.webp",
    "note": "The first-start tour, step 6: Music",
-   "caption": "Tour step 6 explains music display and Bluetooth phone pairing and offers a Do it for me button to grant music access.",
+   "caption": "The Music step explains that Driftwood shows what's playing from any app or a Bluetooth phone, and offers a button to grant music access.",
    "sections": [
     "Step 6 of 10",
     "Skip tour",
@@ -3533,7 +3609,7 @@
   {
    "file": "tour-07.webp",
    "note": "The first-start tour, step 7: A voice for maps",
-   "caption": "Tour step 7 explains that map apps need a free voice (eSpeak) and offers an Install the voice button.",
+   "caption": "This step explains that Driftwood installs a small free voice (eSpeak) so map apps can speak, with an Install the voice button.",
    "sections": [
     "Step 7 of 10",
     "Skip tour",
@@ -3556,7 +3632,7 @@
   {
    "file": "tour-08.webp",
    "note": "The first-start tour, step 8: Climate strip",
-   "caption": "Tour step 8 explains the thin climate bar at the bottom of the screen and how to switch between Driftwood's and Fisker's.",
+   "caption": "The Climate strip step explains the thin climate bar at the bottom of the screen and how to switch between Driftwood's and Fisker's version.",
    "sections": [
     "Step 8 of 10",
     "Skip tour",
@@ -3576,29 +3652,32 @@
   {
    "file": "tour-09.webp",
    "note": "The first-start tour, step 9: Dock position",
-   "caption": "Tour step 9 lets you slide the position of Driftwood's menu bar so it sits just above the climate buttons.",
+   "caption": "Step 9 of the first-start tour lets you slide the menu bar up or down until it sits just above the climate buttons.",
    "sections": [
     "Step 9 of 10",
     "Skip tour",
     "Dock position",
-    "Position slider (44)",
+    "Slider (value 44)",
     "Back",
     "Next",
-    "Driftwood's menu bar (preview)"
+    "Driftwood's menu bar (preview bar)"
    ],
    "visible_text": [
     "Step 9 of 10",
+    "Skip tour",
     "Dock position",
     "Slide until Driftwood's menu bar sits just above the climate buttons. It moves as you slide.",
     "Other apps (maps, ABRP, Firefox) end at the bottom of this bar too, so nothing hides behind the climate strip.",
     "44",
+    "Back",
+    "Next",
     "Driftwood's menu bar"
    ]
   },
   {
    "file": "tour-10.webp",
    "note": "The first-start tour, step 10: You're all set",
-   "caption": "The last step of the first-start tour explains that Driftwood updates itself and points to Settings for everything else.",
+   "caption": "The last tour step says Driftwood updates itself and points to Settings for everything else, with a button to start using the app.",
    "sections": [
     "Step 10 of 10",
     "You're all set",
@@ -3618,15 +3697,16 @@
   {
    "file": "whos-driving.webp",
    "note": "Driver button in the top bar: Who is driving?",
-   "caption": "Tapping the round driver button opens Who's driving?, where you pick a driver or manage drivers.",
+   "caption": "The driver picker shows the saved driver profile and counts down before carrying on automatically, with buttons to continue or manage drivers.",
    "sections": [
     "Who's driving?",
-    "Driver 1",
+    "Driver 1 (profile tile with D)",
     "Continue as Driver 1",
     "Manage drivers"
    ],
    "visible_text": [
     "Who's driving?",
+    "D",
     "Driver 1",
     "Carrying on as Driver 1 in 12 s",
     "Continue as Driver 1",
