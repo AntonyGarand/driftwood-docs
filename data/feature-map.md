@@ -1,6 +1,6 @@
 # Driftwood feature map: by menu, and how to get there
 
-**App:** Driftwood 2.0.0 (build 39), Ocean Live's launcher and companion app for the Fisker Ocean's centre screen.
+**App:** Driftwood 2.0.0 (build 44), Ocean Live's launcher and companion app for the Fisker Ocean's centre screen.
 **Purpose:** one list of every high-level feature, sorted by where you find it. Each feature has a stable ID.
 
 ## Contents
@@ -90,7 +90,7 @@ The shell is what appears on every screen.
 | SH-20 | Shortcut strip | Holds Climate, AUTO, Defrost and up to four shortcuts of your choice. On the car it sits on the climate display while Driftwood's climate strip is showing; otherwise at the foot of the dock. | Any |
 | SH-21 | Choose shortcuts | Lets you choose the shortcuts in Settings → Dock shortcuts (SET-21), or by long-pressing the strip in Park. Choices: Climate AUTO, FiPilot speed warning, Driver display directions, Day or night, Do not disturb, Dashcam, Fisker's screen, Surround view, 3D view, Left camera, Right camera, Settings, a favourite app. While driving, a favourite app that waits for Park shows "<App>: video, games and browsers open in Park". | Any |
 | SH-22 | Fisker-backed shortcuts | Offers AUTO, FiPilot, the camera views and Fisker's screen only while Fisker's app is on the car. | Car |
-| SH-23 | Camera-view shortcuts | Opens Fisker's own surround, 3D, left or right camera view. Driftwood presses Fisker's button only in Park; the car itself shows these views only at parking speed. | Car, Park |
+| SH-23 | Camera-view shortcuts | Opens Fisker's own surround or 3D view by pressing Fisker's button in Park. Left camera and Right camera ask the car for its side camera view through the vehicle-data bridge, only with a tap under 10 s old, in Park (confirmed by the car's gear signal and the head unit), standing still (under 0.5 km/h), Demo off and while no software update is being installed (BG-18); a refusal names its reason ("Left camera didn't open (refused: …)"). While a side view is showing, the same shortcut closes it in any gear, and the view also closes by itself when the car leaves Park or goes above 16 km/h (BG-19). | Car, Park (opening), Bridge (left and right camera) |
 | SH-24 | Strip on the dock too | Also shows the shortcut strip at the foot of the dock on the car, when "Climate strip on the dock too" is on in Settings → Dock shortcuts (SET-21). | Any |
 
 ### 2.4 Quick settings
@@ -117,7 +117,7 @@ Pull down from the top edge of the screen.
 | SH-40 | Back and Home | Goes back, or opens Driftwood, on a tap; opens Fisker's own screen on a hold (see IN-01). Drag a button to move it; its spot is remembered. A tap on Back or Home also cancels an AutoKit come-back that is still waiting (BG-15). | Car |
 | SH-41 | Mic | Appears while voice is on. Tap it to talk; hold it to open Settings. | Car |
 | SH-42 | Swap | Switches between Driftwood and CoastPlay (INT-01). Appears while CoastPlay is installed. | Car |
-| SH-43 | "Driftwood back button" | Runs the floating buttons as an Android accessibility service. Switch it on from the tour (GS-02) or in Android's Accessibility settings. The same service brings AutoKit back when the car's own screens hide it (BG-15) and holds the car's keys over AutoKit (BTN-07), so both need it on. | Car |
+| SH-43 | "Driftwood back button" | Runs the floating buttons as an Android accessibility service. Switch it on from the tour (GS-02) or in Android's Accessibility settings. The same service brings AutoKit back when the car's own screens hide it (BG-15), holds the car's keys over AutoKit (BTN-07) and lends its window access to camping mode's chip and dark screen (SH-57, SH-58), so they all need it on. | Car |
 
 ### 2.6 Cards and prompts that appear on their own
 
@@ -130,6 +130,9 @@ Pull down from the top edge of the screen.
 | SH-54 | Safe-start notice | Shows "Driftwood restarted after repeated crashes – some features paused". | Any |
 | SH-55 | Voice panel | Shows the listening panel and its replies (see section 7). | Any |
 | SH-56 | Built-in guide | Opens the Driftwood guide, with a button for every tab, setting and action. Open it from Settings → Help (SET-00) or by saying "help". | Any |
+| SH-57 | Camping mode status chip | While camping mode runs (SET-36), a small chip at the top of every screen shows "Camping · <time on> · used <N>% · <battery>%" with an Off button, plus a warning line when a part needs attention; after the mode ends, the same chip shows "Camping mode ended: <reason>. …" with an OK button until the car leaves Park. | Car, Park |
+| SH-58 | Camping mode dark screen | With camping mode's Screen off option on, the centre screen goes black at its lowest backlight after 30 seconds of camping mode in Park; a touch (or a warning) wakes it for 30 seconds. | Car, Park |
+| SH-59 | May the 4th intro card | Covers the screen once a year on May 4, in Park, while the Galaxy theme (SET-37) is on: "A long time ago, in a car not so far away…", "DRIFTWOOD", "Happy May the 4th." with "Let's go" (keeps the Galaxy) and "Back to my theme" (turns it off for the day). | Any, Park (to show) |
 
 ## 3. The climate display
 
@@ -137,7 +140,7 @@ The climate display is the car's second screen.
 
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
-| CS-01 | Driftwood's climate strip | Shows Driftwood's own strip over Fisker's on the climate display, with three pages (Climate, Heat, Air) that you swipe left and right. Swap to Fisker's strip from quick settings (SH-36). Switch it off in Settings → Driftwood while driving (SET-04). | Car, Bridge |
+| CS-01 | Driftwood's climate strip | Shows Driftwood's own strip over Fisker's on the climate display, with three pages (Climate, Heat, Air) that you swipe left and right; in the Galaxy theme it has a light-blue rim. Swap to Fisker's strip from quick settings (SH-36). Switch it off in Settings → Driftwood while driving (SET-04). | Car, Bridge |
 | CS-02 | Minus and plus zones | Splits each button into zones: tap its left or right end for one step down or up, with no swipe. On each page, one Climate button opens the Climate tab. | Car |
 | CS-03 | Climate buttons | Controls A/C, MAX A/C, front and rear defrost, passenger link and unlink, recirculation, mute, wheel heat, seat heat levels and airflow. | Car, Bridge |
 | CS-04 | Fan | Sets the fan speed: minus for slower, plus for faster. At the lowest speed, minus switches the climate off and plus switches it on. | Car, Bridge |
@@ -153,7 +156,7 @@ The climate display is the car's second screen.
 |---|---|---|---|
 | DD-01 | Show Driftwood on the driver display | Puts Driftwood's own instrument display on another screen. Off by default unless Driftwood hardware is present. Set it in Settings → Driver display (SET-03). | Any |
 | DD-02 | Which screen | Picks the screen automatically, or offers one button per connected display. | Any |
-| DD-03 | Gauges and telltales | Shows speed, gear, charge and range, power and regen, trip meter, warning lights and turn signals. | Any |
+| DD-03 | Gauges and telltales | Shows speed, gear, charge and range, power and regen, trip meter, warning lights and turn signals, with a light bar under the speed that follows the look (a blue blade in the Galaxy theme). | Any |
 | DD-04 | Next-turn directions | Shows the turn icon, distance and road, fed by Driftwood's Navigate tab (NAV-04) or by Google Maps and Waze (INT-02). | Any |
 | DD-05 | Cruise line and driver assist | Shows the car's cruise gap and the vehicle ahead. | Car, Bridge |
 | DD-06 | Charging and park panels | Shows different panels while charging and while parked. | Any |
@@ -174,7 +177,7 @@ The climate display is the car's second screen.
 | HOME-05 | Copilot card | Shows your last copilot question and answer for about 45 seconds. | Sign-in, Net |
 | HOME-06 | Navigate card | Shows a live map around the car; tap it to open a navigation app. | Any |
 | HOME-07 | Now playing | Shows the title, artist, art and play controls. | Any |
-| HOME-08 | Road card (optional) | Shows a small Road view (ROAD-01) on Home. Set it in Settings → Road view (SET-16). | Car, Bridge |
+| HOME-08 | Road card (optional) | Shows a small Road view (ROAD-01) on Home, with a short status at the top right such as "No vehicles reported" or "Roadside only". Set it in Settings → Road view (SET-16). | Car, Bridge |
 | HOME-09 | Quick tiles | Shows up to four tiles under the battery card, chosen by what is relevant at the time (seen: Climate, Charge, Apps, Battery, Media, and one that leads to "Save Home in Drive"). | Any |
 
 ### 5.2 Media
@@ -204,7 +207,7 @@ The climate display is the car's second screen.
 | CAR-02 | 3D car with hotspots | Shows turning rings on each wheel; tap a hotspot for that part. | Any |
 | CAR-03 | Windows and doors card | Shows the state of each window and door. | Car, Bridge |
 | CAR-04 | Steering wheel card (new) | Starts steering-column adjustment with "Adjust"; move the column with the left scroll wheel on the steering wheel, then tap "Done". Adjustment ends by itself after 60 s or when the car leaves Park. Marked "Not yet tested in the car". | Car, Park, Bridge |
-| CAR-05 | Health list | Lists the 12 V battery, gear, car on or off, high-voltage % and temperature, tires, doors and Driftwood's version. | Any |
+| CAR-05 | Health list | Lists the 12 V battery, gear ("Unknown" in grey when the gear is not read), car on or off, high-voltage % and temperature, tires, doors, the car-data source and Driftwood's version; with an OBD adapter also battery power and odometer. | Any |
 | CAR-06 | Climate card | Shows the climate strip's buttons (CS-03) on the centre screen. | Car, Bridge |
 | CAR-07 | Battery box | Shows a battery summary beside the 3D car. | Any |
 
@@ -233,7 +236,7 @@ The climate display is the car's second screen.
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
 | ROUTE-01 | Destination | Takes a typed place, address or "lat, lon" (typing in Park only), or a pick from Favourites and Recent places. | Net, Park (typing) |
-| ROUTE-02 | Trip plan | Shows battery on arrival, time, distance, numbered charging stops and a battery strip along the route. | Net |
+| ROUTE-02 | Trip plan | Shows battery on arrival, time, distance, numbered charging stops and a battery strip along the route. The charging stops come from 38 recognised fast-charging networks (16 European ones since build 44) and Tesla Superchargers in Europe are no longer left out; a site whose power is not listed is planned at 50 kW, with a note. | Net |
 | ROUTE-03 | If the trip can't be done | Explains why and offers Find a fast charger. | Net |
 | ROUTE-04 | Navigate and Favourites | Opens your maps app. Star a Recent place to keep it. | Any |
 | ROUTE-05 | Learned consumption | Learns this car's consumption from your drives. | Any |
@@ -244,7 +247,7 @@ The climate display is the car's second screen.
 |---|---|---|---|
 | NAV-01 | Search | Shows results with their distance, marks far-away ones, and shows two points for one address side by side. | Net, Sign-in, Park (typing) |
 | NAV-02 | Fastest or Eco | Previews the route with both choices. Eco keeps to a lower top speed and is offered only when it takes at most 10 minutes, or 20 % of the fastest time, longer. | Net, Sign-in |
-| NAV-03 | Arrival battery and charging stops | Warns when you would arrive below your reserve, and adds charging stops to the route as stops. | Net, Sign-in |
+| NAV-03 | Arrival battery and charging stops | Warns when you would arrive below your reserve, and adds charging stops to the route as stops, chosen with the same network list as the Route tab (ROUTE-02). | Net, Sign-in |
 | NAV-04 | Turn-by-turn | Shows a map with a next-turn banner, lanes, speed limit and arrival strip, and keeps guiding when you leave the tab. Lists the upcoming turns if the map can't start. | Net, Sign-in |
 | NAV-05 | Map colours | Paints the map in your theme's colours: Auto, Day or Night. Set it in Settings → Map (SET-28). | Any |
 | NAV-06 | Trips from the phone | Starts guiding a trip sent to your Ocean Live account from your phone: the car picks it up by itself, switches to the Navigate tab, says where it is going and routes from where you are, with the phone's charging stops as fixed stops. A 15-second "New trip from your phone" pill with Undo goes back to the previous trip. Ocean Live must also have turned it on for the account. | Car, Net, Sign-in |
@@ -255,7 +258,7 @@ The climate display is the car's second screen.
 |---|---|---|---|
 | CLIM-01 | Climate tiles | Shows tiles for A/C, front defrost, rear defrost, link, passenger unlink and mute. | Car, Bridge |
 | CLIM-02 | Full climate controls | Controls fan, A/C, AUTO, recirculation, MAX A/C, defrosts, wheel heat, seat heat and airflow, and reads their state back. | Car, Bridge |
-| CLIM-03 | Dog Mode entry | Starts Dog Mode (see FA-01). | Car, Park |
+| CLIM-03 | Dog Mode entry | Starts Dog Mode (see FA-01); while camping mode is running the tile answers "Camping mode is on. End it first". | Car, Park |
 
 ### 5.10 Apps
 
@@ -293,7 +296,7 @@ In beta.
 
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
-| ROAD-01 | Road view | Shows lanes, vehicles with brake lights, road works and your cruise gap, as driver assist reports them. Read only. | Car, Bridge |
+| ROAD-01 | Road view | Shows lanes, vehicles with brake lights, road works and your cruise gap, as driver assist reports them, with every object's position refreshed four times a second; when the only objects around are standing beside the road, the page says "Only objects beside the road right now". Read only. | Car, Bridge |
 | ROAD-02 | Raw values and recording | Shows raw values and records three minutes when you long-press the title. | Car, Bridge |
 
 ## 6. Settings
@@ -306,19 +309,21 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | SET-02 | Car data → Source | Sets the car-data source (this car's head unit, an OBD adapter, or Demo car), the battery variant and the adapter. | Any |
 | SET-01 | Demo mode | Not a group of its own: pick *Demo car* inside Car data (SET-02). Shows sample car data on the screens. | Any |
 | SET-35 | Fault code descriptions | Looks up fault codes: module, likely causes, what to do. Sits between Car data and Driver display in the list. | Car, Net |
-| SET-03 | Driver display | Sets Show on driver display, which screen, units, warning lights and turn-by-turn rows (see DD-01 to DD-09). | Any |
+| SET-03 | Driver display | Sets Show on driver display, which screen, units, warning lights and turn-by-turn rows (see DD-01 to DD-09). The units start from the same country default as the Route planner (SET-29). | Any |
 | SET-04 | Driftwood while driving | Offers: keep Driftwood on screen in Drive; on top in every gear; open Driftwood instead of Fisker's home; free memory at start; open FiPilot's speed warning at start; set climate to Auto at start (teach it first); Driftwood climate strip (CS-01). | Car |
 | SET-05 | Start with the car | Picks apps to open when the car starts. Away from Park, they wait until Driftwood's list of app kinds is loaded, for up to 30 s. | Car |
 | SET-06 | Close apps in the background | Closes background apps after a delay (10 s, 30 s or 2 min), with a never-close list and an option to keep apps that are playing or navigating. Off by default. | Car |
 | SET-07 | Automatic heated seats | Turns on heating once per start when the outside temperature is below a set value. Settings: driver level, passenger seat, steering wheel, step-down over 30 minutes. | Car, Bridge |
+| SET-36 | Camping mode | For resting or sleeping in the parked car: set the battery minimum (20 % to begin with, 10 % at the lowest) and the time limit (10 h to begin with, 24 h at most), switch Screen off, Quiet, Lights off, Keep fresh air and a Dry mode length (Screen off and Keep fresh air are on to begin with, the others off), read and agree to the terms once, then tap "Start camping mode". Driftwood asks for climate AUTO once and, as chosen, mutes the car, switches the lights off, keeps fresh air coming and runs the A/C against fogged windows; it keeps its screen awake and watches the battery until the mode ends by itself (BG-16) or with "Turn camping mode off". Without the vehicle-data bridge only a limited mode starts: the screen goes dark and Driftwood falls silent, nothing else. | Car, Park, Bridge (climate, lights and sounds) |
 | SET-08 | Car buttons | Lets Driftwood use the car's steering-wheel controls (BTN-01 to BTN-07): the rockers, the pads, the Home key and the "floating buttons" beside the wheel. Learn a mapping, keys over other apps, held and flipped variants, and a "Keys over AutoKit" switch (on by default) that lets Driftwood keep the car's keys while AutoKit is in front. Also holds Button lights, Ambient lighting and Screen at start. | Car |
-| SET-09 | Fisker's launcher | Removes Fisker's launcher, so only Driftwood is left, or brings it back. Reversible. | Car, Park, Bridge |
+| SET-09 | Fisker's launcher | Removes Fisker's launcher, so only Driftwood is left, or brings it back. Reversible. Below the button, shows the two shell commands to run yourself, each with a Copy button. | Car, Park, Bridge |
 | SET-10 | Charging | Sets the charge rate (8, 16 or 32 A) and the charge limit (50–100 %), and starts or stops charging. "Plugged in" is judged from the charge-cable code or the charge-plug lamp. | Car, Park, Bridge |
-| SET-11 | Tires | Resets tire pressures, which starts the car's calibration. | Car, Park, Bridge |
+| SET-11 | Tires | Shows the four tire warning lamps ("Off" or "On (n)") and the calibration state ("Calibration: code N (before: code M)"), and resets tire pressures, which starts the car's calibration; the reset is confirmed with "Calibration started" when the car's calibration code changes within 5 s. | Car, Bridge (values), Park (reset) |
 | SET-12 | ABRP live data | Sends battery, speed, position and power to A Better Routeplanner. | Net |
 | SET-13 | Profiles | Adds, renames and manages drivers; links them to an Ocean Live account; holds car climate profiles and the key fob (IN-03). | Any, Sign-in (to link) |
-| SET-14 | Theme | Offers 13 dark themes, applied at once. | Any |
-| SET-15 | Motion effects | Controls the moving background and animations. | Any |
+| SET-14 | Theme | Offers 13 dark looks in two rows (Classic and Fun), applied at once, and ends with the Galaxy theme block (SET-37). While the Galaxy is showing, "✓ In use" stays on the look you chose. | Any |
+| SET-37 | Galaxy theme (inside Theme) | Puts the whole look into deep space with a ringed planet, stars and glowing blue, green and red accents. Off, On, or Only on May 4 (the default): on for May 4, your own look back on May 5; picking a look while it shows turns it off for the day. Comes with a light-blue rim on Driftwood's climate strip (CS-01), a blade-shaped light bar on the driver display (DD-03) and, in Park with Motion effects on (SET-15), drifting stars and a streak when you change tabs. | Any |
+| SET-15 | Motion effects | Controls the moving background and animations. With the Galaxy theme on, the drifting stars and the streak on a tab change also wait for Park. | Any |
 | SET-16 | Road view | Controls the Road card on Home (HOME-08). | Car, Bridge |
 | SET-17 | Quick settings | Controls the swipe, showing over other apps, and notes (see SH-39). | Any |
 | SET-26 | Wi-Fi | Joins a hotspot or home Wi-Fi (pick the network, type the password, tap Connect), and holds a button that opens Android's Wi-Fi settings. The status line says "Checking…" until the first reading, and Connect stays greyed while a connection attempt runs. | Car |
@@ -332,10 +337,10 @@ Each row is one settings group, in the order the groups appear. Car-only groups 
 | SET-25 | Voice | Sets up voice (see section 7). | Any |
 | SET-27 | Copilot | Sets up the copilot (see section 8). | Sign-in |
 | SET-28 | Map | Sets the map colours: Auto, Day or Night (NAV-05). | Any |
-| SET-29 | Route planner | Sets "Arrive with at least", "Reach each stop with", "Chargers to plan with", consumption and units. | Any |
+| SET-29 | Route planner | Sets "Arrive with at least", "Reach each stop with", "Chargers to plan with", consumption and units. The units apply to all of Driftwood and the voice replies; until you choose, they follow the head unit's country: Miles in the United States, the United Kingdom and the other mile countries, Kilometres everywhere else. | Any |
 | SET-30 | Updates | Offers "Install updates by themselves", beta updates, CoastPlay switches and Check for updates now. | Any |
 | SET-31 | About | Shows the version and credits, and holds Show the tour again (GS-02), Drive check (SET-32) and Developer options (section 14). | Any |
-| SET-32 | Drive check | Checks that driving features are set up, with Send report. Its "Recent screen changes" list also shows an AutoKit come-back (BG-15). | Car |
+| SET-32 | Drive check | Checks that driving features are set up, with Send report. Its "Recent screen changes" list also shows which gear source Driftwood uses, each refused or sent change to the car, when a software update is being installed and an AutoKit come-back (BG-15). | Car |
 | SET-33 | Dashcam (test) | Turns recording on or off and sets where to record (the car's storage or a USB stick), clip length, space for the loop and camera. Deletes saved clips. | Dev, Cam |
 | SET-34 | Developer tools | Opens the developer tools (see section 14). | Dev |
 
@@ -366,7 +371,7 @@ Open from Settings → Copilot (SET-27), the copilot card on Home (HOME-05), or 
 |---|---|---|---|
 | CP-01 | Turn on and sign in | Turns on the copilot. You sign in with a code sent by email. | Sign-in, Park (sign-in) |
 | CP-02 | Ask in your own words | Answers questions about battery, range, 12 V, trips, chargers (near, on the way, with coffee or restrooms) and weather. | Sign-in, Net |
-| CP-03 | Plan and start a trip | Plans a route with charging stops and starts navigation. | Sign-in, Net |
+| CP-03 | Plan and start a trip | Plans a route with charging stops and starts navigation, with the same charging-stop list as the Route tab (ROUTE-02). | Sign-in, Net |
 | CP-04 | Follow-up | Takes a follow-up question within about 90 seconds. A daily limit applies. | Sign-in, Net |
 | CP-05 | Fallback | Answers with the closest voice command when Ocean Live can't be reached. | Any |
 
@@ -400,7 +405,7 @@ The **Where** column shows where each activity opens from.
 
 | ID | Feature | What it does | Where | Needs |
 |---|---|---|---|---|
-| FA-01 | Dog Mode | Shows a full-screen notice for a pet in a parked car: set and outside temperature, climate state, battery, and time left alone. Warns if the climate is off or the battery is low. | Climate tab (CLIM-03) | Car, Park |
+| FA-01 | Dog Mode | Shows a full-screen notice for a pet in a parked car: set and outside temperature, climate state, battery, and time left alone. Warns if the climate is off or the battery is low. Cannot start while camping mode is running ("Camping mode is on. End it first"). | Climate tab (CLIM-03) | Car, Park |
 | FA-02 | Prime Video | Shows Amazon's site full screen with no address bar. Pauses and hides outside Park. | Watch tab (WATCH-02), Store tab (STORE-04) | Car, Park, Net |
 | FA-03 | Send to car | Gets a file from your phone into the car's Downloads folder when you scan a code. On the same Wi-Fi, files come straight from the phone (up to 10 files, 500 MB each). Through the internet, you get a link for one file (200 MB). Received files can be opened, installed or deleted. | Apps tab (APPS-03), quick settings (SH-37) | Any |
 | FA-04 | Driftwood Link (screen sharing) | Shows a phone's screen on the car and passes touches back. | Watch tab, AI box card (WATCH-05) | Any |
@@ -438,8 +443,8 @@ Covers Harbor, Flare, Quasar and Buoy.
 
 | ID | Feature | What it does | Needs |
 |---|---|---|---|
-| BG-01 | Reading the car | Reads gear, speed and ignition from the car service, and battery, range and cruise values from the car's own messages. Other sources: an OBD adapter, Driftwood hardware, or Demo. | Car |
-| BG-02 | Setting itself up | Asks at start for the permissions Driftwood needs, turns on its own services and loads the list of app kinds (APPS-02) in the background. | Car |
+| BG-01 | Reading the car | Reads the gear from the car's gear signal through the vehicle-data bridge when that reading is fresh and valid, otherwise from the car service or the car's own log; speed and ignition from the car service; battery, range and cruise values from the car's own messages. Other sources: an OBD adapter, Driftwood hardware, or Demo. | Car, Bridge (gear signal) |
+| BG-02 | Setting itself up | Asks at start for the permissions Driftwood needs, turns on its own services and loads the list of app kinds (APPS-02) in the background. On the car, every time Driftwood starts its connection to the car, it also restores the side-camera state (BG-19), reloads the software-update baseline (BG-18) and checks how camping mode ended. | Car |
 | BG-03 | Self-update | Checks for updates about every 6 hours and installs them in Park through Android's install screen. | Net |
 | BG-04 | Live data | Reads values for the screens several at a time. The Battery tab's Charging card (BATT-05) reads the charging state about every 2 s while the tab is on screen. | Car, Bridge |
 | BG-05 | Trip and charge history | Records trips and charging sessions for Battery → History (BATT-03). | Any |
@@ -453,6 +458,11 @@ Covers Harbor, Flare, Quasar and Buoy.
 | BG-13 | Phone-trip check | Checks Ocean Live every 10 to 30 seconds for a trip sent from your phone (NAV-06) while you are signed in, online and the screen is on, and waits longer after a refusal. Sends nothing when signed out. | Car, Net, Sign-in |
 | BG-14 | One main screen | Keeps one copy of Driftwood's main screen: when Driftwood opens, any other Android task that is a plain copy of that screen is closed, and a request to open Driftwood (floating Home button, start with the car, coming back after a drive) brings the existing screen to the front. | Any |
 | BG-15 | AutoKit comes back | Brings AutoKit back in front when the car's own screens hide it without the owner asking: the car's driving lock, Fisker's home, or Driftwood's own screen coming up by itself. Relaunches AutoKit 0.6 s after the cover, once the car is out of Park and not in Reverse. Gives up if the car is still in Park 1.5 s after the cover, after 2 minutes, or when the owner opens another app or taps a floating button or a Back key; two attempts are at least 15 s apart. No setting; the only trace is the Drive check log (SET-32). | Car |
+| BG-16 | Camping mode guard | While camping mode (SET-36) runs, checks the gear every second and the battery, the 12 V battery, the power mode and the bridge every 5 seconds, and ends the mode when the car leaves Park (or the gear is unknown for 10 s), the power mode says it is powering down, the time limit is over, the battery is below the minimum or the 12 V below 12.0 V on two readings, the battery reading or the bridge is missing for two readings, or its own check fails; then the owner is told why. Nothing is sent to Ocean Live. | Car, Park, Bridge |
+| BG-17 | Putting the car's settings back | After camping mode ends, or after Driftwood restarts with a pending restore, writes the mute state, chime and alert volumes, interior lamp timer and ambient lighting that camping mode changed back to the car, reads each one back and keeps trying every 5 s (after 12 passes every 60 s) until everything is back; a setting the owner changed in the meantime is left alone, and after the third failed pass the owner is told once: "Not back to normal yet: …". The climate, the A/C of Dry mode and fresh air are left as they are. | Car, Bridge |
+| BG-18 | No car writes during a software update | Refuses every write to the car through the vehicle-data bridge (climate buttons and temperatures, volume, backlight, ambient lighting, charge rate and limit, Start/Stop charging, tire reset, steering-column adjustment, the camera views and the developer Set) while the car reports that a software update is being installed, and answers "refused: the car is installing a software update". Reads go on. | Car, Bridge |
+| BG-19 | Side camera closes itself | Closes a left or right camera view that Driftwood opened (SH-23) as soon as the car leaves Park or exceeds 16 km/h, retries every 2 s for about two minutes and then every 30 s, finishes a cancel that was left half-done, and closes a view that was still open before Driftwood restarted. No setting and no toast; the Drive check log (SET-32) shows the reason. | Car, Bridge |
+| BG-20 | Map style list request | Asks Ocean Live which map styles it offers when the signed-in Navigate tab loads its map, at most once every 10 minutes; the request carries the car's last known position rounded to a whole degree (nothing is sent signed out, offline or without a recent fix). | Net, Sign-in |
 
 ## 14. Developer tools
 
@@ -464,6 +474,6 @@ Open from Settings → About → Developer options (SET-31). With it on, the Set
 | DEV-02 | Car controls (test) | Offers test buttons for climate, windows, recirculation, ambient light and seat heat through Fisker's Alexa. | Dev, Car |
 | DEV-03 | Checks | Six page groups: **Climate check**, **Media sources check**, **Home screen**, **Newer Android check**, **App crashes**, **Memory**. | Dev, Car |
 | DEV-04 | Car checks | Five page groups: **Boot lock** (the boot state; reads *Unknown* on a unit that does not report it), **Back button**, **System screens** (the car's own hidden service screens), **Network check**, **Car probe** (a probe you can upload). | Dev, Car |
-| DEV-05 | Car data (VHAL) | Lets you browse and try every vehicle property. | Dev, Bridge |
+| DEV-05 | Car data (VHAL) | Lets you browse every vehicle property Driftwood knows through the bridge (653 more than in build 39, among them 641 read-only and 12 gated, each with its own category button) and try the 236 settable ones in Park. | Dev, Bridge |
 | DEV-06 | Performance | Shows start time, frame times, memory and app size, with Compile now and a report. | Dev |
 | DEV-07 | Dashcam (test) | Opens the dashcam test settings (see SET-33). | Dev, Cam |
