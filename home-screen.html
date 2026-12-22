@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Home screen | Driftwood user guide</title>
-<meta name="description" content="The top bar, the Home cards and the floating buttons. Unofficial, community-made guide to Driftwood 2.0.0 (build 39) for the Fisker Ocean.">
+<meta name="description" content="The top bar, the Home cards and the floating buttons. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 39)</span>
+<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html" aria-current="page"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -24,7 +24,7 @@
 <h1>The Home screen</h1>
 <p class="lead">Home is the first space in the dock and the screen the car starts on once Driftwood is the home screen.</p>
 
-<div class="pair"><figure class="shot" id="shot-home"><a class="zoom" href="images/home.webp"><img src="images/home.webp" alt="The Home tab greets you, shows the range and battery level of the car, a music card and four quick shortcuts above the dock." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Home tab greets you, shows the range and battery level of the car, a music card and four quick shortcuts above the dock.<span class="emu"><span class="emu-label">Emulator:</span> The &quot;Demo car&quot; chip and the 12.7 V reading are sample values from the emulator.</span></figcaption></figure><div class="pair-text"><h2 id="top-bar">The top bar</h2>
+<div class="pair"><figure class="shot" id="shot-home"><a class="zoom" href="images/home.webp"><img src="images/home.webp" alt="The Home tab greets the driver and shows the car&#x27;s charge and range, a music card and quick shortcuts." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Home tab greets the driver and shows the car&#x27;s charge and range, a music card and quick shortcuts.<span class="emu"><span class="emu-label">Emulator:</span> The &quot;Demo car&quot; chip and the 12.7 V reading are sample values from the emulator.</span></figcaption></figure><div class="pair-text"><h2 id="top-bar">The top bar</h2>
 <p>The top bar appears on every screen. From left to right after the Driftwood name:</p>
 <ul>
 <li><strong>Connection dot</strong>: pulses when Driftwood is connected to the car, and turns amber when it is not.</li>
@@ -67,7 +67,8 @@ back the screen you left.</li>
 <p>The buttons run as an Android accessibility service called “Driftwood back button”. Turn it on from the
 <a href="first-start.html#tour-04">tour</a> (“Do it for me”) or in Android's Accessibility settings.
 The same service also <a href="apps.html#driving">brings AutoKit back</a> when the car's own screens hide it and holds
-the car's keys over AutoKit (<a href="settings.html#car-buttons">Keys over AutoKit</a>), so both need it on.
+the car's keys over AutoKit (<a href="settings.html#car-buttons">Keys over AutoKit</a>), and it shows
+<a href="settings.html#camping-mode">camping mode</a>'s chip and dark screen, so all of these need it on.
 A tap on Back or Home also cancels an AutoKit come-back that is still waiting, and over AutoKit the Back button first
 lets go of the car's keys, so Back still reaches AutoKit.
 While voice is on, a floating <strong>mic</strong> also appears: tap it to talk, hold it to open Settings.
@@ -80,13 +81,16 @@ While CoastPlay is installed, a <strong>Swap</strong> button switches between Dr
 <li>A <strong>12 V alert</strong>: a message, and the 12 V card highlighted on Home, when the 12 V grade gets worse.</li>
 <li>A small <strong>hint</strong> to make Driftwood the home screen.</li>
 <li>“Driftwood restarted after repeated crashes – some features paused” after repeated crashes.</li>
+<li>The <strong>camping chip</strong>: while <a href="settings.html#camping-mode">camping mode</a> runs, a small chip
+at the top of every screen shows how long it has been on, the battery used and the charge, with an <em>Off</em> button.
+When camping mode ends, the same chip says why, with an <em>OK</em> button.</li>
 </ul>
 
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="index.html"><span>Previous</span> Start here</a><a class="next" href="quick-settings.html"><span>Next</span> Quick settings (swipe down)</a></nav>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 39). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

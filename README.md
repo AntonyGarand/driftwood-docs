@@ -1,7 +1,7 @@
 # Driftwood user guide (unofficial)
 
 A community-made user guide for **Driftwood**, the launcher (home-screen replacement) from the Ocean Live project for the
-centre screen of the **Fisker Ocean**. The guide documents **Driftwood 2.0.0, build 39** (updated 2026-12-21) and is ordered by what a new owner
+centre screen of the **Fisker Ocean**. The guide documents **Driftwood 2.0.0, build 44** (updated 2026-12-22) and is ordered by what a new owner
 does first: the Home screen, quick settings, the dock, profiles, the first-start tour, the settings for day one, then every
 space, the full Settings reference, the complete feature reference, the developer tools, About this guide and
 a What's new page with the changes between builds.
@@ -9,7 +9,7 @@ a What's new page with the changes between builds.
 **Read it at <https://antonygarand.github.io/driftwood-docs/>.**
 
 > **Unofficial.** This guide is not affiliated with, endorsed by or supported by Fisker or by the Ocean Live project.
-> All screenshots were taken on an Android emulator running Driftwood 2.0.0 build 39, in the app's dark night look, so they show a *Demo car* and
+> All screenshots were taken on an Android emulator running Driftwood 2.0.0 build 44, in the app's dark night look, so they show a *Demo car* and
 > placeholder texts where a real car shows real values.
 
 ## What is in this repository
