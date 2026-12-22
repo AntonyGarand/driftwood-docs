@@ -39,8 +39,13 @@ Fisker's screen, Surround view, 3D view, Left camera, Right camera, Settings, an
 <ul>
 <li>AUTO, FiPilot, the camera views and Fisker's screen are offered only while Fisker's app is on the car.</li>
 <li>AUTO and FiPilot work in Park only. Driftwood only opens FiPilot's page; you turn the speed warning off yourself.</li>
-<li>The camera views open Fisker's own surround, 3D, left or right camera view. Driftwood presses Fisker's button
-only in Park; the car itself shows these views only at parking speed.</li>
+<li>Surround view and 3D view open Fisker's own views: Driftwood presses Fisker's button only in Park, and the car
+itself shows these views only at parking speed.</li>
+<li><strong>Left camera</strong> and <strong>Right camera</strong> ask the car for its side camera view (with the
+vehicle-data bridge). Opening one needs Park, with the car standing still; a refusal names its reason, for example
+“Left camera didn't open (refused: …)”. While a side view is showing, the same shortcut closes it, in any gear. The
+view also closes by itself as soon as the car leaves Park or goes faster than 16 km/h, and it is closed again after
+Driftwood restarts.</li>
 <li>A favourite app opens while driving unless it is a video app, game, photo viewer or browser
 (see <a href="apps.html#driving">which apps open while driving</a>). Then the shortcut only says
 “&lt;App&gt;: video, games and browsers open in Park”.</li>

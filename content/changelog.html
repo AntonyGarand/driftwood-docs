@@ -1,8 +1,111 @@
 <p class="lead">What changed between Driftwood builds, written for owners. Ocean Live publishes new builds to the car's
 update feed and Driftwood updates itself (Settings → Updates). The version on your car is shown in Settings → About.</p>
 
-<h2 id="b39">Build 39 · December 2026</h2>
+<h2 id="b44">Build 44 · December 2026</h2>
 <p>The newest public stable build when this guide was updated. Ocean Live's update feed labels it
+“Camping mode, side came” (the label is cut short in the feed). Builds 40 to 44 arrived after build 39, and this
+guide has no separate notes for them: the list below is the whole difference between build 39 and build 44.</p>
+
+<h3 id="b44-camping">Camping mode (new)</h3>
+{{shot set-08-camping-mode}}
+<p><strong>Settings → Camping mode</strong> is a new group for resting or sleeping in your parked car. You set a
+battery minimum (20 % to begin with) and a time limit (10 hours to begin with, 24 at most), choose what Driftwood
+should do, read and agree to its terms
+once, and tap <strong>Start camping mode</strong>. Driftwood then keeps its screen awake, asks for climate AUTO once
+and watches the battery. A small chip at the top of every screen shows how long it has been on, the battery used and
+your charge, with an <strong>Off</strong> button.</p>
+{{/shot}}
+<ul>
+<li><strong>Options.</strong> <strong>Screen off</strong> (the centre screen goes black after 30 seconds; touch it to
+wake it for 30 seconds) and <strong>Keep fresh air</strong> (asks for outside air whenever the car recirculates) are
+on to begin with. <strong>Quiet</strong> (mutes the car and Driftwood and turns the chimes and alerts down),
+<strong>Lights off</strong> (ambient lighting off and the interior lamps on their shortest timer) and <strong>Dry
+mode</strong> (the A/C runs for 10, 20 or 30 minutes of every hour, or all the time, against fogged windows) are off.</li>
+<li><strong>It ends by itself</strong> when the car leaves Park, when the battery reaches your minimum, when the 12 V
+battery reads low, when your time limit is over, when the car starts powering down, or when Driftwood loses its
+connection to the car. The lights and sounds then go back to how they were; if something does not, Driftwood keeps
+trying and tells you. The climate stays on: turn it off yourself to save battery.</li>
+<li><strong>Know this before you use it.</strong> The car decides by itself when to power down, usually after about ten
+minutes, and Driftwood cannot stop that. Camping mode only starts in Park, on the real car, and it cannot run while
+Dog mode is on. Without the vehicle-data bridge it only darkens the screen and silences Driftwood: it cannot watch the
+battery or change the climate, the lights or the car's sounds. Try it in your driveway first, and never leave children
+or pets alone with it.</li>
+<li>The guide inside the app describes the new group in a section called “Camping mode”; its defaults match the app.</li>
+</ul>
+<p>Details: <a href="settings.html#camping-mode">Settings: Camping mode</a>.</p>
+
+<h3 id="b44-side-camera">Side cameras close by themselves</h3>
+<ul>
+<li>A left or right camera view opened from the dock's shortcut strip now closes as soon as the car leaves Park or goes
+faster than 16 km/h, and it is closed again after Driftwood restarts. The same shortcut can now close a view that is
+showing while you drive; opening one still needs Park, with the car standing still. Details:
+<a href="dock.html#shortcut-choices">Dock: shortcuts you can choose</a>.</li>
+</ul>
+
+<h3 id="b44-galaxy">A Galaxy theme for May the 4th</h3>
+{{shot set-14-theme}}
+<p><strong>Settings → Theme</strong> ends with a new <strong>Galaxy theme</strong> block with three choices:
+<strong>Off</strong>, <strong>On</strong> and <strong>Only on May 4</strong>. Only on May 4 is selected to begin with:
+the whole of Driftwood turns into a deep-space look for that day and returns to your own look on May 5. While it
+shows, a <strong>Not today</strong> pill turns it off for the day, and picking any of the looks above does the same.
+On May 4, in Park, a full-screen “Happy May the 4th.” card opens once a year with <strong>Let's go</strong> and
+<strong>Back to my theme</strong>. With the Galaxy look come a light-blue rim on the climate strip, a blade-shaped
+light bar on the driver display and, in Park with Motion effects on, drifting stars and a short streak when you
+change tabs. The 13 looks are unchanged.</p>
+{{/shot}}
+<p>Details: <a href="settings.html#theme">Settings: Theme</a>.</p>
+
+<h3 id="b44-car">Reading and writing the car</h3>
+<ul>
+<li><strong>The gear comes from the car's own gear signal</strong> on a car with the vehicle-data bridge, and every
+“Park only” rule follows it. A “Park” reading is not believed while the car is moving, and the Car tab's Health list
+shows <strong>Unknown</strong> in grey when the gear is not read, where it used to show a dash that looked like a good
+reading. Details: <a href="car.html#controls">Car: Controls</a>.</li>
+<li><strong>No changes to the car during a software update.</strong> While the car reports that a software update is
+being installed, Driftwood refuses every change that would write to the car — climate buttons and temperatures, volume,
+brightness, ambient lighting, the charge rate and limit, Start/Stop charging, the tire reset and the camera views —
+and keeps reading. The Drive check page notes when that starts and ends. Details:
+<a href="settings.html#about">Settings: About (Drive check)</a>.</li>
+<li><strong>Units follow the car's country</strong> until you choose them: Miles in the United States, the United
+Kingdom and the other mile countries, Kilometres everywhere else. Up to build 39 a car that had never chosen units
+always showed Miles; a choice you made is kept. The guide inside the app still says “Default: Miles.” Details:
+<a href="settings.html#route-planner">Settings: Route planner</a> and
+<a href="settings.html#driver-display">Settings: Driver display</a>.</li>
+<li><strong>Tires</strong> (Settings) can now show the car's four tire warning lamps and the calibration state, and it
+confirms a reset with “Calibration started”. Details: <a href="settings.html#tires">Settings: Tires</a>.</li>
+<li><strong>Fisker's launcher</strong> (Settings) lists the two commands that do the same as its Remove and Bring back
+buttons, each with a Copy button, for anyone who prefers to run them by hand. The buttons themselves are unchanged.
+Details: <a href="settings.html#fisker-s-launcher">Settings: Fisker's launcher</a>.</li>
+<li><strong>Developer tools</strong> (for testers): Car data lists about 650 more car properties than before — among them 641 that Driftwood only reads and 12 that need a confirmation — with the new “gated” and “read-only” categories. Details:
+<a href="developer.html#car-data-vhal">Developer tools: Car data (VHAL)</a>.</li>
+</ul>
+
+<h3 id="b44-road">Road (beta) and route planning</h3>
+<ul>
+<li><strong>Road</strong> is fresher: the car's driver-assist values are now read four times a second instead of one
+value at a time, and fewer objects are dropped. When everything the car reports is standing beside the road, the page
+now says <strong>“Only objects beside the road right now”</strong> instead of “Driver assist isn't reporting any
+vehicles”. Details: <a href="car.html#road">Car: Road (Beta)</a>.</li>
+<li><strong>Route and Navigate</strong> recognise 16 more fast-charging networks, all European (Ionity, Fastned,
+Allego, EnBW, Instavolt, Gridserve, Electra, Osprey, Tesla Supercharger and others), and no longer leave Tesla
+Superchargers out in Europe when they plan charging stops. Details: <a href="drive.html#route">Drive: Route</a> and
+<a href="drive.html#navigate">Drive: Navigate</a>.</li>
+<li><strong>One request to Ocean Live changed.</strong> When you are signed in, the request for the map's list of
+styles now carries your car's last known position rounded to a whole degree (a region, not a street); before, it
+carried no position. Nothing is sent when you are signed out. Camping mode itself sends nothing to Ocean Live.</li>
+</ul>
+
+<h3 id="b44-rest">Everything else</h3>
+<p>Nothing else changed on screen. The rule of which apps open while driving, the Apps tab, the Home screen, the dock
+and its shortcuts, the Media tab, the Battery tab, the Navigate tab, the tour and the other Settings groups are as in
+build 39. The Drive check page's “Recent screen changes” list can now also show which gear source Driftwood uses and
+each refused or sent camera request.</p>
+<p><em>Note:</em> these notes come from reading the app; none of it has been tried in a car. The guide inside the app
+does not mention the Galaxy theme, the side camera closing by itself, the gear signal, the update guard or the new
+units default. This page describes what build 44 does.</p>
+
+<h2 id="b39">Build 39 · December 2026</h2>
+<p>The build this guide described before. Ocean Live's update feed labels it
 “AutoKit while driving”. It is one feature, and it only matters when AutoKit, the CarPlay app, is installed:
 without AutoKit, nothing changes.</p>
 

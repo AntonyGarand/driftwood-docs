@@ -1,5 +1,5 @@
 <p class="lead">Settings is the third tab of the Apps space. It lists a <strong>Help</strong> entry and then
-31 groups, in the order below. Tap a group to open it; tap again to close it.</p>
+32 groups, in the order below. Tap a group to open it; tap again to close it.</p>
 <ul>
 <li>Groups that only make sense on the car are hidden on other devices.</li>
 <li>With Driftwood hardware, three more groups appear at the top: <strong>Screen</strong>, <strong>Driftwood link</strong> and
@@ -12,19 +12,19 @@
 <li><a href="#car-data">Car data</a></li><li><a href="#fault-code-descriptions">Fault code descriptions</a></li>
 <li><a href="#driver-display">Driver display</a></li><li><a href="#driftwood-while-driving">Driftwood while driving</a></li>
 <li><a href="#start-with-the-car">Start with the car</a></li><li><a href="#close-apps-in-the-background">Close apps in the background</a></li>
-<li><a href="#automatic-heated-seats">Automatic heated seats</a></li><li><a href="#car-buttons">Car buttons</a></li>
-<li><a href="#fisker-s-launcher">Fisker's launcher</a></li><li><a href="#charging">Charging</a></li>
-<li><a href="#tires">Tires</a></li><li><a href="#abrp-live-data">ABRP live data</a></li>
-<li><a href="#profiles">Profiles</a></li><li><a href="#theme">Theme</a></li>
-<li><a href="#motion-effects">Motion effects</a></li><li><a href="#road-view">Road view</a></li>
-<li><a href="#quick-settings">Quick settings</a></li><li><a href="#wi-fi">Wi-Fi</a></li>
-<li><a href="#driving-side">Driving side</a></li><li><a href="#dock-position">Dock position</a></li>
-<li><a href="#dock-tabs">Dock tabs</a></li><li><a href="#dock-shortcuts">Dock shortcuts</a></li>
-<li><a href="#12-v-battery">12 V battery</a></li><li><a href="#trips">Trips</a></li>
-<li><a href="#chargers">Chargers</a></li><li><a href="#voice">Voice</a></li>
-<li><a href="#copilot">Copilot</a></li><li><a href="#map">Map</a></li>
-<li><a href="#route-planner">Route planner</a></li><li><a href="#updates">Updates</a></li>
-<li><a href="#about">About</a></li>
+<li><a href="#automatic-heated-seats">Automatic heated seats</a></li><li><a href="#camping-mode">Camping mode</a></li>
+<li><a href="#car-buttons">Car buttons</a></li><li><a href="#fisker-s-launcher">Fisker's launcher</a></li>
+<li><a href="#charging">Charging</a></li><li><a href="#tires">Tires</a></li>
+<li><a href="#abrp-live-data">ABRP live data</a></li><li><a href="#profiles">Profiles</a></li>
+<li><a href="#theme">Theme</a></li><li><a href="#motion-effects">Motion effects</a></li>
+<li><a href="#road-view">Road view</a></li><li><a href="#quick-settings">Quick settings</a></li>
+<li><a href="#wi-fi">Wi-Fi</a></li><li><a href="#driving-side">Driving side</a></li>
+<li><a href="#dock-position">Dock position</a></li><li><a href="#dock-tabs">Dock tabs</a></li>
+<li><a href="#dock-shortcuts">Dock shortcuts</a></li><li><a href="#12-v-battery">12 V battery</a></li>
+<li><a href="#trips">Trips</a></li><li><a href="#chargers">Chargers</a></li>
+<li><a href="#voice">Voice</a></li><li><a href="#copilot">Copilot</a></li>
+<li><a href="#map">Map</a></li><li><a href="#route-planner">Route planner</a></li>
+<li><a href="#updates">Updates</a></li><li><a href="#about">About</a></li>
 </ol></nav>
 
 <h2 id="help">Help</h2>
@@ -60,7 +60,8 @@ likely causes and what to do. Driftwood does not read codes from the car.</p>
 drawing the driver display, the box switches back to the car's own cluster by itself. The driver display never shows video
 or other apps; only the reverse camera, in R.</dd>
 <dt>Which screen</dt><dd>Picked automatically, or one button per connected display.</dd>
-<dt>Units</dt><dd>Miles or Kilometres.</dd>
+<dt>Units</dt><dd>Miles or Kilometres. Until you choose, they follow the car's country, as in the
+<a href="#route-planner">Route planner</a>; a choice you made is kept.</dd>
 <dt>Directions on the car's driver display</dt><dd>Switch. Shows the next turn from Google Maps or Waze; Driftwood needs
 notification access (<em>Allow</em>) to read their directions. Turn-by-turn rows also show while a Driftwood trip is guiding.</dd>
 <dt>Warning lights</dt><dd>One switch per light. Lights you switch off here stay off on the driver display. Safety lights
@@ -127,7 +128,45 @@ not yet checked on the car, so choose Off or Same as driver if it is wrong).</dd
 </dl>
 {{/shot}}
 
-<h2 id="car-buttons">8. Car buttons</h2>
+<h2 id="camping-mode">8. Camping mode</h2>
+{{shot set-08-camping-mode}}
+<p>For resting or sleeping in the parked car. Started in Park on the car, Driftwood asks for climate AUTO once, keeps its
+screen awake and watches the battery. The first time, you read and agree to its terms before it starts. Below two short
+paragraphs that sum this up, the rows are:</p>
+<dl class="rows">
+<dt>Turn off at battery</dt><dd>With − and +: 20 % to begin with, 10 % at the lowest.</dd>
+<dt>Turn off after</dt><dd>With − and +: 10 h to begin with, 24 h at most.</dd>
+<dt>Screen off</dt><dd>Switch, on to begin with. The centre screen goes black after 30 seconds; a touch wakes it for
+30 seconds.</dd>
+<dt>Quiet</dt><dd>Switch, off to begin with. Mutes the car and Driftwood and turns the chimes and alerts down. The car's
+own safety warnings may still sound.</dd>
+<dt>Lights off</dt><dd>Switch, off to begin with. Ambient lighting off and the interior lamps on their shortest timer.</dd>
+<dt>Keep fresh air</dt><dd>Switch, on to begin with. Asks for outside air whenever the car recirculates. It doesn't
+measure the air: the screen advises keeping a window slightly open too.</dd>
+<dt>Dry mode</dt><dd>Off (to begin with), 10 min each hour, 20 min each hour, 30 min each hour or All the time: the A/C
+runs against fogged windows.</dd>
+<dt>Parking brake</dt><dd>A line with what the car reports about the parking brake (with the vehicle-data bridge).
+Without the bridge, a red line says so in its place, and Lights off, Keep fresh air and the Dry mode choices are
+greyed out.</dd>
+<dt>Start camping mode</dt><dd>Starts it, in Park, on the real car. In Demo the button answers “Camping mode needs the
+real car, not Demo”.</dd>
+</dl>
+{{/shot}}
+<p><strong>While it runs</strong>, a small chip at the top of every screen shows how long camping mode has been on, the
+battery used and the charge, with an <em>Off</em> button (see <a href="home-screen.html#prompts">the Home screen</a>).</p>
+<p><strong>How it ends.</strong> By itself when the car leaves Park, the battery reaches your minimum, the 12 V battery
+reads low, the time limit is over, the car starts powering down, or Driftwood loses its connection to the car; or when
+you turn it off (<em>Turn camping mode off</em>, or <em>Off</em> on the chip). The lights and sounds then go back to how
+they were; if something does not, Driftwood keeps trying and tells you. The climate stays on: turn it off yourself to
+save battery.</p>
+<p><strong>Know this before you use it.</strong> The car decides by itself when to power down, usually after about ten
+minutes, and Driftwood cannot stop that. Without the vehicle-data bridge only a limited mode runs: the screen goes dark
+and Driftwood falls silent, but nothing watches the battery and nothing on the car is changed. Camping mode and
+<a href="car.html#climate">Dog mode</a> cannot run together: each one refuses to start while the other is on (“Camping
+mode is on. End it first”, “Dog mode is on. End it first”). Try it in your driveway first, and never leave children or
+pets alone with it. The guide inside the app describes this group in its “Camping mode” section.</p>
+
+<h2 id="car-buttons">9. Car buttons</h2>
 {{shot set-08-car-buttons}}
 <p>Lets Driftwood use the car's own controls: the volume roller, the steering-wheel scroll wheels and pads, the rockers,
 and the temperature, fan and Home buttons under the climate display. The right wheel's cruise and drive mode buttons
@@ -162,14 +201,16 @@ car is in Park and the screen has stopped moving (at most two turns per start).<
 </dl>
 {{/shot}}
 
-<h2 id="fisker-s-launcher">9. Fisker's launcher</h2>
+<h2 id="fisker-s-launcher">10. Fisker's launcher</h2>
 {{shot set-09-fisker-s-launcher}}
 <p>Hides Fisker's own home app for this profile, so only Driftwood is left, or brings it back. Reversible: nothing on the
 screen's system changes. It needs the vehicle-data bridge, Park, and Driftwood as the home screen. A status line shows
 the current state.</p>
+<p>Below it, the group lists the two commands that do the same as its Remove and Bring back buttons, to run yourself over
+ADB or the bridge, each with a <em>Copy</em> button. The buttons themselves work as before.</p>
 {{/shot}}
 
-<h2 id="charging">10. Charging</h2>
+<h2 id="charging">11. Charging</h2>
 {{shot set-10-charging}}
 <p>Marked “Not yet tested in this car. Park only.” Needs the car and the vehicle-data bridge.</p>
 <dl class="rows">
@@ -179,18 +220,24 @@ the current state.</p>
 car's charge-cable code or its charge-plug lamp.</dd>
 <dt>Charging power limit</dt><dd>For information.</dd>
 </dl>
-<p>The same controls sit in the <a href="car.html#charging-card">Charging card</a> of the Battery tab.</p>
+<p>The same controls sit in the <a href="car.html#charging-card">Charging card</a> of the Battery tab. While the car
+reports that a software update is being installed, Driftwood refuses every change here and goes on showing the
+readings.</p>
 {{/shot}}
 
-<h2 id="tires">11. Tires</h2>
+<h2 id="tires">12. Tires</h2>
 {{shot set-11-tires}}
 <dl class="rows">
-<dt>Tire pressures</dt><dd>Front left, front right, rear left, rear right, and the calibration state.</dd>
-<dt>Reset tire pressures</dt><dd>Starts the car's calibration. Park only, with the bridge.</dd>
+<dt>Front left, Front right, Rear left, Rear right</dt><dd>The car's four tire warning lamps: “Off”, or “On” with
+a number. Needs the vehicle-data bridge.</dd>
+<dt>Calibration</dt><dd>The car's calibration state, as a code, with the code before it.</dd>
+<dt>Reset tire pressures</dt><dd>Starts the car's calibration. Park only, with the bridge. When the car's calibration
+state changes, Driftwood confirms it with “Calibration started”. While the car is installing a software update, the
+reset is refused.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="abrp-live-data">12. ABRP live data</h2>
+<h2 id="abrp-live-data">13. ABRP live data</h2>
 {{shot set-12-abrp-live-data}}
 <p>Sends the car's battery %, speed, position and power to A Better Routeplanner, so it plans with real data.</p>
 <dl class="rows">
@@ -200,7 +247,7 @@ car's charge-cable code or its charge-plug lamp.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="profiles">13. Profiles</h2>
+<h2 id="profiles">14. Profiles</h2>
 {{shot set-13-profiles}}
 <p>Adds, renames and manages drivers, and links them to an Ocean Live account. See <a href="profiles.html">Who's driving</a>.</p>
 <dl class="rows">
@@ -211,25 +258,35 @@ car's charge-cable code or its charge-plug lamp.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="theme">14. Theme</h2>
+<h2 id="theme">15. Theme</h2>
 {{shot set-14-theme}}
 <p>The whole look: background, cards, corners, dock, fonts and colours, applied at once. Driftwood is light by day and turns
 to the deep sea at night, with the map; the others are dark at every hour. Midnight is the calmest for night driving.</p>
 <dl class="rows">
 <dt>Classic</dt><dd>Driftwood, Ocean, Midnight, Aurora, Ember, Forest, …</dd>
 <dt>Fun</dt><dd>Synthwave, Terminal, Arcade, Night Sky, Blossom, Carbon, …</dd>
+<dt>Galaxy theme</dt><dd>The block that ends the group: <em>Off</em>, <em>On</em> or <em>Only on May 4</em> (selected to
+begin with). The Galaxy turns the whole look to deep space, with drifting stars and glowing accents. With
+<em>Only on May 4</em> it shows on May 4, and your own look comes back on May 5. While it shows, a <em>Not today</em>
+pill turns it off for the day, and so does picking any look above. On May 4, in Park, a full-screen “Happy May the 4th.”
+card opens once a year with <em>Let's go</em> and <em>Back to my theme</em>.</dd>
 </dl>
+<p>The 13 looks are unchanged; “✓ In use” marks the look you chose, also while the Galaxy shows. With the Galaxy look come
+a light-blue rim on Driftwood's climate strip, a blade-shaped light bar on the driver display and, in Park with
+<a href="#motion-effects">Motion effects</a> on, drifting stars and a short streak when you change tabs. This guide has no
+picture of the Galaxy look: it shows only on May 4 or after you choose <em>On</em>.</p>
 {{/shot}}
 
-<h2 id="motion-effects">15. Motion effects</h2>
+<h2 id="motion-effects">16. Motion effects</h2>
 {{shot set-15-motion-effects}}
 <dl class="rows">
 <dt>Moving background and animations</dt><dd>Off keeps Driftwood fastest on the car: the background, wheels, equalizer and
-art stay still. Screen changes still animate. Off by default.</dd>
+art stay still. Screen changes still animate. Off by default. With the <a href="#theme">Galaxy theme</a> showing, its
+drifting stars and the streak on a tab change also wait for Park.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="road-view">16. Road view</h2>
+<h2 id="road-view">17. Road view</h2>
 {{shot set-16-road-view}}
 <dl class="rows">
 <dt>Road view card on Home (Beta)</dt><dd>What driver assist sees around the car, as a card on Home. Read only. Needs the
@@ -237,7 +294,7 @@ vehicle-data bridge. The full view is in <a href="car.html#road">Car, Road</a>.<
 </dl>
 {{/shot}}
 
-<h2 id="quick-settings">17. Quick settings</h2>
+<h2 id="quick-settings">18. Quick settings</h2>
 {{shot set-17-quick-settings}}
 <dl class="rows">
 <dt>Swipe down for quick settings</dt><dd>Pull down from the very top of the screen for the <a href="quick-settings.html">quick settings</a> sheet.</dd>
@@ -245,7 +302,7 @@ vehicle-data bridge. The full view is in <a href="car.html#road">Car, Road</a>.<
 </dl>
 {{/shot}}
 
-<h2 id="wi-fi">18. Wi-Fi</h2>
+<h2 id="wi-fi">19. Wi-Fi</h2>
 {{shot set-18-wi-fi}}
 <dl class="rows">
 <dt>Wi-Fi</dt><dd>Switch, and the network you are connected to. Use your phone's hotspot or home Wi-Fi: pick the network,
@@ -255,7 +312,7 @@ greyed while a connection attempt runs.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="driving-side">19. Driving side</h2>
+<h2 id="driving-side">20. Driving side</h2>
 {{shot set-19-driving-side}}
 <dl class="rows">
 <dt>Left-hand drive / Right-hand drive</dt><dd>The dock, floating buttons and climate controls move to the driver's side.</dd>
@@ -263,14 +320,14 @@ greyed while a connection attempt runs.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="dock-position">20. Dock position</h2>
+<h2 id="dock-position">21. Dock position</h2>
 {{shot set-20-dock-position}}
 <dl class="rows">
 <dt>Slider</dt><dd>Moves the dock up or down until it sits just above the climate buttons. On the car only.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="dock-tabs">21. Dock tabs</h2>
+<h2 id="dock-tabs">22. Dock tabs</h2>
 {{shot set-21-dock-tabs}}
 <dl class="rows">
 <dt>One switch per page</dt><dd>Drive · Charge, Route, Navigate; Media · Listen, Watch; Car · Controls, Battery, Climate, Road;
@@ -278,7 +335,7 @@ Apps · Apps, Store. Home and Settings can't be hidden.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="dock-shortcuts">22. Dock shortcuts</h2>
+<h2 id="dock-shortcuts">23. Dock shortcuts</h2>
 {{shot set-22-dock-shortcuts}}
 <dl class="rows">
 <dt>Climate strip on the dock too</dt><dd>Climate, AUTO, defrost and the shortcuts at the foot of the dock.</dd>
@@ -288,7 +345,7 @@ Apps · Apps, Store. Home and Settings can't be hidden.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="12-v-battery">23. 12 V battery</h2>
+<h2 id="12-v-battery">24. 12 V battery</h2>
 {{shot set-23-12-v-battery}}
 <dl class="rows">
 <dt>12 V battery alerts</dt><dd>A message and a highlighted card on Home when the 12 V battery's grade gets worse. The guard keeps
@@ -296,7 +353,7 @@ watching either way (<a href="car.html#details">Battery, Details</a>).</dd>
 </dl>
 {{/shot}}
 
-<h2 id="trips">24. Trips</h2>
+<h2 id="trips">25. Trips</h2>
 {{shot set-24-trips}}
 <dl class="rows">
 <dt>Price per kWh</dt><dd>Used for the cost of trips and charging sessions in <a href="car.html#history">Battery, History</a>.</dd>
@@ -304,7 +361,7 @@ watching either way (<a href="car.html#details">Battery, Details</a>).</dd>
 </dl>
 {{/shot}}
 
-<h2 id="chargers">25. Chargers</h2>
+<h2 id="chargers">26. Chargers</h2>
 {{shot set-25-chargers}}
 <dl class="rows">
 <dt>Open Charge Map key</dt><dd>Optional. With a free Open Charge Map API key, the <a href="drive.html#charge">Charge tab</a>
@@ -312,7 +369,7 @@ also shows which chargers are working. <em>Save</em> stores it.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="voice">26. Voice</h2>
+<h2 id="voice">27. Voice</h2>
 {{shot set-26-voice}}
 <dl class="rows">
 <dt>Voice commands</dt><dd>Tap the mic and say what you want; nothing listens until you tap. Recognised on the car; nothing is sent anywhere.</dd>
@@ -332,7 +389,7 @@ answers “Video, games and browsers open in Park.”</dd>
 </dl>
 {{/shot}}
 
-<h2 id="copilot">27. Copilot</h2>
+<h2 id="copilot">28. Copilot</h2>
 {{shot set-27-copilot}}
 <p>Ask Driftwood questions in your own words, for example “find a fast charger on my way that has coffee” or “why is my range
 lower today?”. Tap the mic and ask. It needs the voice model, the internet and an Ocean Live sign-in (a code sent by email,
@@ -345,7 +402,7 @@ Claude (Anthropic) and OpenStreetMap routing. Read it on the screen before turni
 <p>The copilot can look things up and start navigation. It never controls the car.</p>
 {{/shot}}
 
-<h2 id="map">28. Map</h2>
+<h2 id="map">29. Map</h2>
 {{shot set-28-map}}
 <dl class="rows">
 <dt>Map colours</dt><dd>Auto, Day or Night. Auto shows the light map by day and the dark map at night, from sunrise and sunset
@@ -353,7 +410,7 @@ where the car is (or 7 am to 7 pm before there's a position). The open map switc
 </dl>
 {{/shot}}
 
-<h2 id="route-planner">29. Route planner</h2>
+<h2 id="route-planner">30. Route planner</h2>
 {{shot set-29-route-planner}}
 <p>Driftwood learns this car's consumption from your drives (speed, temperature, wind, hills) and predicts the charge you'll
 arrive with. The plan is made on the car.</p>
@@ -362,11 +419,13 @@ arrive with. The plan is made on the car.</p>
 <dt>Reach each charging stop with</dt><dd>5 to 20 %.</dd>
 <dt>Chargers to plan with</dt><dd>50, 100 or 150 kW and up.</dd>
 <dt>Plan for consumption</dt><dd>Average, Careful or Very careful.</dd>
-<dt>Units</dt><dd>Miles or Kilometres.</dd>
+<dt>Units</dt><dd>Miles or Kilometres, for all of Driftwood and its spoken replies. Until you choose, they follow the
+car's country: Miles in the United States, the United Kingdom and the other mile countries, Kilometres everywhere else.
+A choice you made is kept.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="updates">30. Updates</h2>
+<h2 id="updates">31. Updates</h2>
 {{shot set-30-updates}}
 <dl class="rows">
 <dt>Install updates by themselves</dt><dd>Firmware and the Driftwood app install in Park (for the Driftwood app, tap Install on
@@ -381,13 +440,16 @@ appears as a card with its version and a release note.</dd>
 </dl>
 {{/shot}}
 
-<h2 id="about">31. About</h2>
+<h2 id="about">32. About</h2>
 {{shot set-31-about}}
 <dl class="rows">
-<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 39) and the note that Driftwood is the new name of Nova.</dd>
+<dt>Driftwood app</dt><dd>The version (here 2.0.0, build 44) and the note that Driftwood is the new name of Nova.</dd>
 <dt>Credits</dt><dd>The car drawing, the fonts and the BatteryBuddy dashboard.</dd>
 <dt>Show the tour again</dt><dd>Replays the <a href="first-start.html#tour">first-start tour</a>.</dd>
-<dt>Drive check</dt><dd>Opens the <a href="first-start.html#drive-check">Drive check</a> (Driftwood and CoastPlay while driving).</dd>
+<dt>Drive check</dt><dd>Opens the <a href="first-start.html#drive-check">Drive check</a> (Driftwood and CoastPlay while driving).
+It also notes when the car starts and stops installing a software update: in between, Driftwood refuses every change to
+the car (climate, volume, brightness, ambient lighting, charging, the tire reset, the camera views) and keeps
+reading.</dd>
 <dt>Developer options</dt><dd>Switch: “ADB tools, car checks, tests and uploads”. Adds the
 <a href="developer.html">developer groups</a> to the list. For advanced users.</dd>
 </dl>

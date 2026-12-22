@@ -11,8 +11,11 @@ tap the car for the battery, drag to turn it. A low tyre is highlighted.</li>
 <li>A <strong>climate card</strong> with the climate strip's buttons (with the bridge).</li>
 <li>A <strong>battery box</strong> with a battery summary, including the 12 V battery.</li>
 <li>A <strong>windows and doors</strong> card with the state of each window and door (with the bridge).</li>
-<li>The health list: 12 V battery, gear, car on or off, high-voltage % and temperature, tires, doors and Driftwood's version.</li>
+<li>The health list: 12 V battery, gear, car on or off, high-voltage % and temperature, tires, doors, where the car data
+comes from and Driftwood's version. When the gear is not read, it shows <em>Unknown</em> in grey.</li>
 </ul>
+<p>On a car with the vehicle-data bridge, Driftwood takes the gear from the car's own gear signal, and every “Park only”
+rule in this guide follows it; a “Park” reading is not believed while the car is moving.</p>
 <p><strong>Steering wheel card</strong> (marked “Not yet tested in the car”): in Park, with the bridge,
 tap <em>Adjust</em>, move the column with the left scroll wheel on the steering wheel, then tap <em>Done</em>.
 Adjustment ends by itself after 60 s or when the car leaves Park.</p>
@@ -35,7 +38,8 @@ charge-cable code or its charge-plug lamp.</p>
 − and +, and the <strong>Charge rate</strong> row (8 A, 16 A or 32 A).</li>
 </ul>
 <p>The values need the vehicle-data bridge; the controls work in Park. They are the same controls as in
-<a href="settings.html#charging">Settings → Charging</a>. The Dashboard, Details and History views start below the card.</p>
+<a href="settings.html#charging">Settings → Charging</a>. While the car reports that a software update is being
+installed, Start/Stop charging, the charge limit and the charge rate are refused; the values go on showing. The Dashboard, Details and History views start below the card.</p>
 {{/shot}}
 
 {{shot tab-battery}}
@@ -89,7 +93,8 @@ Feet and windshield, Windshield). <em>Climate · from the car</em> lists the sta
 Applying a profile sets the climate; the seat is never moved.</li>
 <li><strong>Dog mode</strong> (Park only): keeps a calm full-screen message on the screens while a pet waits in the car,
 with the set and outside temperature, climate state, battery and time left alone. It warns if the climate is off
-or the battery is low.</li>
+or the battery is low. Dog mode and <a href="settings.html#camping-mode">camping mode</a> cannot run together: the tile
+answers “Camping mode is on. End it first” while camping mode runs.</li>
 </ul>
 {{/shot}}
 
@@ -98,7 +103,9 @@ or the battery is low.</li>
 <p>Road view shows what driver assist sees: lanes, vehicles with their brake lights, road works and your cruise gap.
 It is read only, for information only, and needs the vehicle-data bridge.</p>
 <p>The car only shares a few vehicles, mostly ahead of you in your direction, and they show best with adaptive cruise on.
-Long-press the title to see raw values and record three minutes. A small Road card can also go on Home
+Long-press the title to see raw values and record three minutes.
+Driftwood reads the car's driver-assist values four times a second and drops fewer objects than before. When everything
+the car reports is standing beside the road, the page says “Only objects beside the road right now”. A small Road card can also go on Home
 (<a href="settings.html#road-view">Settings → Road view</a>).</p>
 {{/shot}}
 

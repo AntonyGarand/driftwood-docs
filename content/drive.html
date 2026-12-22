@@ -13,11 +13,14 @@ the tab shows “Sign in to Ocean Live (Settings, Copilot) to use navigation” 
 places shows both side by side.</li>
 <li><strong>Fastest or Eco</strong>: a route preview with both choices. Eco keeps to a lower top speed. The Eco choice
 appears only when the eco route takes at most 10 minutes, or 20 % of the fastest time, longer than the fastest one.</li>
-<li><strong>Arrival battery</strong>: a warning when you would arrive below your reserve, and charging stops added to the route.</li>
+<li><strong>Arrival battery</strong>: a warning when you would arrive below your reserve, and charging stops added to the
+route, chosen from the same fast-charging networks as the <a href="#route">Route</a> tab.</li>
 <li><strong>Turn-by-turn</strong>: a map with a next-turn banner, lanes, speed limit and arrival strip. It keeps guiding
 when you leave the tab, and lists the upcoming turns if the map can't start. Directions can also show on the driver display.</li>
 <li><strong>Map colours</strong> in your theme's colours: Auto, Day or Night (<a href="settings.html#map">Settings → Map</a>).</li>
 </ul>
+<p>When the signed-in tab loads its map, Driftwood asks Ocean Live which map styles it offers. That request carries the
+car's last known position rounded to a whole degree (a region, not a street); nothing is sent when you are signed out.</p>
 {{/shot}}
 
 <h3 id="phone-trips">Trips sent from your phone</h3>
@@ -35,7 +38,9 @@ checked or sent, so the emulator picture cannot show it.</p>
 then tap <strong>Search</strong>. The trip plan shows:</p>
 <ul>
 <li>battery on arrival, time and distance;</li>
-<li>numbered charging stops and a battery strip along the route;</li>
+<li>numbered charging stops and a battery strip along the route. The stops are chosen among the fast-charging networks
+Driftwood recognises, 16 more of them since build 44, all European (Ionity, Fastned, Allego, EnBW, Instavolt, Gridserve,
+Electra, Osprey and others); Tesla Superchargers in Europe are no longer left out;</li>
 <li>if the trip can't be done, why, with a <strong>Find a fast charger</strong> button.</li>
 </ul>
 <p><strong>Navigate</strong> opens your maps app; star a Recent place to keep it as a favourite. Driftwood learns this
