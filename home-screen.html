@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Home screen | Driftwood user guide</title>
-<meta name="description" content="The top bar, the Home cards and the floating buttons. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
+<meta name="description" content="The top bar, the Home cards and the floating buttons. Unofficial, community-made guide to Driftwood 2.3.1 (build 53) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
+<span class="badge">Unofficial · Driftwood 2.3.1 (build 53)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html" aria-current="page"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -24,7 +24,7 @@
 <h1>The Home screen</h1>
 <p class="lead">Home is the first space in the dock and the screen the car starts on once Driftwood is the home screen.</p>
 
-<div class="pair"><figure class="shot" id="shot-home"><a class="zoom" href="images/home.webp"><img src="images/home.webp" alt="The Home tab greets the driver and shows the car&#x27;s charge and range, a music card and quick shortcuts." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Home tab greets the driver and shows the car&#x27;s charge and range, a music card and quick shortcuts.<span class="emu"><span class="emu-label">Emulator:</span> The &quot;Demo car&quot; chip and the 12.7 V reading are sample values from the emulator.</span></figcaption></figure><div class="pair-text"><h2 id="top-bar">The top bar</h2>
+<div class="pair"><figure class="shot" id="shot-home"><a class="zoom" href="images/home.webp"><img src="images/home.webp" alt="The Home tab greets you, shows the battery and range, a music card and four quick tiles for Climate, Charge, Apps and Home." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Home tab greets you, shows the battery and range, a music card and four quick tiles for Climate, Charge, Apps and Home.<span class="emu"><span class="emu-label">Emulator:</span> The &quot;Demo car&quot; chip and the 12.7 V reading are sample values from the emulator.</span></figcaption></figure><div class="pair-text"><h2 id="top-bar">The top bar</h2>
 <p>The top bar appears on every screen. From left to right after the Driftwood name:</p>
 <ul>
 <li><strong>Connection dot</strong>: pulses when Driftwood is connected to the car, and turns amber when it is not.</li>
@@ -41,10 +41,13 @@
 (“Where to today? Search in Park, or just ask Driftwood.”).</li>
 <li><strong>Battery card</strong>: a ring with the charge in percent, the range, a status line such as
 “Ready · parked”, and the 12 V battery's state. The ring turns green while charging, and the range shows “≈” when it is estimated.</li>
-<li><strong>Music card</strong> (Now playing): title, artist, cover art and play controls. Until you give
-access, it asks you to <em>Allow</em> Driftwood to see what's playing.</li>
+<li><strong>Music card</strong> (Now playing): title, artist, cover art and play controls, following the app that is
+really playing. Until you give access, it says “Allow notification access to see what's playing”, with
+<em>Allow</em>.</li>
 <li><strong>Quick tiles</strong>: up to four tiles chosen by what is relevant at the time. The picture shows
-Climate (A/C and defrost), Charge (Chargers near you), Apps (Everything installed) and Home (Save Home in Drive).</li>
+Climate (A/C and defrost), Charge (Chargers near you), Apps (Everything installed) and Home (Save Home in Drive).
+The tiles follow the tabs shown in the dock: the Climate tile only while Climate or Car is shown, the Battery tile only
+while Battery or Car is shown; a tile whose tab is hidden is not drawn.</li>
 </ul>
 <p>The feature list also names these Home cards, which the emulator picture does not show:</p>
 <ul>
@@ -77,10 +80,13 @@ While CoastPlay is installed, a <strong>Swap</strong> button switches between Dr
 <h2 id="prompts">Cards that appear on their own</h2>
 <ul>
 <li><strong>Who's driving?</strong> when Driftwood starts or the car wakes, if the car has more than one driver.</li>
-<li>An <strong>update card</strong> floating over every tab while an update downloads, is checked, waits for Park and installs.</li>
+<li>An <strong>update card</strong> floating over every tab while an update downloads, is checked, waits for Park and
+installs. An update is downloaded only when the car has room for it (see <a href="settings.html#updates">Settings →
+Updates</a>).</li>
 <li>A <strong>12 V alert</strong>: a message, and the 12 V card highlighted on Home, when the 12 V grade gets worse.</li>
 <li>A small <strong>hint</strong> to make Driftwood the home screen.</li>
-<li>“Driftwood restarted after repeated crashes – some features paused” after repeated crashes.</li>
+<li>“Driftwood restarted after repeated crashes – some features paused” after repeated crashes. In this safe start, a
+video app, game, photo viewer or browser is covered with a plain black screen saying “Covered while driving”.</li>
 <li>The <strong>camping chip</strong>: while <a href="settings.html#camping-mode">camping mode</a> runs, a small chip
 at the top of every screen shows how long it has been on, the battery used and the charge, with an <em>Off</em> button.
 When camping mode ends, the same chip says why, with an <em>OK</em> button.</li>
@@ -90,7 +96,7 @@ When camping mode ends, the same chip says why, with an <em>OK</em> button.</li>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.3.1 (build 53). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What&#x27;s new in Driftwood | Driftwood user guide</title>
-<meta name="description" content="What changed between Driftwood builds: builds 44, 39, 38 and 30. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
+<meta name="description" content="What changed between Driftwood builds: builds 53, 44, 39, 38 and 30. Unofficial, community-made guide to Driftwood 2.3.1 (build 53) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
+<span class="badge">Unofficial · Driftwood 2.3.1 (build 53)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html" aria-current="page"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -25,13 +25,244 @@
 <p class="lead">What changed between Driftwood builds, written for owners. Ocean Live publishes new builds to the car's
 update feed and Driftwood updates itself (Settings → Updates). The version on your car is shown in Settings → About.</p>
 
+<h2 id="b53">Build 53 · December 2026</h2>
+<p>Ocean Live's update feed labels it “Works with the ADB port” (the label may be cut short in the feed). Builds 45 to 53
+arrived after build 44, and this guide has no separate notes for them: the list below is the whole difference between
+build 44 and build 53. A newer build, 57, was already published when this guide was updated; it is not described here
+yet. This is a large update: almost every part of the app changed.</p>
+
+<h3 id="b53-bridge">Setting the car up without the car's debug service</h3>
+<div class="pair"><figure class="shot" id="shot-tour-03"><a class="zoom" href="images/tour-03.webp"><img src="images/tour-03.webp" alt="The Setting up step explains that Driftwood grants itself permissions and shows the status of the car data bridge and permissions." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Setting up step explains that Driftwood grants itself permissions and shows the status of the car data bridge and permissions.<span class="emu"><span class="emu-label">Emulator:</span> The “Car data bridge” check reads “On” and has no Set up button because the emulator&#x27;s simulator already answers the bridge; on a car without the bridge the step shows the button.</span></figcaption></figure><div class="pair-text"><p>The third step of the first-start tour, <strong>Setting up</strong>, has a second check called
+<strong>Car data bridge</strong>, with a <strong>Set up</strong> button. The tour says: “If a permission won't stick, tap
+"Set up" on the car data bridge: it's one small install that lets Driftwood set these reliably and powers the live car
+data (temperature, charging and more). You tap Install once, come back, then "Set up" again.”</p></div></div>
+<ul>
+<li><strong>What it does.</strong> With the bridge installed, Driftwood asks it for the permissions it needs and uses the
+car's debug service only as a second way. A car that has the bridge does not need to open that service to finish its
+set-up. After the permissions are granted, Driftwood restarts only when it really needs to, and no longer after every
+update.</li>
+<li><strong>It keeps itself up to date.</strong> From time to time, while the car is in Park, Driftwood asks Ocean Live
+whether a newer bridge exists; if there is one, Android's install screen, titled “Car data bridge”, asks you to confirm.</li>
+<li>The guide inside the app still says in one place that the bridge is installed remotely.</li>
+</ul>
+<p>Details: <a href="first-start.html#tour-03">First start: the tour</a> and
+<a href="settings.html#car-data">Settings: Car data</a>.</p>
+
+<h3 id="b53-remote">Remote access is behind Developer options</h3>
+<ul>
+<li><strong>One switch for everything that opens the car to a computer.</strong> Switching <strong>Developer
+options</strong> (Settings → About) off ends remote diagnostics, “ADB to my computer”, “Reconnect automatically”, the
+Wi-Fi bridge and the test dashcam; switching it on resumes what is still switched on. While it is on, About shows a
+warning line naming what is running, ending “Switching Developer options off ends it.”</li>
+<li><strong>Time limits count from the moment you switch a tool on</strong>, no longer from every Driftwood start:
+“ADB to my computer” lasts 2 hours and only on the Wi-Fi it was switched on on; remote diagnostics lasts 4 hours.</li>
+<li><strong>“Reconnect automatically” is off after the update.</strong> Earlier builds switched it on by themselves. Its
+page says “An update switched this off. Switch it on again if you still want it.”</li>
+<li><strong>Remote diagnostics</strong> (for testers) has a second switch, <strong>Let it change car settings, too</strong>.
+With it off, Ocean Live can run checks but cannot change the car's data. Shell commands run only in Park, a command
+queued more than 10 minutes earlier is refused, and every command is shown on the screen.</li>
+<li><strong>Reports are cleaned before they leave the car:</strong> identifiers such as e-mail addresses, serial numbers
+and most of each network address are removed first. The network check no longer uploads by itself: run it, then tap
+<strong>Send result to Ocean Live</strong> if you want to. The App library page hides its Library ID behind a
+<strong>Show full ID</strong> button.</li>
+</ul>
+<p>Details: <a href="developer.html#remote-diagnostics">Developer tools: Remote diagnostics</a>,
+<a href="developer.html#adb-to-my-computer">ADB to my computer</a>,
+<a href="developer.html#network-check">Network check</a>,
+<a href="developer.html#app-library">App library</a> and
+<a href="settings.html#about">Settings: About</a>.</p>
+
+<h3 id="b53-cameras">Live cameras (new)</h3>
+<ul>
+<li>A new full-screen page shows the car's cameras as a live picture on a black background, with four buttons:
+<strong>Left</strong>, <strong>Surround</strong>, <strong>Right</strong> and <strong>Rear</strong>. A view opens below
+14 km/h and closes above 16 km/h; in Reverse the page closes at once. <strong>Close</strong> ends it.</li>
+<li>You reach it from a new <strong>Cameras</strong> card on the Car tab (<strong>Open cameras</strong>) or from a new
+<strong>Cameras</strong> shortcut in the dock's shortcut strip. It needs the vehicle-data bridge on the car.</li>
+<li><strong>Camera test</strong>, on the page and in Park only, asks the car for the left view and lists what went
+wrong, if something did.</li>
+<li>A left or right view opened on this page now stays on while the car rolls slowly; a view opened from the older
+shortcuts still closes as soon as the car leaves Park.</li>
+<li>The guide inside the app does not mention the cameras.</li>
+</ul>
+<p>Details: <a href="car.html#controls">Car: Controls</a> and
+<a href="dock.html#shortcut-choices">Dock: shortcuts you can choose</a>.</p>
+
+<h3 id="b53-settings">Settings</h3>
+<div class="pair"><figure class="shot" id="shot-set-19-media"><a class="zoom" href="images/set-19-media.webp"><img src="images/set-19-media.webp" alt="The Media group has one switch, Look up cover art online, which fetches cover art for songs that come without a picture." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Media group has one switch, Look up cover art online, which fetches cover art for songs that come without a picture.</figcaption></figure><div class="pair-text"><p><strong>Media</strong> is a new group, between Quick settings and Wi-Fi, with one switch: <strong>Look up cover art
+online</strong>, on to begin with. With it on, Driftwood sends the artist and title of a song that has no picture of its
+own to Apple's music search to find a cover, and nothing else; switch it off to stop that. Earlier builds always did
+this.</p></div></div>
+<ul>
+<li><strong>ABRP live data</strong> has a second switch, <strong>Send the position too</strong>: “Where the car is, so
+ABRP can follow the trip. Off: ABRP gets the battery and the rest, not the position.” It is off for a car that never
+used the live data, and stays on for a car that did. The first line of the group now lists everything that is sent.</li>
+<li><strong>Driver display</strong> on the car's centre screen is now always the group for the car's own driver display,
+with a new row <strong>Google Maps and Waze</strong>: allow it, and Driftwood's voice stays quiet while one of those
+apps guides you.</li>
+<li><strong>Wi-Fi</strong> says how a join ended (“Connected to &lt;network&gt;.” or “Couldn't join &lt;network&gt;. Check the
+password and try again.”), warns you before joining an open network that has the name of a saved one with a password,
+shows “Switching on…” or “Switching off…” while the radio changes, and lists an open and a secured network with the
+same name as two rows.</li>
+<li><strong>Copilot</strong> shows the account you are signed in with even while the copilot is switched off, and has a
+new switch, <strong>Trips from your phone</strong> (on to begin with). Signing out now also tells Ocean Live's server.</li>
+<li><strong>Profiles</strong>: the delete button of a driver, “Tap again to delete &lt;name&gt;”, goes back to
+<strong>Delete</strong> by itself after 5 seconds.</li>
+<li><strong>Fisker's launcher</strong> can now read “Fisker's launcher: disabled (Android's app settings can enable
+it)”: Fisker's app is then switched off in Android's own settings, and Driftwood's dock offers none of the shortcuts
+that need it.</li>
+</ul>
+<p>Details: <a href="settings.html#media">Settings: Media</a>,
+<a href="settings.html#abrp-live-data">ABRP live data</a>,
+<a href="settings.html#driver-display">Driver display</a>,
+<a href="settings.html#wi-fi">Wi-Fi</a>, <a href="settings.html#copilot">Copilot</a>,
+<a href="settings.html#profiles">Profiles</a> and
+<a href="settings.html#fisker-s-launcher">Fisker's launcher</a>.</p>
+
+<h3 id="b53-steering">The Steering wheel card moves the wheel itself</h3>
+<ul>
+<li>On the Car tab, in Park and with the vehicle-data bridge: tap <strong>Adjust</strong>, then hold <strong>Up</strong>,
+<strong>Down</strong>, <strong>In</strong> or <strong>Out</strong>. It stops when you let go, and at the latest after
+8 seconds. The car's own left scroll wheel and left pad move it too while a session is running. The card says “Hold a
+button to move the wheel. It stops when you let go.”</li>
+<li>A session ends after 60 seconds without use, when the car leaves Park or when you leave the page. The steering
+column can now only be moved from this card.</li>
+<li>The card still says: “Moves the steering wheel up, down, in and out. Park only. New: so far only Up has been seen
+working in a car.”</li>
+</ul>
+<p>Details: <a href="car.html#controls">Car: Controls</a>.</p>
+
+<h3 id="b53-driving">Which apps open while driving</h3>
+<ul>
+<li><strong>“Park” now means that the car itself reports P.</strong> With the Demo car selected as the car-data source
+on a real car, its sample gear no longer counts as Park for the rule about video apps, games, photo viewers and
+browsers.</li>
+<li>Every way of opening an app — the Apps grid, the Store's Open button, the Watch tab, the Media chips, Send to car
+and the Battery tab's dashboard — checks the rule again when you tap, and answers “Video, games and browsers open in
+Park.” or, when the gear cannot be read, “… Driftwood can't read the car's gear now, so it can't tell the car is
+parked.” An app that cannot be started answers “Couldn't open &lt;App&gt;.” A notification in the quick settings sheet
+follows the same rule.</li>
+<li><strong>Hidden tabs stay hidden.</strong> With the Store tab switched off in Settings → Dock tabs, the Apps tab shows
+a card “Store is hidden” / “Tap to show”. The dock's Climate key opens the Climate tab, or the Car tab, and says “Switch
+on Climate or Car in Settings, Dock tabs” when both are hidden. Home's quick tiles follow the tabs that are shown.</li>
+</ul>
+<p>Details: <a href="apps.html#driving">Apps: what opens while driving</a>,
+<a href="apps.html#shortcuts">Apps: shortcuts</a>, <a href="day-one.html#dock-tabs">Day one: Dock tabs</a> and
+<a href="quick-settings.html#sheet">Quick settings</a>.</p>
+
+<h3 id="b53-nav">Navigate, Route and Charge</h3>
+<ul>
+<li><strong>Trips from your phone</strong>: when the route cannot be planned, Driftwood keeps trying for up to 10
+minutes. <strong>Undo</strong> on the “New trip from your phone” pill puts your previous trip back exactly as it was.</li>
+<li><strong>The map keeps trying</strong> by itself when its style cannot be downloaded; until it works, guidance uses
+the turn list.</li>
+<li><strong>Route:</strong> every place under <strong>Recent</strong> has a small ✕ to remove it, and
+<strong>Clear recents</strong> under the list asks for a second tap.</li>
+<li><strong>Charge</strong> lists chargers from a much wider search and no longer silently leaves out dense areas. A
+site counts as fast only when its data says which plugs it has. <strong>Navigate</strong> on a charger opens the maps
+app in Park only (“That maps app only opens in Park.”).</li>
+<li><strong>Signed out</strong>, the Navigate tab can show where the car is.</li>
+</ul>
+<p>Details: <a href="drive.html#phone-trips">Drive: trips from your phone</a>,
+<a href="drive.html#navigate">Drive: Navigate</a>, <a href="drive.html#route">Drive: Route</a> and
+<a href="drive.html#charge">Drive: Charge</a>.</p>
+
+<h3 id="b53-media">Media, Bluetooth and Send to car</h3>
+<ul>
+<li>The Listen tab and the Home card follow the app that is really playing. Under “Nothing playing” the line now reads
+“Allow notification access to see what's playing”. Lyrics that cannot be fetched are tried again (“Couldn't get the
+words. Trying again…”).</li>
+<li><strong>Bluetooth:</strong> Driftwood now finds the phone's audio by itself and keeps trying for several minutes;
+when the audio goes it says “Bluetooth audio disconnected” and starts again. A newly paired device is connected only if
+it can play audio.</li>
+<li><strong>Send to car over the car's Wi-Fi</strong>: the code works for one phone. A second phone sees “This code is
+in use” — “Another phone is using this code. On the car, tap New code and scan it with this phone.” The card now says
+that this Wi-Fi link isn't encrypted, so don't use it on public Wi-Fi.</li>
+<li><strong>Pair a phone</strong> shows a check code: “Approve only if the phone shows this same check code:”. Pairing
+survives a lost connection. Apps, photos, films and web pages you received wait for Park (“Open in Park”).</li>
+</ul>
+<p>Details: <a href="media.html#listen">Media: Listen</a>, <a href="media.html#bluetooth">Media: Bluetooth</a> and
+<a href="apps.html#send-to-car">Apps: Send to car</a>.</p>
+
+<h3 id="b53-store">Store and updates</h3>
+<ul>
+<li><strong>The Store</strong> loads with two lines, “Loading the store…” and “Loading your library…”, and its
+<strong>Refresh</strong> button stays grey while the lists load. Updates lists each app once.</li>
+<li><strong>Installs are checked</strong> before Android's install screen opens: the downloaded file must be the app the
+list named and match the checksum the list gives; otherwise it is deleted and the row says so.</li>
+<li><strong>Updates</strong>: a download starts only when the storage has room for it; otherwise the card says “Not
+downloaded: not enough free space in the car”. A stalled install ends with its reason, and a download that went missing
+is fetched again.</li>
+</ul>
+<p>Details: <a href="apps.html#store">Apps: the Store</a>, <a href="apps.html#store-updates">Store: Updates</a> and
+<a href="settings.html#updates">Settings: Updates</a>.</p>
+
+<h3 id="b53-car">Battery, Car, driver display and Road</h3>
+<ul>
+<li><strong>Battery → Dashboard:</strong> the theme choice “Automatic (light by day and dark at night, together with the
+map in Navigate)” now follows the map's day-or-night as well as the headlights. The Actions card no longer has “Hide
+dashboard” or “Exit”. The “Regen” tile resets the trip too (“Trip and regen counters reset”). The dashboard's climate
+screen fills the whole dashboard, and its internet radio reconnects by itself.</li>
+<li><strong>Battery → Details</strong> shows the odometer and the speed in your units, and the “Updated” row counts up
+in seconds, minutes, hours and days.</li>
+<li><strong>Settings → Charging</strong> and the Battery tab's Charging card: the line under “Charge rate” and “Charge
+limit” gives way to the reason the buttons are off.</li>
+<li><strong>Car tab:</strong> the Climate card's A/C and defrost buttons now set the climate directly when Fisker's own
+bar is not on the climate strip. The Health list's odometer follows your units, and tires show “–” when the car reports
+nothing.</li>
+<li><strong>Driver display:</strong> the turn arrows follow the Motion effects setting, and a power figure that is
+really the charge rate is no longer drawn while driving. CoastPlay's directions hold Driftwood's back for 10 minutes
+at most.</li>
+<li><strong>Road (beta)</strong> labels the vehicle ahead in your units (feet and mph with Miles).</li>
+</ul>
+<p>Details: <a href="car.html#battery">Car: Battery</a>, <a href="car.html#dashboard">Battery: Dashboard</a>,
+<a href="car.html#details">Battery: Details</a>, <a href="car.html#controls">Car: Controls</a>,
+<a href="car.html#road">Car: Road (Beta)</a> and
+<a href="settings.html#charging">Settings: Charging</a>.</p>
+
+<h3 id="b53-hardware">OBD adapter, Driftwood Box and AI boxes</h3>
+<ul>
+<li><strong>OBD adapter</strong> (Settings → Car data): “Find adapters” stops by itself after a minute; an adapter that
+stops answering ends the session (“The adapter stopped answering.”). The last battery percentage is kept for a while
+when the adapter is out of reach. The survey never reads the car's keys; before you send a survey report, the screen
+says what it contains (the raw values, the control units' names and the Driftwood version) and that the VIN, serial
+numbers and keys are taken out first.</li>
+<li><strong>Driftwood Box:</strong> the link to the Box tolerates a short silence, a firmware update that loses the Box
+says so, and a Box left in its boot mode is asked to start its firmware again.</li>
+<li><strong>AI boxes (Driftwood Link):</strong> before a car may see and control an AI box, the box asks “Show and
+control this box?” with <strong>Allow</strong> and <strong>Block</strong>; without an answer for 60 seconds the car is
+not allowed. The box's Settings group <strong>Show on the car's screen</strong> carries the warning “Only on your own
+Wi-Fi: the picture isn't encrypted.” On the car, the Wi-Fi page lets you pick your box and reconnects by itself.</li>
+</ul>
+<p>Details: <a href="settings.html#car-data">Settings: Car data</a>,
+<a href="media.html#watch">Media: Watch</a> and
+<a href="developer.html#stream-test">Developer tools: Stream test</a>.</p>
+
+<h3 id="b53-rest">Everything else</h3>
+<ul>
+<li>Settings → Dashcam (test) has a button <strong>Delete the loop</strong> that deletes the loop's clips in one tap
+without asking (“The loop's clips are deleted. Saved clips are kept.”).</li>
+<li>Dog mode survives a lost gear reading for 90 seconds (“Gear reading missing”) instead of ending at once. Camping
+mode itself is unchanged.</li>
+<li><strong>Quick settings:</strong> the volume slider sets the car's own volume, and the sliders keep the thumb where
+you let go until the car confirms the value.</li>
+<li><strong>Tour and Drive check:</strong> the tour still has ten steps; its checks show “…” until their first reading.
+The Drive check's third line is now “Keep Driftwood on screen in Drive”.</li>
+<li><strong>The copilot</strong> no longer sends the car's device id with what you say to it; a hashed id goes with each
+request instead. The natural voice now needs the copilot switched on, not only a sign-in.</li>
+<li>After repeated crashes, Driftwood starts in a safe start that covers a video app, game, photo viewer or browser
+with a plain black screen saying “Covered while driving”.</li>
+</ul>
+<p><em>Note:</em> these notes come from reading the app; none of it has been tried in a car. The guide inside the app
+was rewritten for this build. This page describes what build 53 does.</p>
+
 <h2 id="b44">Build 44 · December 2026</h2>
-<p>The newest public stable build when this guide was updated. Ocean Live's update feed labels it
+<p>A public build, documented on 22 December 2026. Ocean Live's update feed labels it
 “Camping mode, side came” (the label is cut short in the feed). Builds 40 to 44 arrived after build 39, and this
 guide has no separate notes for them: the list below is the whole difference between build 39 and build 44.</p>
 
 <h3 id="b44-camping">Camping mode (new)</h3>
-<div class="pair"><figure class="shot" id="shot-set-08-camping-mode"><a class="zoom" href="images/set-08-camping-mode.webp"><img src="images/set-08-camping-mode.webp" alt="&quot;Camping mode&quot; keeps the screen awake while you rest or sleep in your parked car and turns itself off at a battery level or time limit you choose." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>&quot;Camping mode&quot; keeps the screen awake while you rest or sleep in your parked car and turns itself off at a battery level or time limit you choose.<span class="emu"><span class="emu-label">Emulator:</span> The line “Parking brake: The car reports code 0 (its meaning is not confirmed on this car yet). Check the parking brake lamp” shows a value of the emulator&#x27;s simulated car.</span></figcaption></figure><div class="pair-text"><p><strong>Settings → Camping mode</strong> is a new group for resting or sleeping in your parked car. You set a
+<div class="pair"><figure class="shot" id="shot-set-08-camping-mode"><a class="zoom" href="images/set-08-camping-mode.webp"><img src="images/set-08-camping-mode.webp" alt="The Camping mode group keeps the car comfortable while you rest or sleep in it, with battery and time limits, screen, sound, lights, fresh air and dry-mode options and a button to start." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Camping mode group keeps the car comfortable while you rest or sleep in it, with battery and time limits, screen, sound, lights, fresh air and dry-mode options and a button to start.<span class="emu"><span class="emu-label">Emulator:</span> The line “Parking brake: The car reports code 0 (its meaning is not confirmed on this car yet). Check the parking brake lamp” shows a value of the emulator&#x27;s simulated car.</span></figcaption></figure><div class="pair-text"><p><strong>Settings → Camping mode</strong> is a new group for resting or sleeping in your parked car. You set a
 battery minimum (20 % to begin with) and a time limit (10 hours to begin with, 24 at most), choose what Driftwood
 should do, read and agree to its terms
 once, and tap <strong>Start camping mode</strong>. Driftwood then keeps its screen awake, asks for climate AUTO once
@@ -65,7 +296,7 @@ showing while you drive; opening one still needs Park, with the car standing sti
 </ul>
 
 <h3 id="b44-galaxy">A Galaxy theme for May the 4th</h3>
-<div class="pair"><figure class="shot" id="shot-set-14-theme"><a class="zoom" href="images/set-14-theme.webp"><img src="images/set-14-theme.webp" alt="The Theme group shows preview cards for every look, grouped as Classic and Fun, plus a Galaxy theme control with Off, On and Only on May 4." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Theme group shows preview cards for every look, grouped as Classic and Fun, plus a Galaxy theme control with Off, On and Only on May 4.</figcaption></figure><div class="pair-text"><p><strong>Settings → Theme</strong> ends with a new <strong>Galaxy theme</strong> block with three choices:
+<div class="pair"><figure class="shot" id="shot-set-14-theme"><a class="zoom" href="images/set-14-theme.webp"><img src="images/set-14-theme.webp" alt="The Theme group shows a grid of looks, Classic and Fun, to pick from, plus a Galaxy theme with Off, On and Only on May 4 buttons." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Theme group shows a grid of looks, Classic and Fun, to pick from, plus a Galaxy theme with Off, On and Only on May 4 buttons.</figcaption></figure><div class="pair-text"><p><strong>Settings → Theme</strong> ends with a new <strong>Galaxy theme</strong> block with three choices:
 <strong>Off</strong>, <strong>On</strong> and <strong>Only on May 4</strong>. Only on May 4 is selected to begin with:
 the whole of Driftwood turns into a deep-space look for that day and returns to your own look on May 5. While it
 shows, a <strong>Not today</strong> pill turns it off for the day, and picking any of the looks above does the same.
@@ -130,7 +361,7 @@ units default. This page describes what build 44 does.</p>
 without AutoKit, nothing changes.</p>
 
 <h3 id="b39-autokit">AutoKit while driving</h3>
-<div class="pair"><figure class="shot" id="shot-set-08-car-buttons"><a class="zoom" href="images/set-08-car-buttons.webp"><img src="images/set-08-car-buttons.webp" alt="&quot;Car buttons&quot; lets you use the car&#x27;s volume roller, steering-wheel keys and rockers to control Driftwood, and pick an action for each key or button." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>&quot;Car buttons&quot; lets you use the car&#x27;s volume roller, steering-wheel keys and rockers to control Driftwood, and pick an action for each key or button.</figcaption></figure><div class="pair-text"><p><strong>The car's keys work over AutoKit.</strong> A new switch in Settings → Car buttons, <strong>Keys over
+<div class="pair"><figure class="shot" id="shot-set-08-car-buttons"><a class="zoom" href="images/set-08-car-buttons.webp"><img src="images/set-08-car-buttons.webp" alt="The Car buttons group lets you decide what the car&#x27;s volume roller, scroll wheels, rockers and pads do inside Driftwood." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Car buttons group lets you decide what the car&#x27;s volume roller, scroll wheels, rockers and pads do inside Driftwood.</figcaption></figure><div class="pair-text"><p><strong>The car's keys work over AutoKit.</strong> A new switch in Settings → Car buttons, <strong>Keys over
 AutoKit</strong>, is on by default. With it on, Driftwood keeps the car's keys while AutoKit is in front: the volume
 roller and the buttons you gave an action work in Driftwood, media next and previous still go to CarPlay, and every
 touch still goes to AutoKit. Before, the car sent its keys to the app in front, so over AutoKit they never reached
@@ -188,7 +419,7 @@ and typing wait for Park”, and the Voice settings screen still says “Apps th
 only.” The rule above is what build 38 does.</p>
 
 <h3 id="b38-battery">Battery tab: the Charging card</h3>
-<div class="pair"><figure class="shot" id="shot-battery-charging-card"><a class="zoom" href="images/battery-charging-card.webp"><img src="images/battery-charging-card.webp" alt="Tapping More on the Charging card opens charge limit and charge rate controls above the instrument dashboard." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Tapping More on the Charging card opens charge limit and charge rate controls above the instrument dashboard.<span class="emu"><span class="emu-label">Emulator:</span> &quot;Not in Demo&quot; and the greyed charge-limit and charge-rate buttons appear because the emulator runs the demo car.</span></figcaption></figure><div class="pair-text"><p>A new <strong>Charging</strong> card sits between the Dashboard / Details / History switch and the view below it.
+<div class="pair"><figure class="shot" id="shot-battery-charging-card"><a class="zoom" href="images/battery-charging-card.webp"><img src="images/battery-charging-card.webp" alt="Tap More on the Charging card to open it and see power, battery, range, charge limit and charge rate controls." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>Tap More on the Charging card to open it and see power, battery, range, charge limit and charge rate controls.<span class="emu"><span class="emu-label">Emulator:</span> &quot;Not in Demo&quot; and the greyed charge-limit and charge-rate buttons appear because the emulator runs the demo car.</span></figcaption></figure><div class="pair-text"><p>A new <strong>Charging</strong> card sits between the Dashboard / Details / History switch and the view below it.
 Closed, it is one line, for example “Not plugged in · 95 % · 282 mi · limit 80 %”, with a <strong>More</strong> link.
 Open, it shows the charging power, the battery level and the range, the charge limit and the charge rate, with the same
 Start/Stop charging button, charge-limit −/+ and charge-rate buttons as Settings → Charging. It reads the car about every
@@ -276,7 +507,7 @@ before.”</p>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.3.1 (build 53). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

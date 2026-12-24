@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Media space: Listen and Watch | Driftwood user guide</title>
-<meta name="description" content="Music from apps or Bluetooth, karaoke, and video while parked. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
+<meta name="description" content="Music from apps or Bluetooth, karaoke, and video while parked. Unofficial, community-made guide to Driftwood 2.3.1 (build 53) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
+<span class="badge">Unofficial · Driftwood 2.3.1 (build 53)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html" aria-current="page"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -26,25 +26,31 @@
 Video plays in Park only.</p>
 
 <h2 id="listen">Listen</h2>
-<div class="pair"><figure class="shot" id="shot-tab-media"><a class="zoom" href="images/tab-media.webp"><img src="images/tab-media.webp" alt="The Listen tab of the Media space shows the current track with big cover art, and asks for access to see what is playing." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Listen tab of the Media space shows the current track with big cover art, and asks for access to see what is playing.</figcaption></figure><div class="pair-text"><p>Large Previous, Play/Pause and Next buttons control whatever app is playing. Until you give access, the tab
-asks you to <strong>Allow access</strong> so Driftwood can see what's playing (the <a href="first-start.html#tour-06">tour</a>
-has a “Do it for me” button for this).</p>
+<div class="pair"><figure class="shot" id="shot-tab-media"><a class="zoom" href="images/tab-media.webp"><img src="images/tab-media.webp" alt="The Listen tab shows the now-playing cover and progress bar, a prompt to allow notification access, source chips and a shortcut to Watch." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Listen tab shows the now-playing cover and progress bar, a prompt to allow notification access, source chips and a shortcut to Watch.</figcaption></figure><div class="pair-text"><p>Large Previous, Play/Pause and Next buttons control whatever app is playing; the tab and the Home card follow the app
+that is really playing. Until you give access, the line under “Nothing playing” reads “Allow notification access to see
+what's playing”, with <strong>Allow access</strong> (the <a href="first-start.html#tour-06">tour</a> has a “Do it for
+me” button for this).</p>
+<p>A song without a picture of its own (a phone over Bluetooth sends none) gets a cover from Apple's music search while
+<a href="settings.html#media">Settings → Media → Look up cover art online</a> is on.</p>
 <p>Below the player, the source chips:</p>
 <ul>
 <li><strong>Apps</strong>: music from an app. Chips open installed music apps such as Spotify, YouTube Music,
 Pandora, Pocket Casts and TuneIn.</li>
 <li><strong>Bluetooth</strong>: music from a paired phone.</li>
-<li><strong>Karaoke</strong>: the song's words in time with the music, from LRCLIB (needs internet).</li>
+<li><strong>Karaoke</strong>: the song's words in time with the music, from LRCLIB (needs internet). Words that cannot
+be fetched are tried again (“Couldn't get the words. Trying again…”).</li>
 </ul>
 <p>A card at the bottom leads to <strong>Watch</strong>: “Video and TV apps, while you're parked.”</p></div></div>
 
-<div class="pair"><figure class="shot" id="shot-media-bluetooth"><a class="zoom" href="images/media-bluetooth.webp"><img src="images/media-bluetooth.webp" alt="On the Media tab, choose Bluetooth as the source to pair a phone and play its audio through the car." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>On the Media tab, choose Bluetooth as the source to pair a phone and play its audio through the car.<span class="emu"><span class="emu-label">Emulator:</span> &quot;This car has no Bluetooth adapter for Driftwood&quot; is the emulator speaking; it has no Bluetooth.</span></figcaption></figure><div class="pair-text"><h3 id="bluetooth">The Bluetooth source</h3>
-<p>Lists paired phones, with <strong>Connect</strong>, <strong>Disconnect</strong> and <strong>Pair a new phone</strong>.</p>
+<div class="pair"><figure class="shot" id="shot-media-bluetooth"><a class="zoom" href="images/media-bluetooth.webp"><img src="images/media-bluetooth.webp" alt="On the Media tab, choosing the Bluetooth source shows paired phones and a Pair a new phone button." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>On the Media tab, choosing the Bluetooth source shows paired phones and a Pair a new phone button.<span class="emu"><span class="emu-label">Emulator:</span> &quot;This car has no Bluetooth adapter for Driftwood&quot; is the emulator speaking; it has no Bluetooth.</span></figcaption></figure><div class="pair-text"><h3 id="bluetooth">The Bluetooth source</h3>
+<p>Lists paired phones, with <strong>Connect</strong>, <strong>Disconnect</strong> and <strong>Pair a new phone</strong>.
+Driftwood finds the phone's audio by itself and keeps trying for about 11 minutes; when the audio goes, it says
+“Bluetooth audio disconnected” and starts again. A newly paired device is connected only if it can play audio.</p>
 <p>The tour advises pairing your phone in Fisker's screen first (hold the floating button); after that Driftwood can
 switch phones and play from them.</p></div></div>
 
 <h2 id="watch">Watch</h2>
-<div class="pair"><figure class="shot" id="shot-tab-watch"><a class="zoom" href="images/tab-watch.webp"><img src="images/tab-watch.webp" alt="The Watch tab in Media lists video apps, Prime Video, streaming sites that open in Firefox, and apps for your own videos." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Watch tab in Media lists video apps, Prime Video, streaming sites that open in Firefox, and apps for your own videos.</figcaption></figure><div class="pair-text"><p>Video plays in Park. While driving, the car blocks video; NewPipe's audio-only player keeps going. The tab lists, in groups:</p>
+<div class="pair"><figure class="shot" id="shot-tab-watch"><a class="zoom" href="images/tab-watch.webp"><img src="images/tab-watch.webp" alt="The Watch tab lists video and streaming apps to install or open, grouped by type, for use while parked." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The Watch tab lists video and streaming apps to install or open, grouped by type, for use while parked.</figcaption></figure><div class="pair-text"><p>Video plays in Park. While driving, the car blocks video; NewPipe's audio-only player keeps going. The tab lists, in groups:</p>
 <ul>
 <li><strong>AI box</strong>: shows an Android AI box's screen over USB or Wi-Fi, with an AutoKit button if AutoKit is installed.
 The card explains: “USB: plug the box in with USB debugging on. Wi-Fi: Driftwood on the box. AutoKit: CarPlay.”</li>
@@ -55,7 +61,18 @@ Plays in Park only; it pauses and hides outside Park.</li>
 Netflix “may not play on this car”.</li>
 <li><strong>Your own videos</strong>: Jellyfin, VLC and mpv.</li>
 </ul>
-<p>The feature list also names <strong>Driftwood Link</strong>, which shows a phone's screen on the car and passes touches back.</p></div></div>
+<p>A tile that waits for Park says so instead of opening.</p></div></div>
+
+<h3 id="ai-box">The AI box pages</h3>
+<div class="pair"><figure class="shot" id="shot-watch-ai-box-wifi"><a class="zoom" href="images/watch-ai-box-wifi.webp"><img src="images/watch-ai-box-wifi.webp" alt="When the AI box card is opened over Wi-Fi, the full-screen page says it is looking for your AI box on this Wi-Fi and tells you to open Driftwood → Settings → Show on the car&#x27;s screen on the box." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>When the AI box card is opened over Wi-Fi, the full-screen page says it is looking for your AI box on this Wi-Fi and tells you to open Driftwood → Settings → Show on the car&#x27;s screen on the box.<span class="emu"><span class="emu-label">Emulator:</span> The emulator has no AI box, so the page can only say that it is looking. With a box, it shows the box&#x27;s picture.</span></figcaption></figure><div class="pair-text"><p><strong>Wi-Fi</strong> (Driftwood Link) shows the AI box's screen on the car over a Wi-Fi that car and box share, and
+passes your touches back. The page says “Looking for your AI box on this Wi-Fi…” until it finds one; it lets you pick
+the box (<em>Choose another box</em>), remembers the choice and reconnects by itself when the box drops.</p>
+<p>On the box, Driftwood's Settings group <strong>Show on the car's screen</strong> carries the warning “Only on your own
+Wi-Fi: the picture isn't encrypted.” Before a car may see and control the box, the box asks “Show and control this
+box?” with <strong>Allow</strong> and <strong>Block</strong>; no answer for 60 seconds means not allowed.</p></div></div>
+<div class="pair"><figure class="shot" id="shot-watch-ai-box-usb"><a class="zoom" href="images/watch-ai-box-usb.webp"><img src="images/watch-ai-box-usb.webp" alt="When the AI box card is opened over USB and nothing is plugged in, the full-screen page asks you to plug the AI box into the car&#x27;s USB port with USB debugging on." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>When the AI box card is opened over USB and nothing is plugged in, the full-screen page asks you to plug the AI box into the car&#x27;s USB port with USB debugging on.<span class="emu"><span class="emu-label">Emulator:</span> The emulator has no AI box, so the page asks you to plug one in.</span></figcaption></figure><div class="pair-text"><p><strong>USB</strong> shows and controls an Android AI box plugged into the car's USB port with USB debugging on, over
+USB only.</p>
+<p>Both pages work in Park only and close when you leave them.</p></div></div>
 
 <h2 id="coastplay">CarPlay and Android Auto: CoastPlay</h2>
 <p>CarPlay and Android Auto run in <strong>CoastPlay</strong>, a separate app that Driftwood installs and updates
@@ -67,7 +84,7 @@ stays in file transfer.</p>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.3.1 (build 53). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

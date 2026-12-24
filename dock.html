@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The dock, the five spaces and the shortcut strip | Driftwood user guide</title>
-<meta name="description" content="Home, Drive, Media, Car and Apps, and the strip at the end of the dock. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
+<meta name="description" content="Home, Drive, Media, Car and Apps, and the strip at the end of the dock. Unofficial, community-made guide to Driftwood 2.3.1 (build 53) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
+<span class="badge">Unofficial · Driftwood 2.3.1 (build 53)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html" aria-current="page"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -38,14 +38,15 @@ remembers its last tab.</p>
 <tr><th scope="row">Apps</th><td>Apps, Store, Settings</td><td><a href="apps.html">Apps</a>, <a href="settings.html">Settings reference</a></td></tr>
 </tbody></table></div>
 <p>You can hide tabs you don't use in <a href="settings.html#dock-tabs">Settings → Dock tabs</a>; a space with no
-tab left leaves the dock. Home and Settings cannot be hidden. On Android devices other than the car, the dock
+tab left leaves the dock. Home and Settings cannot be hidden. A hidden tab stays hidden everywhere: Home's quick tiles
+leave it out, and the strip's Climate key opens the Climate tab, or the Car tab when Climate is hidden. On Android devices other than the car, the dock
 offers only Home, Media, Battery, Apps and Settings.</p>
 <p>On the car, two settings place the dock: <a href="settings.html#driving-side">Driving side</a> moves the dock,
 floating buttons and climate controls to the driver's side, and <a href="settings.html#dock-position">Dock position</a>
 slides the dock up so it sits just above the climate buttons.</p>
 
 <h2 id="strip">The shortcut strip at the end of the dock</h2>
-<div class="pair"><figure class="shot" id="shot-dock-shortcuts"><a class="zoom" href="images/dock-shortcuts.webp"><img src="images/dock-shortcuts.webp" alt="The strip at the right end of the dock switches to a second page with Day/night, Quiet and Settings shortcuts." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The strip at the right end of the dock switches to a second page with Day/night, Quiet and Settings shortcuts.</figcaption></figure><div class="pair-text"><p>At the end of the dock sits a small strip with <strong>two pages</strong>. Swipe the strip, or tap its dots, to switch pages.</p>
+<div class="pair"><figure class="shot" id="shot-dock-shortcuts"><a class="zoom" href="images/dock-shortcuts.webp"><img src="images/dock-shortcuts.webp" alt="The dock&#x27;s second page holds shortcut buttons for Day/night, Quiet and Settings, next to the page dots." width="1080" height="1920" loading="lazy" decoding="async"><span class="visually-hidden"> (open full size)</span></a><figcaption>The dock&#x27;s second page holds shortcut buttons for Day/night, Quiet and Settings, next to the page dots.</figcaption></figure><div class="pair-text"><p>At the end of the dock sits a small strip with <strong>two pages</strong>. Swipe the strip, or tap its dots, to switch pages.</p>
 <ul>
 <li><strong>Climate page</strong>: Fisker's climate screen, AUTO and defrost (the <em>Climate</em> button in the
 <a href="home-screen.html">Home picture</a>).</li>
@@ -56,10 +57,16 @@ The picture shows Day or night, Quiet and Settings.</li>
 <a href="settings.html#dock-shortcuts">Settings → Dock shortcuts</a>.</p></div></div>
 
 <h3 id="shortcut-choices">Shortcuts you can choose</h3>
-<p>Climate AUTO, FiPilot speed warning, Driver display directions, Day or night, Do not disturb, Dashcam,
-Fisker's screen, Surround view, 3D view, Left camera, Right camera, Settings, and a favourite app.</p>
+<p>Fourteen choices: Climate AUTO, FiPilot speed warning, Driver display directions, Day or night, Do not disturb,
+Dashcam, Fisker's screen, Surround view, 3D view, Left camera, Right camera, Cameras, Settings, and a favourite app.</p>
 <ul>
-<li>AUTO, FiPilot, the camera views and Fisker's screen are offered only while Fisker's app is on the car.</li>
+<li>AUTO, FiPilot, Driver display directions, the Fisker camera views (Surround view, 3D view, Left camera, Right
+camera) and Fisker's screen are offered only while Fisker's app is on the car and enabled. While Fisker's launcher is
+disabled, removed or uninstalled, they are not offered, and the strip's Climate key opens Driftwood's own Climate tab,
+or the Car tab. The Dashcam shortcut is offered only with
+<a href="developer.html">Developer options</a> on.</li>
+<li><strong>Cameras</strong> (new) opens the <a href="car.html#cameras">live cameras page</a>. Unlike the other camera
+shortcuts it is not Park-only, and it is offered on the car without Driftwood hardware.</li>
 <li>AUTO and FiPilot work in Park only. Driftwood only opens FiPilot's page; you turn the speed warning off yourself.</li>
 <li>Surround view and 3D view open Fisker's own views: Driftwood presses Fisker's button only in Park, and the car
 itself shows these views only at parking speed.</li>
@@ -67,7 +74,8 @@ itself shows these views only at parking speed.</li>
 vehicle-data bridge). Opening one needs Park, with the car standing still; a refusal names its reason, for example
 “Left camera didn't open (refused: …)”. While a side view is showing, the same shortcut closes it, in any gear. The
 view also closes by itself as soon as the car leaves Park or goes faster than 16 km/h, and it is closed again after
-Driftwood restarts.</li>
+Driftwood restarts. A left or right view opened from the <a href="car.html#cameras">live cameras page</a> instead
+stays on while the car rolls slowly.</li>
 <li>A favourite app opens while driving unless it is a video app, game, photo viewer or browser
 (see <a href="apps.html#driving">which apps open while driving</a>). Then the shortcut only says
 “&lt;App&gt;: video, games and browsers open in Park”.</li>
@@ -101,12 +109,24 @@ hardware is present; set it in <a href="settings.html#driver-display">Settings �
 gear, charge and range, power and regen, the trip meter, warning lights and turn signals, next-turn directions
 (from Driftwood's Navigate tab, or from Google Maps and Waze), the cruise gap and vehicle ahead (with the bridge),
 separate panels while charging and while parked, the rear camera in Reverse, and a Dog Mode card.</p>
+<ul>
+<li>The chosen screen is remembered by its name and size as well as by its number, and starting it is tried up to
+three times. It can no longer be started on the car's centre screen itself, so the “Preview driver display on this
+screen” button is gone there.</li>
+<li>The trip meter counts only while the car is known, and starts a new trip after 15 minutes without car data.</li>
+<li>The turn arrows fade with <a href="settings.html#motion-effects">Motion effects</a> on and blink with it off.</li>
+<li>While driving, the power figure is left out when the car's own feed reports the charge rate as the power.</li>
+<li>CoastPlay's own directions hold Driftwood's back for 10 minutes at most.</li>
+</ul>
+<p>On the car's centre screen, <a href="settings.html#driver-display">Settings → Driver display</a> is the group for
+the car's own driver display, with a <strong>Google Maps and Waze</strong> row whose <em>Allow</em> keeps Driftwood's
+voice quiet while those apps guide.</p>
 
 <nav class="pager" aria-label="Previous and next page"><a class="prev" href="quick-settings.html"><span>Previous</span> Quick settings (swipe down)</a><a class="next" href="profiles.html"><span>Next</span> Who&#x27;s driving</a></nav>
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.3.1 (build 53). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>

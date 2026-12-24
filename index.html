@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Driftwood user guide</title>
-<meta name="description" content="What Driftwood is, what you need, and how this guide is ordered. Unofficial, community-made guide to Driftwood 2.0.0 (build 44) for the Fisker Ocean.">
+<meta name="description" content="What Driftwood is, what you need, and how this guide is ordered. Unofficial, community-made guide to Driftwood 2.3.1 (build 53) for the Fisker Ocean.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img src="assets/icon.svg" alt="" width="28" height="28"> Driftwood user guide</a>
-<span class="badge">Unofficial · Driftwood 2.0.0 (build 44)</span>
+<span class="badge">Unofficial · Driftwood 2.3.1 (build 53)</span>
 <details class="menu"><summary>Contents</summary>
 <nav aria-label="Guide pages (menu)"><ol><li><a href="index.html" aria-current="page">Start here</a></li><li><a href="home-screen.html"><span class="num">1</span> The Home screen</a></li><li><a href="quick-settings.html"><span class="num">2</span> Quick settings (swipe down)</a></li><li><a href="dock.html"><span class="num">3</span> The dock and its spaces</a></li><li><a href="profiles.html"><span class="num">4</span> Who&#x27;s driving</a></li><li><a href="first-start.html"><span class="num">5</span> First start: tour and Drive check</a></li><li><a href="day-one.html"><span class="num">6</span> Settings for day one</a></li><li><a href="drive.html"><span class="num">7</span> Drive: Navigate, Route, Charge</a></li><li><a href="media.html"><span class="num">8</span> Media: Listen, Watch</a></li><li><a href="car.html"><span class="num">9</span> Car: Controls, Battery, Climate, Road</a></li><li><a href="apps.html"><span class="num">10</span> Apps: Apps, Store, Help, Send to car</a></li><li><a href="settings.html"><span class="num">11</span> Settings reference</a></li><li><a href="features.html"><span class="num">12</span> Feature reference</a></li><li class="adv"><a href="developer.html"><span class="num">13</span> Developer tools (advanced)</a></li><li><a href="about.html"><span class="num">14</span> About this guide</a></li><li><a href="changelog.html"><span class="num">15</span> What&#x27;s new (changelog)</a></li></ol></nav></details>
 </header>
@@ -38,7 +38,7 @@ supported by Fisker, nor by the Ocean Live project that makes Driftwood.</p>
 </div>
 <div class="notice notice-emulator" role="note">
 <p><strong>About the screenshots.</strong> Every picture was taken on an Android emulator running
-<strong>Driftwood 2.0.0 (build 44)</strong>, not in a car, in the app's dark night look (the default “Driftwood”
+<strong>Driftwood 2.3.1 (build 53)</strong>, not in a car, in the app's dark night look (the default “Driftwood”
 theme is light by day and dark at night). The pictures therefore show a <em>Demo car</em> and
 placeholder texts where a real car shows real values: for example “Sign in to Ocean Live”,
 “Not in Demo”, dashes instead of readings, and 12.6 V or 12.7 V for the
@@ -46,24 +46,24 @@ placeholder texts where a real car shows real values: for example “Sign in to 
 </div>
 </div>
 
-<h2 id="new">New in build 44</h2>
-<p>Build 44 brings one new Settings group, camping mode, and a handful of smaller changes.</p>
+<h2 id="new">New in build 53</h2>
+<p>Build 53 is a large update: builds 45 to 53 in one, and almost every part of the app changed. The main points:</p>
 <ul>
-<li><strong>Camping mode</strong>, for resting or sleeping in the parked car: Driftwood keeps its screen awake, asks for
-climate AUTO once and watches the battery until a minimum or a time limit you choose. See
-<a href="settings.html#camping-mode">Settings → Camping mode</a>.</li>
-<li><strong>Side cameras close by themselves</strong> when the car leaves Park or goes faster than 16 km/h. See
-<a href="dock.html#shortcut-choices">the dock's shortcuts</a>.</li>
-<li>A <strong>Galaxy theme</strong> for May the 4th, with Off, On and Only on May 4 at the end of the Theme group. See
-<a href="settings.html#theme">Settings → Theme</a>.</li>
-<li><strong>The gear comes from the car's own gear signal</strong> with the vehicle-data bridge, and no changes are made to
-the car while it installs a software update. See <a href="car.html#controls">Car → Controls</a>.</li>
-<li><strong>Units follow the car's country</strong> until you choose them. See
-<a href="settings.html#route-planner">Settings → Route planner</a>.</li>
-<li><strong>Route and Navigate</strong> recognise 16 more European fast-charging networks. See
-<a href="drive.html#route">Drive → Route</a>.</li>
+<li><strong>The car data bridge</strong> is set up from the first-start tour, with a <strong>Set up</strong> button,
+and then gives Driftwood its permissions. See <a href="first-start.html#tour-03">First start: Setting up</a>.</li>
+<li><strong>Live cameras</strong>: Left, Surround, Right and Rear on one full-screen page at parking speed, from a new
+Cameras card on the Car tab or a new Cameras shortcut. See <a href="car.html#cameras">Car: Live cameras</a>.</li>
+<li><strong>The Steering wheel card moves the wheel itself</strong>: hold Up, Down, In or Out, in Park. See
+<a href="car.html#steering-wheel">Car: the Steering wheel card</a>.</li>
+<li><strong>Remote access is behind Developer options</strong>: switching it off ends every way a computer or Ocean
+Live can reach the car, and reports are cleaned before they leave it. See
+<a href="developer.html">Developer tools</a>.</li>
+<li><strong>A new Settings group, Media</strong>, with a switch for looking up cover art online. See
+<a href="settings.html#media">Settings → Media</a>.</li>
+<li><strong>Which apps open while driving</strong> is checked again at every tap, “Park” means the car itself reports
+P, and hidden tabs stay hidden. See <a href="apps.html#driving">Apps: what opens while driving</a>.</li>
 </ul>
-<p>The full list, with builds 39, 38 and 30: <a href="changelog.html">What's new</a>.</p>
+<p>The full list, with builds 44, 39, 38 and 30: <a href="changelog.html">What's new</a>.</p>
 
 <h2 id="what-you-need">What you need</h2>
 <ul>
@@ -93,7 +93,7 @@ browsers, typing a destination, Store installs, the copilot sign-in, file picker
 If Driftwood does not know the gear, it treats the car as moving.</p>
 
 <h2 id="guide">The guide, in the order you meet things</h2>
-<ol class="guide-list"><li><a href="home-screen.html">The Home screen</a>: The top bar, the Home cards and the floating buttons.</li><li><a href="quick-settings.html">Quick settings (swipe down)</a>: The hidden sheet you pull down from the top of the screen.</li><li><a href="dock.html">The dock and its spaces</a>: Home, Drive, Media, Car and Apps, and the strip at the end of the dock.</li><li><a href="profiles.html">Who&#x27;s driving</a>: The driver question at start, and what a profile keeps.</li><li><a href="first-start.html">First start: tour and Drive check</a>: Installing, the first-start tour step by step, and checking that driving features are set up.</li><li><a href="day-one.html">Settings for day one</a>: The settings worth checking first, in priority order.</li><li><a href="drive.html">Drive: Navigate, Route, Charge</a>: Turn-by-turn navigation, trip planning and chargers.</li><li><a href="media.html">Media: Listen, Watch</a>: Music from apps or Bluetooth, karaoke, and video while parked.</li><li><a href="car.html">Car: Controls, Battery, Climate, Road</a>: The car&#x27;s health, the battery dashboard and history, climate and Road view.</li><li><a href="apps.html">Apps: Apps, Store, Help, Send to car</a>: Every installed app, the Driftwood Store, the built-in guide and file transfer from a phone.</li><li><a href="settings.html">Settings reference</a>: Every Settings group, in the order of the list, with its rows.</li><li><a href="features.html">Feature reference</a>: All features of Driftwood with their IDs, searchable and filterable.</li><li><a href="developer.html">Developer tools (advanced)</a>: Dashcam (test) and the developer tools page, shown only with Developer options on.</li><li><a href="about.html">About this guide</a>: The version documented, how the screenshots were taken, and the disclaimer.</li><li><a href="changelog.html">What&#x27;s new (changelog)</a>: What changed between Driftwood builds: builds 44, 39, 38 and 30.</li></ol>
+<ol class="guide-list"><li><a href="home-screen.html">The Home screen</a>: The top bar, the Home cards and the floating buttons.</li><li><a href="quick-settings.html">Quick settings (swipe down)</a>: The hidden sheet you pull down from the top of the screen.</li><li><a href="dock.html">The dock and its spaces</a>: Home, Drive, Media, Car and Apps, and the strip at the end of the dock.</li><li><a href="profiles.html">Who&#x27;s driving</a>: The driver question at start, and what a profile keeps.</li><li><a href="first-start.html">First start: tour and Drive check</a>: Installing, the first-start tour step by step, and checking that driving features are set up.</li><li><a href="day-one.html">Settings for day one</a>: The settings worth checking first, in priority order.</li><li><a href="drive.html">Drive: Navigate, Route, Charge</a>: Turn-by-turn navigation, trip planning and chargers.</li><li><a href="media.html">Media: Listen, Watch</a>: Music from apps or Bluetooth, karaoke, and video while parked.</li><li><a href="car.html">Car: Controls, Battery, Climate, Road</a>: The car&#x27;s health, the battery dashboard and history, climate and Road view.</li><li><a href="apps.html">Apps: Apps, Store, Help, Send to car</a>: Every installed app, the Driftwood Store, the built-in guide and file transfer from a phone.</li><li><a href="settings.html">Settings reference</a>: Every Settings group, in the order of the list, with its rows.</li><li><a href="features.html">Feature reference</a>: All features of Driftwood with their IDs, searchable and filterable.</li><li><a href="developer.html">Developer tools (advanced)</a>: Dashcam (test) and the developer tools page, shown only with Developer options on.</li><li><a href="about.html">About this guide</a>: The version documented, how the screenshots were taken, and the disclaimer.</li><li><a href="changelog.html">What&#x27;s new (changelog)</a>: What changed between Driftwood builds: builds 53, 44, 39, 38 and 30.</li></ol>
 
 <h2 id="shortcuts">Two things that are easy to miss</h2>
 <ul>
@@ -107,7 +107,7 @@ Tap to go back; hold to open Fisker's own screen. See <a href="home-screen.html#
 </main>
 </div>
 <footer class="site-footer">
-<p>Unofficial community guide to Driftwood 2.0.0 (build 44). Not affiliated with Fisker or with Ocean Live.
+<p>Unofficial community guide to Driftwood 2.3.1 (build 53). Not affiliated with Fisker or with Ocean Live.
 Screenshots taken on an Android emulator. <a href="about.html">About this guide</a> ·
 <a href="https://github.com/AntonyGarand/driftwood-docs">Source on GitHub</a></p>
 </footer>
