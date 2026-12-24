@@ -41,7 +41,7 @@ The **Needs** column lists tags separated by commas. "A or B" means either one i
 | Tag | Meaning |
 |---|---|
 | Park | Waits until the car is in Park. If the gear is unknown, Driftwood treats the car as moving. |
-| Bridge | Needs the vehicle-data bridge on the head unit (port 8899). |
+| Bridge | Needs the vehicle-data bridge on the head unit. |
 | Sign-in | Needs a free Ocean Live account. |
 | Net | Needs an internet connection. |
 | OBD | Needs a Bluetooth OBD adapter. |
@@ -210,7 +210,7 @@ The climate display is the car's second screen.
 | CAR-01 | Health headline | Sums up the car's health in one line, such as "Everything looks good", "12 V battery is low" or "A tire is low". | Any |
 | CAR-02 | 3D car with hotspots | Shows turning rings on each wheel; tap a hotspot for that part. The tires hotspot says "Check tires" whenever the car's own tire warning is on, even when pressures are shown too. | Any |
 | CAR-03 | Windows and doors card | Shows the state of each window and door. | Car, Bridge |
-| CAR-04 | Steering wheel card | On the Car tab's Controls page, with the vehicle-data bridge and in Park only: tap Adjust, then hold Up, Down, In or Out to move the steering wheel; it stops when you let go (one hold lasts 8 s at most). Without Fisker's launcher, the left scroll wheel also moves it up and down (about a second per notch, 3 s at most) and the left pad moves it in or out while held. Tap Done. It ends by itself after 60 seconds without use, when the car leaves Park or when you leave the page. The card says that so far only Up has been seen working in a car. | Car, Park, Bridge |
+| CAR-04 | Steering wheel card | On the Car tab's Controls page, with the vehicle-data bridge and in Park only: tap Adjust, then hold Up, Down, In or Out to move the steering wheel; it stops when you let go (one hold lasts 8 s at most). While a session runs, the car's left scroll wheel also moves it up and down (about a second per notch, 3 s at most) and the left pad moves it in or out while held, as the card says when Fisker's launcher is away; with Fisker's launcher installed those buttons are expected to go to it, so use the card's own buttons. Tap Done. It ends by itself after 60 seconds without use, when the car leaves Park or when you leave the page. The card says that so far only Up has been seen working in a car. | Car, Park, Bridge |
 | CAR-05 | Health list | Lists the 12 V battery, gear ("Unknown" in grey when the gear is not read), car on or off, high-voltage % and temperature, tires, doors, the car-data source and Driftwood's version; with an OBD adapter or Driftwood hardware also battery power and odometer. The odometer follows the units setting, and tires read "–" when the car reports neither a warning nor pressures. | Any |
 | CAR-06 | Climate card | Shows the climate strip's buttons (CS-03) on the centre screen. The buttons press the car's climate strip while Fisker's own bar is on it, and otherwise set the climate directly through the bridge; the card says "Fan: the car's buttons below the screen, or the Climate tab." | Car, Bridge |
 | CAR-07 | Battery box | Shows a battery summary beside the 3D car. | Any |
