@@ -4,9 +4,11 @@
 <h2 id="apps">Apps</h2>
 {{shot tab-apps}}
 <p>Every installed app, sorted by name, with a <strong>Search apps</strong> box (search works in Park). While driving,
-video apps, games, photo viewers and browsers are dimmed and the header says “Video, games and browsers open in Park.”</p>
+video apps, games, photo viewers and browsers are dimmed and the header says “Video, games and browsers open in Park.”
+An app that cannot be started answers “Couldn't open &lt;App&gt;.”</p>
 <p>Below the grid: a <strong>Driftwood Store</strong> card (“Apps for the car, and their updates”, <em>Open Store</em>)
-and a list of shortcuts.</p>
+and a list of shortcuts. With the Store tab switched off in <a href="settings.html#dock-tabs">Settings → Dock tabs</a>,
+a card “Store is hidden” / “Tap to show” takes the Store card's place; a tap switches the Store tab on again.</p>
 {{/shot}}
 
 <h3 id="driving">Which apps open while driving</h3>
@@ -17,13 +19,21 @@ and a list of shortcuts.</p>
 <li>Ocean Live's apps, Google Maps, Waze, OsmAnd, Spotify, YouTube Music, Pandora, Pocket Casts, ABRP, NewPipe, CoastPlay
 and AutoKit <strong>always open</strong>.</li>
 </ul>
-<p>The same rule applies everywhere: a dock shortcut to an app that waits says
+<p><strong>“Park” means that the car itself reports P.</strong> With the Demo car selected as the car-data source on a
+real car, its sample gear does not count as Park.</p>
+<p>The same rule applies everywhere, and it is asked again at the moment you tap: the Apps grid, the Store's Open
+button, the <a href="media.html#watch">Watch tab</a>, the Media chips, <a href="#send-to-car">Send to car</a>, the
+Battery tab's dashboard and a notification in the <a href="quick-settings.html#sheet">quick settings sheet</a> answer
+“Video, games and browsers open in Park.” or, when the gear is not read, “Video, games and browsers open in Park.
+Driftwood can't read the car's gear now, so it can't tell the car is parked.” A dock shortcut to an app that waits says
 “&lt;App&gt;: video, games and browsers open in Park”, and voice answers “Video, games and browsers open in Park.”
 Driftwood loads its list of app kinds in the background after it starts.</p>
 <p><strong>AutoKit</strong>, the CarPlay app, opens at any time, like CoastPlay: it is never dimmed here, never refused by
 voice, a dock shortcut or <a href="settings.html#start-with-the-car">Start with the car</a>, and Driftwood's drive screen
 never covers it. Once the car is known to be driving, that drive screen covers a video app, game, photo viewer or browser
-left in front; audio keeps playing. It never does so in Reverse.</p>
+left in front; audio keeps playing. It never does so in Reverse. After repeated crashes, Driftwood starts in a safe
+start that covers a video app, game, photo viewer or browser with a plain black screen saying “Covered while
+driving”.</p>
 <p><strong>AutoKit comes back by itself.</strong> When you leave Park with AutoKit in front, the car's own driving lock
 can hide it behind another screen. Driftwood then starts AutoKit again in front about half a second later, once the car
 is out of Park and not in Reverse. It does the same when Fisker's home screen or Driftwood's own screen comes up over
@@ -36,7 +46,8 @@ come-back under “Recent screen changes”. With
 {{shot apps-shortcuts}}
 <h3 id="shortcuts">The shortcut list</h3>
 <p>Below the app grid, under the Driftwood Store card: <strong>Help</strong> (every space and voice command),
-<strong>Look</strong>, <strong>Driving</strong>, <strong>Driver display</strong>, <strong>Profiles</strong> (Who's driving), <strong>Voice</strong> (Talk to Driftwood), <strong>Updates</strong>
+<strong>Look</strong>, <strong>Driving</strong>, <strong>Driver display</strong> (subtitled “Driftwood's directions”
+on the car), <strong>Profiles</strong> (Who's driving), <strong>Voice</strong> (Talk to Driftwood), <strong>Updates</strong>
 (with the version), <strong>Send to car</strong> (a file from your phone) and <strong>All settings</strong>.</p>
 {{/shot}}
 
@@ -44,6 +55,12 @@ come-back under “Recent screen changes”. With
 <p>The Driftwood Store is a small store of open-source apps that run on the car, with search and categories.
 It has three views: <strong>Your library</strong>, <strong>Browse</strong> and <strong>Updates</strong>.
 Installs run one at a time, always through Android's install screen, in Park.</p>
+<p>The Store loads with two lines, “Loading the store…” and “Loading your library…”, and <strong>Refresh</strong> stays
+grey while the lists load. A list that is up to a day old is shown at once while it is refreshed.</p>
+<p><strong>Every install is checked</strong> before Android's install screen opens: the downloaded file must be the app
+the row named and, when the list gives a checksum, the file must match it. Otherwise the file is deleted and the row
+says so, for example “Not installed: the download isn't the file the list promises (its checksum differs). Refresh the
+list and try again.”</p>
 
 {{shot tab-store}}
 <h3 id="store-tab">The Store tab</h3>
@@ -67,16 +84,17 @@ description, version, size and an <strong>Install</strong> button.</p>
 
 {{shot store-updates}}
 <h3 id="store-updates">Updates</h3>
-<p>Updates for apps from the Store. When there is nothing to do it says “Everything is up to date.”</p>
+<p>Updates for apps from the Store, each app listed once. When there is nothing to do it says “Everything is up to
+date.”</p>
 {{/shot}}
 
 <h2 id="help">Help: the built-in guide</h2>
 {{shot help}}
-<p>Driftwood's own guide, with a button for every tab, setting and action. Open it from the Help shortcut, from
+<p>Driftwood's own guide, with a button for every tab, setting and action. It was rewritten for build 53 and now has
+22 sections and 124 entries. Open it from the Help shortcut, from
 <a href="settings.html#help">Settings → Help</a>, or by saying “help”.</p>
-<p>It has a search box (“mic”, “charging stops”, “profiles”) and topics: The short version, Getting started, Home and
-the dock, Profiles and Who's driving, The tabs, Navigate, Voice commands, The AI copilot, Climate and start
-automations, Driftwood while driving, Settings reference, Updates, CoastPlay, Troubleshooting and Questions.</p>
+<p>It has a search box (“mic”, “charging stops”, “profiles”) that finds entries by their words. Its sections include
+The five spaces, Moving from a test build, The vehicle-data bridge, Car data and a Settings reference.</p>
 {{/shot}}
 
 <h2 id="send-to-car">Send to car</h2>
@@ -86,11 +104,15 @@ automations, Driftwood while driving, Settings reference, Updates, CoastPlay, Tr
 <ul>
 <li><strong>Same Wi-Fi</strong>: scan the code with your phone and pick a file; it goes straight to the car. Your phone
 must be on the same Wi-Fi as the car, or on the car's hotspot. Up to 10 files, 500 MB each. It works for 15 minutes
-while this screen is open. <em>New code</em> makes a new one.</li>
+while this screen is open, for one phone: a second phone sees “This code is in use” — “Another phone is using this
+code. On the car, tap New code and scan it with this phone.” <em>New code</em> makes a new one. The card says that
+this Wi-Fi link isn't encrypted, so use it on your own Wi-Fi or the car's hotspot.</li>
 <li><strong>Through the internet</strong>: when your phone isn't on the car's Wi-Fi, <em>Get a link</em> gives you a link
 for one file (200 MB).</li>
 </ul>
-<p>Received files are listed below; they can be opened, installed or deleted. <em>Close</em> returns to Apps.</p>
+<p>Received files are listed below; they can be opened, installed or deleted. Installing an app, and opening a photo,
+film or web page, waits for Park (“Open in Park”). A download through Ocean Live's server that keeps failing is reported
+after five tries. <em>Close</em> returns to Apps.</p>
 {{/shot}}
 
 <h2 id="settings-tab">Settings</h2>

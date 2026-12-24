@@ -17,14 +17,19 @@ tap; the full list is in the <a href="settings.html">Settings reference</a>.</p>
 <h2 id="car-data">1. Car data</h2>
 {{shot set-01-car-data}}
 <p>Sets the source of car data: this car's head unit, an OBD adapter, or <em>Demo car</em> (sample data on the
-screens, for trying Driftwood; nothing is read from or sent to a car). It also sets the battery variant and the adapter.</p>
+screens, for trying Driftwood; nothing is read from or sent to a car, and on a real car what waits for Park stays
+closed). It also sets the battery variant and the adapter.</p>
+<p>Most live car data (climate, charging and more) comes through the vehicle-data bridge, which you set up from the
+tour's <a href="first-start.html#tour-03">Setting up</a> step. With the bridge, Driftwood gets its permissions through
+it and does not need the car's debug service for that.</p>
 <p>The car-data chip in the top bar shows the result: “Car connected”, “Reading the car”, “Demo car” or “Car asleep”.</p>
 {{/shot}}
 
 <h2 id="wi-fi">2. Wi-Fi</h2>
 {{shot set-18-wi-fi}}
 <p>Join your phone's hotspot or home Wi-Fi, for video and downloads without the car's own data: pick the network, type
-the password and tap <strong>Connect</strong>. The group shows the network you are connected to and has a button to open
+the password and tap <strong>Connect</strong>; the group then says “Connected to &lt;network&gt;.” or “Couldn't join
+&lt;network&gt;. Check the password and try again.” It shows the network you are connected to and has a button to open
 <strong>Android's Wi-Fi settings</strong>.</p>
 {{/shot}}
 
@@ -70,13 +75,17 @@ Climate, Heat and Air.</p>
 <p>One switch per page, named <em>Space · Page</em>: Drive · Charge, Route, Navigate; Media · Listen, Watch;
 Car · Controls, Battery, Climate, Road; Apps · Apps, Store. Hide pages you don't use; a space with none left leaves
 the dock. Car · Battery also has History (trips, charging) and the 12 V details.</p>
+<p>A hidden tab stays hidden everywhere: with the Store tab off, the Apps tab shows a card “Store is hidden” / “Tap to
+show”; the dock's Climate key opens the Climate tab, else the Car tab, and says “Switch on Climate or Car in Settings,
+Dock tabs” when both are hidden; and Home's quick tiles follow the tabs that are shown.</p>
 {{/shot}}
 
 <h2 id="dock-shortcuts">8. Dock shortcuts</h2>
 {{shot set-22-dock-shortcuts}}
 <p>The strip at the foot of the dock has two pages: <em>Climate</em> (Fisker's climate screen, AUTO and defrost) and
 <em>Shortcuts</em> (the ones you choose here). Order them with the arrows, remove them with ×, and use
-<strong>Add</strong> for more, including a favourite app. Up to four fit; the car's screen shows the first three.
+<strong>Add</strong> for more, including the new <strong>Cameras</strong> shortcut and a favourite app. Up to four
+fit; the car's screen shows the first three.
 <strong>Back to the usual shortcuts</strong> resets the list.</p>
 <p><strong>Climate strip on the dock too</strong> puts Climate, AUTO, defrost and these shortcuts at the foot of the dock.
 See <a href="dock.html#strip">the shortcut strip</a> for the choices.</p>

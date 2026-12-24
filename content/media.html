@@ -3,22 +3,28 @@ Video plays in Park only.</p>
 
 <h2 id="listen">Listen</h2>
 {{shot tab-media}}
-<p>Large Previous, Play/Pause and Next buttons control whatever app is playing. Until you give access, the tab
-asks you to <strong>Allow access</strong> so Driftwood can see what's playing (the <a href="first-start.html#tour-06">tour</a>
-has a “Do it for me” button for this).</p>
+<p>Large Previous, Play/Pause and Next buttons control whatever app is playing; the tab and the Home card follow the app
+that is really playing. Until you give access, the line under “Nothing playing” reads “Allow notification access to see
+what's playing”, with <strong>Allow access</strong> (the <a href="first-start.html#tour-06">tour</a> has a “Do it for
+me” button for this).</p>
+<p>A song without a picture of its own (a phone over Bluetooth sends none) gets a cover from Apple's music search while
+<a href="settings.html#media">Settings → Media → Look up cover art online</a> is on.</p>
 <p>Below the player, the source chips:</p>
 <ul>
 <li><strong>Apps</strong>: music from an app. Chips open installed music apps such as Spotify, YouTube Music,
 Pandora, Pocket Casts and TuneIn.</li>
 <li><strong>Bluetooth</strong>: music from a paired phone.</li>
-<li><strong>Karaoke</strong>: the song's words in time with the music, from LRCLIB (needs internet).</li>
+<li><strong>Karaoke</strong>: the song's words in time with the music, from LRCLIB (needs internet). Words that cannot
+be fetched are tried again (“Couldn't get the words. Trying again…”).</li>
 </ul>
 <p>A card at the bottom leads to <strong>Watch</strong>: “Video and TV apps, while you're parked.”</p>
 {{/shot}}
 
 {{shot media-bluetooth}}
 <h3 id="bluetooth">The Bluetooth source</h3>
-<p>Lists paired phones, with <strong>Connect</strong>, <strong>Disconnect</strong> and <strong>Pair a new phone</strong>.</p>
+<p>Lists paired phones, with <strong>Connect</strong>, <strong>Disconnect</strong> and <strong>Pair a new phone</strong>.
+Driftwood finds the phone's audio by itself and keeps trying for about 11 minutes; when the audio goes, it says
+“Bluetooth audio disconnected” and starts again. A newly paired device is connected only if it can play audio.</p>
 <p>The tour advises pairing your phone in Fisker's screen first (hold the floating button); after that Driftwood can
 switch phones and play from them.</p>
 {{/shot}}
@@ -36,7 +42,22 @@ Plays in Park only; it pauses and hides outside Park.</li>
 Netflix “may not play on this car”.</li>
 <li><strong>Your own videos</strong>: Jellyfin, VLC and mpv.</li>
 </ul>
-<p>The feature list also names <strong>Driftwood Link</strong>, which shows a phone's screen on the car and passes touches back.</p>
+<p>A tile that waits for Park says so instead of opening.</p>
+{{/shot}}
+
+<h3 id="ai-box">The AI box pages</h3>
+{{shot watch-ai-box-wifi}}
+<p><strong>Wi-Fi</strong> (Driftwood Link) shows the AI box's screen on the car over a Wi-Fi that car and box share, and
+passes your touches back. The page says “Looking for your AI box on this Wi-Fi…” until it finds one; it lets you pick
+the box (<em>Choose another box</em>), remembers the choice and reconnects by itself when the box drops.</p>
+<p>On the box, Driftwood's Settings group <strong>Show on the car's screen</strong> carries the warning “Only on your own
+Wi-Fi: the picture isn't encrypted.” Before a car may see and control the box, the box asks “Show and control this
+box?” with <strong>Allow</strong> and <strong>Block</strong>; no answer for 60 seconds means not allowed.</p>
+{{/shot}}
+{{shot watch-ai-box-usb}}
+<p><strong>USB</strong> shows and controls an Android AI box plugged into the car's USB port with USB debugging on, over
+USB only.</p>
+<p>Both pages work in Park only and close when you leave them.</p>
 {{/shot}}
 
 <h2 id="coastplay">CarPlay and Android Auto: CoastPlay</h2>

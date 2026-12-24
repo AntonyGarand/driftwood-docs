@@ -7,7 +7,8 @@ six hours) and installs them in Park, always through Android's install screen. S
 
 <h2 id="tour">The first-start tour</h2>
 <p>On first start Driftwood runs a short tour of ten steps. Most steps that need something switched on show its
-state (<em>On</em> or <em>Not yet</em>) and a <strong>Do it for me</strong> button, so you don't need Android's menus.
+state and a button such as <strong>Do it for me</strong>, so you don't need Android's menus. Until a check has its
+first reading it shows a dim dot and “…”, then <em>On</em> or <em>Not yet</em>.
 You can <strong>Skip tour</strong> at any step and replay it later from
 <a href="settings.html#about">Settings → About → Show the tour again</a>.</p>
 
@@ -28,9 +29,20 @@ later in <a href="settings.html#driving-side">Settings → Driving side</a>.</p>
 <p>Driftwood uses the car's own Android tools to give itself the permissions it needs (car data, music, location).
 This happens by itself a few seconds after Driftwood first opens. Driftwood may close and reopen once while it
 does; that is normal, and the tour carries on where it was.</p>
+<p>The step has two checks: <strong>Car data bridge</strong>, with a <strong>Set up</strong> button, above
+<strong>Permissions</strong>. The tour says: “If a permission won't stick, tap "Set up" on the car data bridge: it's one
+small install that lets Driftwood set these reliably and powers the live car data (temperature, charging and more). You
+tap Install once, come back, then "Set up" again.”</p>
 <p>Voice commands stay off until you switch them on in <a href="settings.html#voice">Settings → Voice</a>; only then
 does Driftwood use the microphone.</p>
 {{/shot}}
+<p><strong>What the bridge set-up does.</strong> The first tap on <em>Set up</em> downloads the vehicle-data bridge from
+Ocean Live (in Park, online) and hands it to Android's install screen, where you tap Install. Back in the tour, the
+second tap starts the bridge and lets Driftwood ask it for its permissions. With the bridge installed, Driftwood uses
+the car's debug service (ADB) only as a second way, so a car with the bridge does not need that service for its
+permissions. Driftwood restarts itself only when it really needs to after the permissions were granted, no longer after
+every update. The bridge keeps itself up to date: from time to time, in Park, Driftwood asks Ocean Live whether a newer
+bridge exists, and Android's install screen, titled “Car data bridge”, asks you to confirm.</p>
 
 {{shot tour-04}}
 <h3 id="tour-04">Step 4: Floating Back and Home</h3>
@@ -92,7 +104,7 @@ tour, plus Motion effects (off by default to keep Driftwood fast). Tap <strong>S
 to stay on screen when you leave Park, each with a tick, a cross or a dash (not known yet, or not installed):</p>
 <ul>
 <li>Driftwood buttons (Accessibility), and whether the buttons service is running</li>
-<li>Use Driftwood while driving, and whether Driftwood is the home screen</li>
+<li>Keep Driftwood on screen in Drive, and whether Driftwood is the home screen</li>
 <li>Gear reading, car logs readable, the car's ADB, the car's driving lock seen</li>
 <li>Last overlay error, and CoastPlay</li>
 </ul>

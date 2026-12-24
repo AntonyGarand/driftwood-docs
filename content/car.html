@@ -7,19 +7,53 @@ then Dashboard, Details and History), <strong>Climate</strong> and <strong>Road<
 <p>A one-line health headline sums up the car, such as “Everything looks good”, “12 V battery is low” or “A tire is low”.</p>
 <ul>
 <li>The <strong>3D car</strong> with turning rings on each wheel and the tyre pressures; tap a hotspot for that part,
-tap the car for the battery, drag to turn it. A low tyre is highlighted.</li>
-<li>A <strong>climate card</strong> with the climate strip's buttons (with the bridge).</li>
+tap the car for the battery, drag to turn it. A low tyre is highlighted, and the tires hotspot says “Check tires”
+whenever the car's own tire warning is on.</li>
+<li>A <strong>climate card</strong> with the climate strip's buttons (with the bridge). Its A/C, Front defrost and Rear
+defrost buttons press the car's climate strip while Fisker's own bar is on it, and otherwise set the climate directly.
+The card says “Fan: the car's buttons below the screen, or the Climate tab.”</li>
 <li>A <strong>battery box</strong> with a battery summary, including the 12 V battery.</li>
 <li>A <strong>windows and doors</strong> card with the state of each window and door (with the bridge).</li>
+<li>A <strong>Cameras</strong> card, “Left, right, surround and rear, at parking speed.”, with an <strong>Open
+cameras</strong> button (see <a href="#cameras">Live cameras</a> below).</li>
+<li>The <strong>Steering wheel</strong> card (see below).</li>
 <li>The health list: 12 V battery, gear, car on or off, high-voltage % and temperature, tires, doors, where the car data
-comes from and Driftwood's version. When the gear is not read, it shows <em>Unknown</em> in grey.</li>
+comes from and Driftwood's version. When the gear is not read, it shows <em>Unknown</em> in grey. The odometer follows
+the units setting, and tires show “–” when the car reports neither a warning nor pressures.</li>
 </ul>
 <p>On a car with the vehicle-data bridge, Driftwood takes the gear from the car's own gear signal, and every “Park only”
-rule in this guide follows it; a “Park” reading is not believed while the car is moving.</p>
-<p><strong>Steering wheel card</strong> (marked “Not yet tested in the car”): in Park, with the bridge,
-tap <em>Adjust</em>, move the column with the left scroll wheel on the steering wheel, then tap <em>Done</em>.
-Adjustment ends by itself after 60 s or when the car leaves Park.</p>
+rule in this guide follows it; a “Park” reading is not believed while the car is moving. “Park” means that the car
+itself reports P: with the Demo car selected as the car-data source on a real car, its sample gear does not count.</p>
 {{/shot}}
+<h3 id="steering-wheel">The Steering wheel card</h3>
+<p>The card moves the steering wheel itself: “Moves the steering wheel up, down, in and out. Park only. New: so far only
+Up has been seen working in a car.” In Park and with the vehicle-data bridge, tap <strong>Adjust</strong>, then hold
+<strong>Up</strong>, <strong>Down</strong>, <strong>In</strong> or <strong>Out</strong> (“Hold a button to move the
+wheel. It stops when you let go.”). The wheel stops when you let go, and at the latest after 8 seconds. Tap
+<em>Done</em> when you are finished.</p>
+<ul>
+<li>While a session runs, the car's own left scroll wheel moves the wheel up and down (about a second per notch,
+3 seconds at most) and the left pad moves it in or out; pressing the scroll wheel stops it.</li>
+<li>The session ends after 60 seconds without use, when the car leaves Park, when the gear cannot be read, in Demo, or
+when you leave the page.</li>
+<li>The steering column can now only be moved from this card.</li>
+</ul>
+
+<h2 id="cameras">Live cameras</h2>
+<p>A full-screen page shows the car's cameras as a live picture on a black background, with four buttons:
+<strong>Left</strong>, <strong>Surround</strong>, <strong>Right</strong> and <strong>Rear</strong>. Open it with
+<strong>Open cameras</strong> on the Cameras card above, or with the <strong>Cameras</strong> shortcut in the
+<a href="dock.html#shortcut-choices">dock's shortcut strip</a>. It needs the vehicle-data bridge in version 2.</p>
+<ul>
+<li>A view opens below 14 km/h and closes above 16 km/h. In Reverse the page closes at once.
+<strong>Close</strong> ends it.</li>
+<li>A left or right view opened on this page stays on while the car rolls slowly. A view opened from the older
+<em>Left camera</em> and <em>Right camera</em> shortcuts still closes as soon as the car leaves Park.</li>
+<li><strong>Camera test</strong>, on the page and in Park only, asks the car for the left view and lists what went
+wrong, if something did.</li>
+</ul>
+<p>This guide has no picture of the page or of the Cameras card: the emulator cannot show them. The app's own guide does
+not mention them.</p>
 
 <h2 id="battery">Battery</h2>
 <p>The Battery tab has a <strong>Charging card</strong> at the top, under the Dashboard / Details / History switch,
@@ -39,7 +73,8 @@ charge-cable code or its charge-plug lamp.</p>
 </ul>
 <p>The values need the vehicle-data bridge; the controls work in Park. They are the same controls as in
 <a href="settings.html#charging">Settings → Charging</a>. While the car reports that a software update is being
-installed, Start/Stop charging, the charge limit and the charge rate are refused; the values go on showing. The Dashboard, Details and History views start below the card.</p>
+installed, Start/Stop charging, the charge limit and the charge rate are refused; the values go on showing. The line
+under “Charge rate” and “Charge limit” gives way to the reason the buttons are off when that reason changes. The Dashboard, Details and History views start below the card.</p>
 {{/shot}}
 
 {{shot tab-battery}}
@@ -49,6 +84,16 @@ a car view, a trip strip, and a row of live values along the bottom. It has layo
 units, presets and a trip reset. <strong>A−</strong> and <strong>A+</strong> resize it.</p>
 <p>The row at the bottom has buttons for Climate, Media, screen size, app shortcuts, <strong>Presets</strong> and the
 dashboard's own <strong>Settings</strong>.</p>
+<ul>
+<li>The dashboard's climate screen fills the whole dashboard.</li>
+<li>Its app buttons open only what may open while driving (see <a href="apps.html#driving">which apps open while
+driving</a>).</li>
+<li>The Actions card no longer has “Hide dashboard” or “Exit”.</li>
+<li>The “Regen” tile resets the trip too (“Trip and regen counters reset”), and “Elapsed Time” leaves out the time
+spent standing still.</li>
+<li>The internet radio of the dashboard's media card reconnects by itself (“Reconnecting…”).</li>
+<li>A received preset is checked value by value (“This preset is damaged and could not be loaded.”).</li>
+</ul>
 {{/shot}}
 
 {{shot battery-dashboard-settings}}
@@ -57,29 +102,36 @@ dashboard's own <strong>Settings</strong>.</p>
 Car and data, and Tools and tests. The <strong>Look</strong> tab in the picture has:</p>
 <ul>
 <li>Skin and Layout;</li>
-<li>Dashboard theme: Night (dark), Day (light), or follow the headlights (low or high beam on means night);</li>
+<li>Dashboard theme: Night (dark), the default, Day (light), or “Automatic (light by day and dark at night, together
+with the map in Navigate)”, which follows the map's day or night as well as the headlights;</li>
 <li>show the Skin button on the dashboard; right-hand drive layout (clock, compass, drive mode and buttons swap sides);</li>
 <li>background colour (Ocean Blue, Royal Purple, Rose Pink, Slate Grey, None) or your own image;</li>
 <li>units: °C or °F, km/h or mph, and Wh/km, km/kWh or kWh/km.</li>
 </ul>
+<p>“Lower the music while a door or the trunk is open (back to normal 2 s after they close)” is hidden when there is no
+door reading.</p>
 {{/shot}}
 
 {{shot battery-details}}
 <h3 id="details">Details</h3>
 <p>Battery values “live from the car”: charge, power, pack and current, cells, temperatures and health, limit, pack
 capacity and energy left, pack voltage, range, and the 12 V details. Values marked <em>unconfirmed</em> come from
-the battery system's own names and are not yet checked against the car. The full pack details need an OBD adapter.</p>
+the battery system's own names and are not yet checked against the car. The full pack details need an OBD adapter:
+the cards show “–” unless the adapter is live. “Odometer” and “Speed” follow your units, and the “Updated” row counts
+up (“just now”, then seconds, minutes, hours or days ago), refreshed every 5 seconds.</p>
 <p>The <strong>12 V battery guard</strong> grades the 12 V battery from its resting voltage (“12 V battery OK · 12.7 V
 resting”) and alerts you when it gets weak or critical. The screen notes that the car's own 12 V charge and health
 figures can be wrong after a 12 V disconnect, a deep drain, or on cars built before October 2023, until its battery
-sensor is recalibrated, and that Help, Troubleshooting has the steps.</p>
+sensor is recalibrated, and that Help, Troubleshooting has the steps. The guard ignores readings dated in the future
+and rests while the Demo car is selected.</p>
 {{/shot}}
 
 {{shot battery-history}}
 <h3 id="history">History</h3>
 <p>Driftwood records trips and charging sessions by itself. History shows this week's totals (distance, energy used,
 efficiency) and two lists, <strong>Trips</strong> and <strong>Charging</strong>. For each item: energy, efficiency,
-battery change, charging curve and cost.</p>
+battery change, charging curve and cost. A trip's outside temperature follows your units. A trip or a charge keeps
+consistent times when the car's clock is corrected, and a save that failed is tried again.</p>
 <p>Set the price per kWh, or clear the history, in <a href="settings.html#trips">Settings → Trips</a>.</p>
 {{/shot}}
 
@@ -87,13 +139,16 @@ battery change, charging curve and cost.</p>
 {{shot tab-climate}}
 <p>Full climate controls (on the car, with the vehicle-data bridge): driver and passenger temperature, fan, A/C,
 AUTO, recirculation, MAX A/C, front and rear defrost, wheel heat, seat heat and airflow (Face, Face and feet, Feet,
-Feet and windshield, Windshield). <em>Climate · from the car</em> lists the state the car reports back.</p>
+Feet and windshield, Windshield). <em>Climate · from the car</em> lists the state the car reports back. When MAX A/C
+ends and the fan was off before, it is put back at level 1 (“the fan was off: now at 1”); a seat-heat level that is not
+read shows “–”.</p>
 <ul>
 <li><strong>Driver profiles</strong>: each driver's climate and seat position. Set the climate, then <em>Save current</em>.
 Applying a profile sets the climate; the seat is never moved.</li>
 <li><strong>Dog mode</strong> (Park only): keeps a calm full-screen message on the screens while a pet waits in the car,
 with the set and outside temperature, climate state, battery and time left alone. It warns if the climate is off
-or the battery is low. Dog mode and <a href="settings.html#camping-mode">camping mode</a> cannot run together: the tile
+or the battery is low. It survives a lost gear reading for 90 seconds (“Gear reading missing”) instead of ending at
+once, and if you left the screen, its start answers as a short message. Dog mode and <a href="settings.html#camping-mode">camping mode</a> cannot run together: the tile
 answers “Camping mode is on. End it first” while camping mode runs.</li>
 </ul>
 {{/shot}}
@@ -105,7 +160,8 @@ It is read only, for information only, and needs the vehicle-data bridge.</p>
 <p>The car only shares a few vehicles, mostly ahead of you in your direction, and they show best with adaptive cruise on.
 Long-press the title to see raw values and record three minutes.
 Driftwood reads the car's driver-assist values four times a second and drops fewer objects than before. When everything
-the car reports is standing beside the road, the page says “Only objects beside the road right now”. A small Road card can also go on Home
+the car reports is standing beside the road, the page says “Only objects beside the road right now”. The vehicle ahead
+is labelled in the units you set (feet rounded to ten and mph with Miles). A small Road card can also go on Home
 (<a href="settings.html#road-view">Settings → Road view</a>).</p>
 {{/shot}}
 
@@ -114,3 +170,6 @@ the car reports is standing beside the road, the page says “Only objects besid
 serial link, protocol and frame rates), power and screen state, firmware and developer access, the nRF9151 radio
 on Harbor (firmware, signal, LTE, GNSS, last check-in, paired phones, bootloader), and the video card. No screenshot:
 the emulator has no Driftwood hardware.</p>
+<p>The link to a Driftwood Box tolerates a silence of 5 seconds and keeps quiet while the Box's firmware chip boots; a
+firmware flash ends at once when the Box is lost (“the connection to the box was lost”), and phone keys reach the Box's
+radio with retries.</p>

@@ -6,7 +6,9 @@ near the car. Typing a destination works in Park only.</p>
 {{shot tab-navigate}}
 <p>Routes and search come from Ocean Live's map service, so navigation needs the same <strong>Ocean Live sign-in</strong>
 as the copilot (<a href="settings.html#copilot">Settings → Copilot</a>) and an internet connection. Without it,
-the tab shows “Sign in to Ocean Live (Settings, Copilot) to use navigation” and an <strong>Open Settings</strong> button.</p>
+the tab shows “Sign in to Ocean Live (Settings, Copilot) to use navigation” and an <strong>Open Settings</strong> button.
+Signed out, it can also show a location card under the sign-in card, when Driftwood has no location access (“Allow
+location”) or location is off (“Turn on location”).</p>
 <p>Signed in, Navigate offers:</p>
 <ul>
 <li><strong>Search</strong>: results with their distance; far-away ones are marked, and one address that matches two
@@ -17,6 +19,8 @@ appears only when the eco route takes at most 10 minutes, or 20 % of the fastest
 route, chosen from the same fast-charging networks as the <a href="#route">Route</a> tab.</li>
 <li><strong>Turn-by-turn</strong>: a map with a next-turn banner, lanes, speed limit and arrival strip. It keeps guiding
 when you leave the tab, and lists the upcoming turns if the map can't start. Directions can also show on the driver display.</li>
+<li><strong>The map keeps trying</strong> when its style cannot be downloaded: the tab says “The map style couldn't be
+downloaded. Guidance works without it (turn list).”, retries by itself, and offers <strong>Try the map again</strong>.</li>
 <li><strong>Map colours</strong> in your theme's colours: Auto, Day or Night (<a href="settings.html#map">Settings → Map</a>).</li>
 </ul>
 <p>When the signed-in tab loads its map, Driftwood asks Ocean Live which map styles it offers. That request carries the
@@ -28,9 +32,11 @@ car's last known position rounded to a whole degree (a region, not a street); no
 The car checks your account for a new trip every 10 to 30 seconds while it is online and the screen is on. When one
 arrives, Driftwood switches to the Navigate tab, says where it is going and starts guiding from where you are, with the
 phone's charging stops as fixed stops. A <strong>“New trip from your phone”</strong> pill stays for 15 seconds;
-its <strong>Undo</strong> goes back to the trip you had before.</p>
-<p>There is no setting for it. Ocean Live must also have turned the feature on for your account. Signed out, nothing is
-checked or sent, so the emulator picture cannot show it.</p>
+its <strong>Undo</strong> puts the trip you had before back exactly as it was. When the trip cannot be planned,
+Driftwood keeps trying for up to 10 minutes and says so.</p>
+<p>The switch is <strong>Trips from your phone</strong> in <a href="settings.html#copilot">Settings → Copilot</a>, on to
+begin with. Ocean Live must also have turned the feature on for your account. Signed out, nothing is checked or sent,
+so the emulator picture cannot show it.</p>
 
 <h2 id="route">Route</h2>
 {{shot tab-route}}
@@ -43,7 +49,9 @@ Driftwood recognises, 16 more of them since build 44, all European (Ionity, Fast
 Electra, Osprey and others); Tesla Superchargers in Europe are no longer left out;</li>
 <li>if the trip can't be done, why, with a <strong>Find a fast charger</strong> button.</li>
 </ul>
-<p><strong>Navigate</strong> opens your maps app; star a Recent place to keep it as a favourite. Driftwood learns this
+<p><strong>Navigate</strong> opens your maps app; star a Recent place to keep it as a favourite. Each Recent place has a
+<strong>✕</strong> that removes it, and <strong>Clear recents</strong> under the list empties it after a second tap
+(“Tap again to clear”). Driftwood learns this
 car's consumption from your drives. The planner's choices (arrival reserve, charge at each stop, charger power,
 consumption, units) are in <a href="settings.html#route-planner">Settings → Route planner</a>.</p>
 <p>Routes come from OpenStreetMap and FOSSGIS Valhalla, weather from Open-Meteo, as credited at the foot of the tab.</p>
@@ -52,11 +60,15 @@ consumption, units) are in <a href="settings.html#route-planner">Settings → Ro
 <h2 id="charge">Charge</h2>
 {{shot tab-charge}}
 <p>Shows chargers around the car on a map with distance rings, and in a list, nearest first. DC fast chargers stand out.
-It needs an internet connection.</p>
+It needs an internet connection. The list holds up to 1,000 chargers, and Driftwood asks again when a reply is cut, so
+dense areas are no longer silently left out.</p>
 <ul>
-<li><strong>DC fast</strong> shows only chargers of 40 kW or more; <strong>Refresh</strong> searches again.</li>
-<li>Tap a charger for its operator, address, points, access and hours, with <strong>Navigate</strong> and <strong>Copy address</strong>.</li>
-<li>To see which chargers are working, add a free Open Charge Map key in <a href="settings.html#chargers">Settings → Chargers</a>.</li>
+<li><strong>DC fast</strong> shows only chargers of 40 kW or more whose data lists their plugs; <strong>Refresh</strong>
+searches again.</li>
+<li>Tap a charger for its operator, address, points, access and hours, with <strong>Navigate</strong> and <strong>Copy
+address</strong>. Navigate opens the maps app in Park only; otherwise it says “That maps app only opens in Park.”</li>
+<li>To see which chargers are working, add a free Open Charge Map key in <a href="settings.html#chargers">Settings → Chargers</a>.
+An answer older than 30 minutes is shown without its working and not-working flags.</li>
 <li>While the car is plugged in and charging, a “Charging · from the car” card appears (needs the vehicle-data bridge).
 The Battery tab's <a href="car.html#charging-card">Charging card</a> also has the charge controls.</li>
 </ul>
@@ -64,6 +76,8 @@ The Battery tab's <a href="car.html#charging-card">Charging card</a> also has th
 
 <h2 id="maps-apps">Other maps apps</h2>
 <p>Driftwood works with Organic Maps, OsmAnd, Google Maps, Waze and ABRP, and all five open while driving. It reads Google Maps' and Waze's directions
-for the driver display (it needs notification access for that). The <a href="first-start.html#tour-07">tour</a>
+for the driver display (it needs notification access for that); with the <em>Google Maps and Waze</em> row in
+<a href="settings.html#driver-display">Settings → Driver display</a> allowed, Driftwood's voice stays quiet while those
+apps guide. The <a href="first-start.html#tour-07">tour</a>
 installs the free eSpeak voice so map apps can speak, and
 <a href="settings.html#abrp-live-data">Settings → ABRP live data</a> sends live car data to A Better Routeplanner.</p>

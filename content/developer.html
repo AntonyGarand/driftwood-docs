@@ -4,6 +4,13 @@ or upload reports to Ocean Live. If you are not sure what a button does, leave i
 
 <p>With Developer options on, the Settings list gains two groups after About: <strong>Dashcam (test)</strong> and
 <strong>Developer tools</strong>. Buttons marked “(uploads)” send data to Ocean Live.</p>
+<p><strong>Developer options is the one switch for remote access.</strong> Switching it off ends remote diagnostics,
+“ADB to my computer”, “Reconnect automatically”, the Wi-Fi bridge and the test dashcam; switching it on again resumes
+what is still switched on. While it is on and one of them is running, <a href="settings.html#about">Settings →
+About</a> shows a warning line naming what is running, ending “Switching Developer options off ends it.”</p>
+<p><strong>Reports are cleaned before they leave the car:</strong> e-mail addresses, serial numbers and most of each
+network address are removed first. Boot lock, Car probe and the other “(uploads)” groups upload cleaned reports
+only.</p>
 
 <h2 id="dashcam">Dashcam (test)</h2>
 {{shot dev-dashcam-test}}
@@ -18,6 +25,9 @@ Uninstalling Driftwood deletes the clips.</dd>
 <dt>Camera</dt><dd>Which camera to record.</dd>
 </dl>
 <p>While recording, a notification offers <strong>Save last minute</strong> and <strong>Stop</strong>. Saved clips can be deleted here.
+With Record off, “Car's storage” selected and at least 1 MB of loop clips stored, a button <strong>Delete the loop
+(&lt;N&gt; MB)</strong> deletes the loop's clips in the car's storage in one tap, without asking (“The loop's clips are
+deleted. Saved clips are kept.”).
 Dashcam can also be a <a href="dock.html#shortcut-choices">dock shortcut</a>.</p>
 {{/shot}}
 
@@ -37,20 +47,28 @@ and a display check that puts “DISPLAY 1” and “DISPLAY 2” on the extra s
 <h3 id="adb-to-my-computer">ADB to my computer</h3>
 {{shot dev-adb-to-my-computer}}
 <p>Driftwood connects out to your computer and joins it to this car's ADB, so adb on the computer reaches the car directly,
-with the same rights as Driftwood's ADB (not root). Type the computer's address and turn the switch on. It switches
-itself off after 2 hours. The command to run on the computer is shown on the screen.</p>
+with the same rights as Driftwood's ADB (not root). Type the computer's address and turn the switch on. It lasts
+2 hours from the moment you switch it on, and only on the Wi-Fi it was switched on on. The command to run on the
+computer is shown on the screen, with a warning to use it only on your own network.</p>
 {{/shot}}
 
 <h3 id="remote-diagnostics">Remote diagnostics</h3>
 {{shot dev-remote-diagnostics}}
 <p>Lets Ocean Live run checks on this car remotely, only while the switch is on (off by default). Driftwood asks Ocean Live for
 a command every 20 seconds, runs it through this car's ADB and sends back the output. Only this car (once approved), and only
-Ocean Live's release key can send commands.</p>
+Ocean Live's release key can send commands. It lasts 4 hours from the moment you switch it on.</p>
+<ul>
+<li>A second switch, <strong>Let it change car settings, too</strong>, is off to begin with: Ocean Live can then run
+checks only.</li>
+<li>Shell commands run only in Park, a command queued more than 10 minutes earlier is refused, and every command is
+shown on the screen.</li>
+</ul>
 {{/shot}}
 
 <h3 id="app-library">App library</h3>
 {{shot dev-app-library}}
-<p>The apps chosen for this car on Ocean Live's hardware site, each with its size and an Install button, plus Refresh.</p>
+<p>The apps chosen for this car on Ocean Live's hardware site, each with its size and an Install button, plus Refresh.
+The Library ID is shortened until you tap <strong>Show full ID</strong>.</p>
 {{/shot}}
 
 <h3 id="install-an-app">Install an app</h3>
@@ -63,7 +81,10 @@ tap Install. <em>Download and install</em> stays greyed out until a link is type
 {{shot dev-commands}}
 <p>Type a command and <em>Run</em> it (or <em>Run and upload</em>). The group also holds the bridges for connecting a computer:
 a Wi-Fi bridge (anyone on the same Wi-Fi could use it while it's on, so only on your own network; it turns off after 30 minutes),
-a Bluetooth network through a phone's hotspot, a reverse bridge to a computer, and reconnect automatically.</p>
+a Bluetooth network through a phone's hotspot, a reverse bridge to a computer, and <strong>Reconnect
+automatically</strong>, which reconnects the reverse bridge by itself on a Wi-Fi where it worked before, for up to
+2 hours each time. “Reconnect automatically” is off after the update; its page says “An update switched this off.
+Switch it on again if you still want it.”</p>
 {{/shot}}
 
 <h3 id="car-controls-test">Car controls (test)</h3>
@@ -127,7 +148,8 @@ and nothing is pressed for you.</p>
 
 <h3 id="network-check">Network check</h3>
 {{shot dev-network-check}}
-<p>This unit's addresses, whether ADB answers on it, and whether your computer is reachable from here.</p>
+<p>This unit's addresses, whether ADB answers on it, and whether your computer is reachable from here. The check no
+longer uploads by itself: run it, then tap <strong>Send result to Ocean Live</strong> if you want to.</p>
 {{/shot}}
 
 <h3 id="car-probe">Car probe</h3>
@@ -155,5 +177,5 @@ the car reports: the picture shows 1,627 properties on the emulator.</p>
 <h3 id="stream-test">Stream test (Driftwood Box)</h3>
 {{shot dev-stream-test-driftwood-box}}
 <p>Shows video from a computer on your network and times each tap until the picture changes, to check how responsive
-streaming is. Tap the picture a few times, then stop and upload.</p>
+streaming is. Tap the picture a few times, then stop and upload. In Park only.</p>
 {{/shot}}

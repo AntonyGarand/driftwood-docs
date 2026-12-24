@@ -29,7 +29,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE_TITLE = "Driftwood user guide"
-VERSION = "Driftwood 2.0.0 (build 44)"
+VERSION = "Driftwood 2.3.1 (build 53)"
 REPO_URL = "https://github.com/AntonyGarand/driftwood-docs"
 
 # Pages in the order a new owner meets things: (file, nav title, page title, short description)
@@ -56,7 +56,7 @@ PAGES = [
      "The car's health, the battery dashboard and history, climate and Road view."),
     ("apps", "Apps: Apps, Store, Help, Send to car", "The Apps space: Apps, Store, Help and Send to car",
      "Every installed app, the Driftwood Store, the built-in guide and file transfer from a phone."),
-    ("settings", "Settings reference", "Settings reference: all 32 groups",
+    ("settings", "Settings reference", "Settings reference: all 33 groups",
      "Every Settings group, in the order of the list, with its rows."),
     ("features", "Feature reference", "Feature reference",
      "All features of Driftwood with their IDs, searchable and filterable."),
@@ -65,7 +65,7 @@ PAGES = [
     ("about", "About this guide", "About this guide",
      "The version documented, how the screenshots were taken, and the disclaimer."),
     ("changelog", "What's new (changelog)", "What's new in Driftwood",
-     "What changed between Driftwood builds: builds 44, 39, 38 and 30."),
+     "What changed between Driftwood builds: builds 53, 44, 39, 38 and 30."),
 ]
 
 # Caption edits: replace the manifest caption where it needs to be clearer or more exact.
@@ -78,9 +78,8 @@ EMULATOR_NOTES = {
     "home": "The \"Demo car\" chip and the 12.7 V reading are sample values from the emulator.",
     "quick-settings": "\"AndroidWifi\", \"Demo car\" and 12.6 V are emulator values; on the car you see your own network and readings.",
     "tab-navigate": "The emulator has no Ocean Live sign-in, so it shows the sign-in prompt instead of the map.",
-    "tab-charge": "The yellow line “Offline – showing saved results from 24 h ago”, the saved list of chargers near "
-                  "the emulator's position and “– kW” for the unnamed stations come from the emulator. The emulator was "
-                  "online; the app showed its saved list anyway. On a car the list is live.",
+    "tab-charge": "The list of chargers near the emulator's position and “– kW” for the unnamed stations come from "
+                  "the emulator, whose car data is the Demo car. On a car the list is around the car.",
     "tab-battery": "Many values show \"--\" because the demo car sends no live data. The dashboard's 78 % and 344 km "
                    "and the Charging line's 60 % and 178 mi are separate demo values, in different units.",
     "battery-charging-card": "\"Not in Demo\" and the greyed charge-limit and charge-rate buttons appear because "
@@ -105,7 +104,8 @@ EMULATOR_NOTES = {
     "apps-shortcuts": "The apps in the grid are the emulator's own (Calculator, Dev Tools, ICC Simulator and so on).",
     "tab-apps": "The apps in the grid are the emulator's own.",
     "drive-check": "The crosses are expected on the emulator; on the car each item should read as a tick once set up.",
-    "tour-03": "The status (On) reflects the emulator at the time of the picture.",
+    "tour-03": "The “Car data bridge” check reads “On” and has no Set up button because the emulator's simulator "
+               "already answers the bridge; on a car without the bridge the step shows the button.",
     "tour-04": "\"Not yet\" reflects the emulator at the time of the picture.",
     "send-to-car": "The code and the address change every time, and the pale strips at the top and bottom are "
                    "Android's own bars.",
@@ -113,8 +113,21 @@ EMULATOR_NOTES = {
     "dev-boot-lock": "\"Unknown\" and the build line come from the emulator.",
     "dev-performance": "The frame numbers come from the emulator and look much worse than on a car.",
     "dev-car-data-vhal": "“1627 properties” is the emulator simulator's count (a car's bridge reports more).",
-    "set-30-updates": "The inline Status line “CoastPlay 26.12.18.0658: tap Install on the screen Android shows” "
-                      "appears because CoastPlay is not installed on the emulator.",
+    "set-30-updates": "The Status line “Installing the Driftwood app 2.4.1 (build 57) Seat heat: 1 is low and... "
+                      "(it restarts)” is the app's own status line on the emulator. It names a newer build than the "
+                      "one this guide describes; this guide does not describe build 57.",
+    "set-03-driver-display": "The emulator is taken for the car, so the picture shows the group for the car's own "
+                             "driver display, with “Google Maps and Waze” and its Allow button.",
+    "set-31-about": "The version reads “Driftwood app 2.3.1 (build 53)”, the build this guide describes.",
+    "watch-ai-box-wifi": "The emulator has no AI box, so the page can only say that it is looking. With a box, it "
+                         "shows the box's picture.",
+    "watch-ai-box-usb": "The emulator has no AI box, so the page asks you to plug one in.",
+    "dev-remote-diagnostics": "Taken with Developer options on.",
+    "dev-commands": "Taken with Developer options on; “Reconnect automatically” is off, as after the update. "
+                    "The addresses are placeholders.",
+    "dev-network-check": "Taken with Developer options on, before a check has run; the computer address is a "
+                         "placeholder.",
+    "dev-app-library": "Taken with Developer options on; the Library ID is cut short until you tap “Show full ID”.",
 }
 
 NOTICES = """<div class="notices">
@@ -124,7 +137,7 @@ supported by Fisker, nor by the Ocean Live project that makes Driftwood.</p>
 </div>
 <div class="notice notice-emulator" role="note">
 <p><strong>About the screenshots.</strong> Every picture was taken on an Android emulator running
-<strong>Driftwood 2.0.0 (build 44)</strong>, not in a car, in the app's dark night look (the default “Driftwood”
+<strong>Driftwood 2.3.1 (build 53)</strong>, not in a car, in the app's dark night look (the default “Driftwood”
 theme is light by day and dark at night). The pictures therefore show a <em>Demo car</em> and
 placeholder texts where a real car shows real values: for example “Sign in to Ocean Live”,
 “Not in Demo”, dashes instead of readings, and 12.6 V or 12.7 V for the
